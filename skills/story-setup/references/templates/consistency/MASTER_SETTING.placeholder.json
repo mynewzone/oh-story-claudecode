@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "schema_version": "story-system/v1",
+    "contract_type": "MASTER_SETTING",
+    "generator_version": "0.1.0-phase1",
+    "generator": "story-setup-template",
+    "book_title": "{书名}"
+  },
+  "route": {
+    "primary_genre": "待补充",
+    "canonical_genre": "",
+    "source": "story-setup-placeholder"
+  },
+  "master_constraints": {
+    "core_tone": "待补充",
+    "pacing_strategy": "oh_long_form_default"
+  },
+  "base_context": [],
+  "oh_bootstrap": {
+    "protagonist_name": "",
+    "genre_label": "",
+    "core_hook": "",
+    "setting_files": [],
+    "sources": []
+  },
+  "override_policy": {
+    "locked": ["route.primary_genre"],
+    "append_only": ["base_context", "oh_bootstrap.setting_files"],
+    "override_allowed": ["master_constraints.core_tone"]
+  }
+}

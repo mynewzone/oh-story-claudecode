@@ -3,8 +3,9 @@
 # 设计原则：无缺口时完全静默，不输出任何内容，避免污染 context
 set -euo pipefail
 
-# 加载公共函数库（project_root + discover_all_books）
+# 加载公共函数库（project_root + discover_all_books + sentinel 读取）
 source "$(dirname "$0")/lib/common.sh"
+source "$(dirname "$0")/lib/sentinel.sh"
 
 # 后续 awk 解析中文伏笔表 + find/grep 中文路径。Windows 中文系统若导出 GBK 区域设置，
 # gawk 会把 UTF-8 状态值按 GBK 多字节解码失败，trim 和 == 比较全乱、每行误报。强制 C
@@ -67,7 +68,23 @@ for BOOK_DIR in "${BOOK_DIRS[@]}"; do
     fi
   fi
 
-  # 5. 大纲缺失（按项目类型区分判定）
+  # 5. consistency_mode=on 但 Story System 未就绪
+  CONSISTENCY_MODE=$(read_sentinel_field consistency_mode "$ROOT/.story-deployed")
+  if [ "$CONSISTENCY_MODE" = "on" ] && [ -d "$BOOK_DIR/追踪" ]; then
+    CONSISTENCY_GAP=""
+    if [ ! -d "$BOOK_DIR/.story-system" ]; then
+      CONSISTENCY_GAP=".story-system/"
+    elif [ ! -f "$BOOK_DIR/.story-system/MASTER_SETTING.json" ]; then
+      CONSISTENCY_GAP=".story-system/MASTER_SETTING.json"
+    elif [ ! -f "$BOOK_DIR/.webnovel/state.json" ]; then
+      CONSISTENCY_GAP=".webnovel/state.json"
+    fi
+    if [ -n "$CONSISTENCY_GAP" ]; then
+      BOOK_OUTPUT+="[WARN] ${BOOK_NAME}：consistency_mode=on 但缺少 ${CONSISTENCY_GAP}。重新运行 /story-setup 或执行 init_consistency_layout.py。\n"
+    fi
+  fi
+
+  # 6. 大纲缺失（按项目类型区分判定）
   if [ -d "$BOOK_DIR/正文" ] || [ -f "$BOOK_DIR/正文.md" ]; then
     # 长篇判定：有 追踪/ 视为长篇，要求 大纲/ 目录
     if [ -d "$BOOK_DIR/追踪" ] && [ ! -d "$BOOK_DIR/大纲" ]; then

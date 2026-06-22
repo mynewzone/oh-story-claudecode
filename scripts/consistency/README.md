@@ -40,7 +40,7 @@ Phase 0 可用子命令：`preflight`、`where`、`doctor`、`write-gate`、`cha
 
 ```yaml
 consistency_mode: on
-consistency_engine_version: 0.1.0-phase0
+consistency_engine_version: 0.1.0-phase1
 ```
 
 详见 `docs/FUSION-WEBNOVEL-PLAN.md`。

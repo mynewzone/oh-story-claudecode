@@ -1,12 +1,12 @@
 # .story-deployed 扩展字段（zjh / consistency 融合）
 
-> Phase 0 定义 schema；Phase 1 起由 `/story-setup` 写入。
+> Phase 0 定义 schema；Phase 1 起由 `/story-setup` 写入（`consistency_mode=on` 时长篇额外初始化书目录双轨结构）。
 
 在原有 `agents_version`、`setup_skill_version` 等字段基础上，长篇一致性模式增加：
 
 ```yaml
 consistency_mode: off          # off | on；默认 off，与 main 行为一致
-consistency_engine_version: 0.1.0-phase0
+consistency_engine_version: 0.1.0-phase1
 ```
 
 ## consistency_mode

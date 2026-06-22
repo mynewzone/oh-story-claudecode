@@ -143,7 +143,15 @@
 - `story-architect` 会产出新版章节蓝图；`consistency-checker` 会消费细纲里的逻辑线、人物关系变化、出场顺序和代价/收益兑现；`narrative-writer` 会按语气标点谱系执行正文标点节奏。
 - 已部署项目请重新运行 `/story-setup` 刷新 hooks/agents/references；**部署后新开会话**，否则旧会话仍使用 v12 agent 定义。
 
-### v14 (当前)
+### v15 (当前)
+
+- `setup_skill_version` 升级到 `1.2.4`，`.story-deployed` 的 `agents_version` 升级到 `15`。
+- **长篇一致性模式（Phase 1 / zjh 分支）**：setup 问卷「计划连载 >50 章？」可选 `consistency_mode=on`；启用后通过 `scripts/consistency/bridge/init_consistency_layout.py` 初始化 `.story-system/` + `.webnovel/state.json`；`.story-deployed` 新增 `consistency_mode`、`consistency_engine_version` 字段。
+- `detect-story-gaps.sh` 在 `consistency_mode=on` 时检测 Story System 缺失；`session-start.sh` 校验上述 sentinel 字段。
+- 默认仍为 `consistency_mode=off`，短篇与关闭模式行为与 main 一致。
+- 已部署项目请重新运行 `/story-setup` 刷新 hooks；若启用一致性模式，部署后会对长篇书目执行双轨初始化。
+
+### v14
 
 - `setup_skill_version` 升级到 `1.2.3`，`.story-deployed` 的 `agents_version` 升级到 `14`。
 - **AI 句式硬门槛（issue #166）**：`narrative-writer`、写作 skill、review/deslop 流程都把“先否定再肯定”的翻转句式列为硬禁令；文风召回、对标模仿和 Gate B 软规则都不能覆盖这条禁令。

@@ -8,7 +8,7 @@ from pathlib import Path
 from typing import Any, Optional
 
 
-CONSISTENCY_ENGINE_VERSION = "0.1.0-phase0"
+CONSISTENCY_ENGINE_VERSION = "0.1.0-phase1"
 DEFAULT_CONSISTENCY_MODE = "off"
 
 

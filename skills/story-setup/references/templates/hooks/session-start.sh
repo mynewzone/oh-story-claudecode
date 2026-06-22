@@ -55,14 +55,14 @@ if sentinel_exists "$ROOT/.story-deployed"; then
       HAS_CONTENT=true
       ;;
     *)
-      if [ "$AGENTS_VERSION" -lt 14 ]; then
-        OUTPUT+="[WARN] story-setup agents_version=$AGENTS_VERSION 低于 v14。重新运行 /story-setup 刷新 hooks、agents 和 references（部署后需新开会话）。\n\n"
+      if [ "$AGENTS_VERSION" -lt 15 ]; then
+        OUTPUT+="[WARN] story-setup agents_version=$AGENTS_VERSION 低于 v15。重新运行 /story-setup 刷新 hooks、agents 和 references（部署后需新开会话）。\n\n"
         HAS_CONTENT=true
       fi
       ;;
   esac
 
-  for field in setup_skill_version target_cli resolver_strategy references_dir; do
+  for field in setup_skill_version target_cli resolver_strategy references_dir consistency_mode consistency_engine_version; do
     if [ -z "$(read_sentinel_field "$field" "$ROOT/.story-deployed")" ]; then
       OUTPUT+="[WARN] .story-deployed 缺少 $field 字段。重新运行 /story-setup 刷新部署元信息。\n\n"
       HAS_CONTENT=true
