@@ -1,0 +1,89 @@
+[
+  {
+    "event_id": "bootstrap-ch012-loop-F029",
+    "chapter": 12,
+    "event_type": "open_loop_created",
+    "subject": "系统奖励的《如愿》伴奏与老兵主题契合，预示后续将产出一首高传播度的致敬歌曲",
+    "payload": {
+      "content": "系统奖励的《如愿》伴奏与老兵主题契合，预示后续将产出一首高传播度的致敬歌曲"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch012-loop-F030",
+    "chapter": 12,
+    "event_type": "open_loop_created",
+    "subject": "江晨在抖手发布预告，暗示后续视频/MV上线后的流量爆发",
+    "payload": {
+      "content": "江晨在抖手发布预告，暗示后续视频/MV上线后的流量爆发"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch012-loop-F031",
+    "chapter": 12,
+    "event_type": "open_loop_created",
+    "subject": "钟嘉嘉心跳加快、脚步不自觉加快去见江晨，江晨直呼「嘉嘉」，两人情感线持续升温",
+    "payload": {
+      "content": "钟嘉嘉心跳加快、脚步不自觉加快去见江晨，江晨直呼「嘉嘉」，两人情感线持续升温"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch012-time-1b06",
+    "chapter": 12,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "两人观看老兵视频后江晨确定创作方向（同日）",
+      "timeline": "两人观看老兵视频后江晨确定创作方向（同日）"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch012-time-2f77",
+    "chapter": 12,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "剧情摘要",
+      "timeline": "剧情摘要"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch012-time-0026",
+    "chapter": 12,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "江晨当日在抖手发布预告视频（同日）",
+      "timeline": "江晨当日在抖手发布预告视频（同日）"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch012-time-84f5",
+    "chapter": 12,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "江晨致电钟嘉嘉索要资料（章节起点）",
+      "timeline": "江晨致电钟嘉嘉索要资料（章节起点）"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch012-time-c067",
+    "chapter": 12,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "钟嘉嘉抵达营地、办手续、进入江晨办公室（同日）",
+      "timeline": "钟嘉嘉抵达营地、办手续、进入江晨办公室（同日）"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch012-time-94e5",
+    "chapter": 12,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "钟嘉嘉立即出发，乘军车赶往营地（与上一幕同时进行）",
+      "timeline": "钟嘉嘉立即出发，乘军车赶往营地（与上一幕同时进行）"
+    }
+  }
+]

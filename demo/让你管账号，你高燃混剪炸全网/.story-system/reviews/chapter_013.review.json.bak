@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "schema_version": "story-system/v1",
+    "contract_type": "REVIEW_CONTRACT",
+    "generator_version": "0.1.0-phase1",
+    "generator": "blueprint_to_contract.py",
+    "chapter": 13
+  },
+  "must_check": [
+    "江晨抖手粉丝突破120万，发布为退伍老兵创作歌曲MV的预告视频",
+    "预告视频十几分钟内播放量破50万，点赞十分钟内破10万",
+    "评论区出现两极分化：大多数粉丝支持，少数声音质疑炒作",
+    "文工团军官周薄森看到预告，陷入对舆论风险和军队形象的担忧",
+    "周薄森因下属汇报工作被打断，暂时搁置对江晨的处置考量",
+    "小博主吴伟看到预告，判断这是炒作机会，录制指控视频",
+    "吴伟在流量高峰期发布攻击视频并@大V，主动引爆舆论争议"
+  ],
+  "blocking_rules": [],
+  "genre_specific_risks": [
+    "都市"
+  ],
+  "anti_patterns": [
+    "设定即物理：未达等级不得使用高阶能力",
+    "追踪/ 为人类读投影；accepted commit 为机器真源"
+  ],
+  "system_constraints": [
+    "前世 MCN 老板穿越成火箭军文艺兵，用地球神作整顿平行世界军宣，每首歌/每条 MV 都是围观者从嘲讽到泪目的反转炸弹，同时推升华国国运值"
+  ],
+  "review_thresholds": {
+    "blocking_count": 0,
+    "missed_nodes": 0
+  },
+  "target_emotion": "",
+  "must_cover_nodes": [
+    "江晨抖手粉丝突破120万，发布为退伍老兵创作歌曲MV的预告视频",
+    "预告视频十几分钟内播放量破50万，点赞十分钟内破10万",
+    "评论区出现两极分化：大多数粉丝支持，少数声音质疑炒作",
+    "文工团军官周薄森看到预告，陷入对舆论风险和军队形象的担忧",
+    "周薄森因下属汇报工作被打断，暂时搁置对江晨的处置考量",
+    "小博主吴伟看到预告，判断这是炒作机会，录制指控视频",
+    "吴伟在流量高峰期发布攻击视频并@大V，主动引爆舆论争议"
+  ],
+  "overrides": {
+    "locked": {},
+    "append_only": {},
+    "override_allowed": {}
+  }
+}

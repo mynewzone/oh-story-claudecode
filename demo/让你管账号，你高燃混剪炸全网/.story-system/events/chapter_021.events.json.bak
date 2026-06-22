@@ -1,0 +1,22 @@
+[
+  {
+    "event_id": "ch021-loop-task",
+    "chapter": 21,
+    "event_type": "open_loop_created",
+    "subject": "《离别开出花》第三轮系统任务",
+    "payload": {
+      "content": "7日内全平台播放量500万，火箭军账号涨粉50万"
+    }
+  },
+  {
+    "event_id": "ch021-state-江晨",
+    "chapter": 21,
+    "event_type": "character_state_changed",
+    "subject": "江晨",
+    "payload": {
+      "entity_id": "江晨",
+      "field": "status_note",
+      "new": "第三轮任务启动，钢琴技能首秀，与钟嘉嘉出发拜访老兵"
+    }
+  }
+]

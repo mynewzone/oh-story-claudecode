@@ -1,0 +1,193 @@
+{
+  "meta": {
+    "schema_version": "story-system/v1",
+    "chapter": 9,
+    "status": "accepted",
+    "bootstrap": true,
+    "bootstrap_source": "import_bootstrap.py",
+    "bootstrap_schema": "oh-import-bootstrap/v1"
+  },
+  "contract_refs": {
+    "master": "MASTER_SETTING.json",
+    "volume": "volume_001.json",
+    "chapter": "chapter_009.json",
+    "review": "chapter_009.review.json"
+  },
+  "provenance": {
+    "write_fact_role": "bootstrap_import",
+    "projection_role": "derived_read_models",
+    "legacy_state_role": "oh_tracking_seed"
+  },
+  "outline_snapshot": {
+    "planned_nodes": [
+      "《亮剑》MV一天内冲进微博热搜前三十，#亮剑#占据热搜前十",
+      "网友挖出江晨军艺校草身份，#最帅文艺兵#登上热搜，军装舞台照疯传",
+      "百岁老兵泪眼婆娑转发MV，获无数年轻人点赞",
+      "军迷在评论区热议MV中东丰-X型300毫米远程火箭炮，并猜测军方释放信号",
+      "周薄森向张耀祖表达顾虑，张耀祖透露此为首长授意的'借机亮剑'之举",
+      "两人判断此次军宣若成功将是国内首次，江晨将成功臣",
+      "《军报》官方微博转发视频，宣布建军纪念日举办军事开放日，含火箭军首次公众开放",
+      "征兵热情空前高涨，征兵办公室电话被打爆，有网友当天入伍并晒照",
+      "章首钩子：MV热度一天内席卷热搜，百岁老兵泪眼转发的细节瞬间抓住读者情绪。",
+      "爽点：张耀祖揭秘「首长授意亮剑」，一首MV背后竟是国家级战略信号释放，格局瞬间拉满。",
+      "章尾钩子：《军报》官方转发宣布建军纪念日军事开放日，征兵热情爆棚——悬念留在开放日当天究竟会发生什么。",
+      "出场角色：江晨、周薄森、张耀祖",
+      "字数目标：约 1985 字（原文实际）"
+    ],
+    "covered_nodes": [
+      "《亮剑》MV一天内冲进微博热搜前三十，#亮剑#占据热搜前十",
+      "网友挖出江晨军艺校草身份，#最帅文艺兵#登上热搜，军装舞台照疯传",
+      "百岁老兵泪眼婆娑转发MV，获无数年轻人点赞",
+      "军迷在评论区热议MV中东丰-X型300毫米远程火箭炮，并猜测军方释放信号",
+      "周薄森向张耀祖表达顾虑，张耀祖透露此为首长授意的'借机亮剑'之举",
+      "两人判断此次军宣若成功将是国内首次，江晨将成功臣",
+      "《军报》官方微博转发视频，宣布建军纪念日举办军事开放日，含火箭军首次公众开放",
+      "征兵热情空前高涨，征兵办公室电话被打爆，有网友当天入伍并晒照",
+      "章首钩子：MV热度一天内席卷热搜，百岁老兵泪眼转发的细节瞬间抓住读者情绪。",
+      "爽点：张耀祖揭秘「首长授意亮剑」，一首MV背后竟是国家级战略信号释放，格局瞬间拉满。",
+      "章尾钩子：《军报》官方转发宣布建军纪念日军事开放日，征兵热情爆棚——悬念留在开放日当天究竟会发生什么。",
+      "出场角色：江晨、周薄森、张耀祖",
+      "字数目标：约 1985 字（原文实际）"
+    ],
+    "missed_nodes": [],
+    "extra_nodes": []
+  },
+  "review_result": {
+    "blocking_count": 0
+  },
+  "fulfillment_result": {
+    "planned_nodes": [
+      "《亮剑》MV一天内冲进微博热搜前三十，#亮剑#占据热搜前十",
+      "网友挖出江晨军艺校草身份，#最帅文艺兵#登上热搜，军装舞台照疯传",
+      "百岁老兵泪眼婆娑转发MV，获无数年轻人点赞",
+      "军迷在评论区热议MV中东丰-X型300毫米远程火箭炮，并猜测军方释放信号",
+      "周薄森向张耀祖表达顾虑，张耀祖透露此为首长授意的'借机亮剑'之举",
+      "两人判断此次军宣若成功将是国内首次，江晨将成功臣",
+      "《军报》官方微博转发视频，宣布建军纪念日举办军事开放日，含火箭军首次公众开放",
+      "征兵热情空前高涨，征兵办公室电话被打爆，有网友当天入伍并晒照",
+      "章首钩子：MV热度一天内席卷热搜，百岁老兵泪眼转发的细节瞬间抓住读者情绪。",
+      "爽点：张耀祖揭秘「首长授意亮剑」，一首MV背后竟是国家级战略信号释放，格局瞬间拉满。",
+      "章尾钩子：《军报》官方转发宣布建军纪念日军事开放日，征兵热情爆棚——悬念留在开放日当天究竟会发生什么。",
+      "出场角色：江晨、周薄森、张耀祖",
+      "字数目标：约 1985 字（原文实际）"
+    ],
+    "covered_nodes": [
+      "《亮剑》MV一天内冲进微博热搜前三十，#亮剑#占据热搜前十",
+      "网友挖出江晨军艺校草身份，#最帅文艺兵#登上热搜，军装舞台照疯传",
+      "百岁老兵泪眼婆娑转发MV，获无数年轻人点赞",
+      "军迷在评论区热议MV中东丰-X型300毫米远程火箭炮，并猜测军方释放信号",
+      "周薄森向张耀祖表达顾虑，张耀祖透露此为首长授意的'借机亮剑'之举",
+      "两人判断此次军宣若成功将是国内首次，江晨将成功臣",
+      "《军报》官方微博转发视频，宣布建军纪念日举办军事开放日，含火箭军首次公众开放",
+      "征兵热情空前高涨，征兵办公室电话被打爆，有网友当天入伍并晒照",
+      "章首钩子：MV热度一天内席卷热搜，百岁老兵泪眼转发的细节瞬间抓住读者情绪。",
+      "爽点：张耀祖揭秘「首长授意亮剑」，一首MV背后竟是国家级战略信号释放，格局瞬间拉满。",
+      "章尾钩子：《军报》官方转发宣布建军纪念日军事开放日，征兵热情爆棚——悬念留在开放日当天究竟会发生什么。",
+      "出场角色：江晨、周薄森、张耀祖",
+      "字数目标：约 1985 字（原文实际）"
+    ],
+    "missed_nodes": [],
+    "extra_nodes": []
+  },
+  "disambiguation_result": {
+    "pending": []
+  },
+  "extraction_result": {
+    "accepted_events": [
+      {
+        "event_id": "bootstrap-ch009-loop-F020",
+        "chapter": 9,
+        "event_type": "open_loop_created",
+        "subject": "张耀祖透露首长授意「亮剑亮肌肉」，暗示后续可能有更大规模的军事动作或外交博弈",
+        "payload": {
+          "content": "张耀祖透露首长授意「亮剑亮肌肉」，暗示后续可能有更大规模的军事动作或外交博弈"
+        }
+      },
+      {
+        "event_id": "bootstrap-ch009-loop-F021",
+        "chapter": 9,
+        "event_type": "open_loop_created",
+        "subject": "《军报》宣布建军纪念日军事开放日，火箭军首次公众开放，为后续开放日活动埋下伏线",
+        "payload": {
+          "content": "《军报》宣布建军纪念日军事开放日，火箭军首次公众开放，为后续开放日活动埋下伏线"
+        }
+      },
+      {
+        "event_id": "bootstrap-ch009-loop-F022",
+        "chapter": 9,
+        "event_type": "open_loop_created",
+        "subject": "周薄森与张耀祖判断此次宣传若成功将是「国内首次」，江晨将成「功臣」，暗示江晨后续",
+        "payload": {
+          "content": "周薄森与张耀祖判断此次宣传若成功将是「国内首次」，江晨将成「功臣」，暗示江晨后续将获得更大荣誉或任务"
+        }
+      },
+      {
+        "event_id": "bootstrap-ch009-time-d41e",
+        "chapter": 9,
+        "event_type": "world_rule_revealed",
+        "subject": "timeline",
+        "payload": {
+          "time_anchor": "《军报》转发时机：网络热度持续发酵期间（具体日期未写明）",
+          "timeline": "《军报》转发时机：网络热度持续发酵期间（具体日期未写明）"
+        }
+      },
+      {
+        "event_id": "bootstrap-ch009-time-d1f9",
+        "chapter": 9,
+        "event_type": "world_rule_revealed",
+        "subject": "timeline",
+        "payload": {
+          "time_anchor": "剧情摘要",
+          "timeline": "剧情摘要"
+        }
+      },
+      {
+        "event_id": "bootstrap-ch009-time-db61",
+        "chapter": 9,
+        "event_type": "world_rule_revealed",
+        "subject": "timeline",
+        "payload": {
+          "time_anchor": "建军纪念日（未来时间节点）：军事开放日举办",
+          "timeline": "建军纪念日（未来时间节点）：军事开放日举办"
+        }
+      },
+      {
+        "event_id": "bootstrap-ch009-time-e0ff",
+        "chapter": 9,
+        "event_type": "world_rule_revealed",
+        "subject": "timeline",
+        "payload": {
+          "time_anchor": "征兵热情空前高涨，征兵办公室电话被打爆，有网友当天入伍并晒照",
+          "timeline": "征兵热情空前高涨，征兵办公室电话被打爆，有网友当天入伍并晒照"
+        }
+      },
+      {
+        "event_id": "bootstrap-ch009-time-1250",
+        "chapter": 9,
+        "event_type": "world_rule_revealed",
+        "subject": "timeline",
+        "payload": {
+          "time_anchor": "视频上线后「一天之内」热搜挤进前三十",
+          "timeline": "视频上线后「一天之内」热搜挤进前三十"
+        }
+      }
+    ],
+    "state_deltas": [],
+    "entity_deltas": [],
+    "entities_appeared": [],
+    "scenes": [],
+    "chapter_meta": {
+      "title": "引发热潮",
+      "word_count": 2402
+    },
+    "dominant_strand": "quest",
+    "summary_text": "## 剧情摘要\n《诸君，且听龙吟》的MV和《亮剑》这首歌在网络上的热度持续发酵。\n"
+  },
+  "projection_status": {
+    "state": "done",
+    "index": "done",
+    "summary": "done",
+    "memory": "done",
+    "vector": "failed:store_failed"
+  }
+}

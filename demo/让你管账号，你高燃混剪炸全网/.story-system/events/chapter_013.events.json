@@ -1,0 +1,79 @@
+[
+  {
+    "event_id": "bootstrap-ch013-loop-F032",
+    "chapter": 13,
+    "event_type": "open_loop_created",
+    "subject": "周薄森担忧江晨未经报备擅自宣布计划，暗示后续可能有上级介入或组织层面的压力",
+    "payload": {
+      "content": "周薄森担忧江晨未经报备擅自宣布计划，暗示后续可能有上级介入或组织层面的压力"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch013-loop-F033",
+    "chapter": 13,
+    "event_type": "open_loop_created",
+    "subject": "吴伟@大V并选流量高峰期发布，预示舆论风波将在下一章大规模扩散",
+    "payload": {
+      "content": "吴伟@大V并选流量高峰期发布，预示舆论风波将在下一章大规模扩散"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch013-loop-F034",
+    "chapter": 13,
+    "event_type": "open_loop_created",
+    "subject": "吴伟提到江晨背后站着火箭军形象，与周薄森的顾虑一致，暗示此事可能上升为军队公关危",
+    "payload": {
+      "content": "吴伟提到江晨背后站着火箭军形象，与周薄森的顾虑一致，暗示此事可能上升为军队公关危机"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch013-time-d1f9",
+    "chapter": 13,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "剧情摘要",
+      "timeline": "剧情摘要"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch013-time-edb1",
+    "chapter": 13,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "发布后约十几分钟：播放量破50万",
+      "timeline": "发布后约十几分钟：播放量破50万"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch013-time-67ac",
+    "chapter": 13,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "同一时间段：吴伟在出租屋录制并发布攻击视频",
+      "timeline": "同一时间段：吴伟在出租屋录制并发布攻击视频"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch013-time-b13c",
+    "chapter": 13,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "同一时间段：周薄森在文工团办公室看到预告，被下属打断沉思",
+      "timeline": "同一时间段：周薄森在文工团办公室看到预告，被下属打断沉思"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch013-time-0d56",
+    "chapter": 13,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "江晨发布预告视频后约10分钟：点赞破10万",
+      "timeline": "江晨发布预告视频后约10分钟：点赞破10万"
+    }
+  }
+]

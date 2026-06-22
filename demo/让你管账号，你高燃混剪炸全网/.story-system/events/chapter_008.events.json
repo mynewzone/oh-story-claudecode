@@ -1,0 +1,69 @@
+[
+  {
+    "event_id": "bootstrap-ch008-loop-F017",
+    "chapter": 8,
+    "event_type": "open_loop_created",
+    "subject": "钟嘉嘉爷爷是退休高级军官，答应帮忙宣传，且独自判断视频符合军队高层胃口——暗示后",
+    "payload": {
+      "content": "钟嘉嘉爷爷是退休高级军官，答应帮忙宣传，且独自判断视频符合军队高层胃口——暗示后续将有来自军方高层的更大推力"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch008-loop-F018",
+    "chapter": 8,
+    "event_type": "open_loop_created",
+    "subject": "爷爷提及「最近西方有些不安分」，暗示宏观军政背景将对主角涨粉/事业产生推动",
+    "payload": {
+      "content": "爷爷提及「最近西方有些不安分」，暗示宏观军政背景将对主角涨粉/事业产生推动"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch008-loop-F019",
+    "chapter": 8,
+    "event_type": "open_loop_created",
+    "subject": "钟嘉嘉对江晨产生好感（脸红、甜笑），感情线正式铺开",
+    "payload": {
+      "content": "钟嘉嘉对江晨产生好感（脸红、甜笑），感情线正式铺开"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch008-time-d1f9",
+    "chapter": 8,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "剧情摘要",
+      "timeline": "剧情摘要"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch008-time-bc1c",
+    "chapter": 8,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "同一夜晚（钟嘉嘉家）：爷爷走入客厅，钟嘉嘉展示视频，爷爷答应宣传",
+      "timeline": "同一夜晚（钟嘉嘉家）：爷爷走入客厅，钟嘉嘉展示视频，爷爷答应宣传"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch008-time-8d39",
+    "chapter": 8,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "当天下午：视频发布，粉丝涨至20万",
+      "timeline": "当天下午：视频发布，粉丝涨至20万"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch008-time-1371",
+    "chapter": 8,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "当天夜间近23:00：江晨与钟嘉嘉聊天后道晚安",
+      "timeline": "当天夜间近23:00：江晨与钟嘉嘉聊天后道晚安"
+    }
+  }
+]

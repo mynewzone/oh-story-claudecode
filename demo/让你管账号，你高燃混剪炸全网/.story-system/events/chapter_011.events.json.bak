@@ -1,0 +1,113 @@
+[
+  {
+    "event_id": "bootstrap-ch011-state-江晨",
+    "chapter": 11,
+    "event_type": "character_state_changed",
+    "subject": "江晨",
+    "payload": {
+      "entity_id": "江晨",
+      "field": "status_note",
+      "new": "status_note → 完成涨粉任务，获国运+10000 与《如愿》伴奏、天王级嗓音"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch011-state-江晨",
+    "chapter": 11,
+    "event_type": "character_state_changed",
+    "subject": "江晨",
+    "payload": {
+      "entity_id": "江晨",
+      "field": "status_note",
+      "new": "status_note → 完成涨粉任务，获国运+10000 与《如愿》伴奏、天王级嗓音"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch011-state-钟嘉嘉",
+    "chapter": 11,
+    "event_type": "character_state_changed",
+    "subject": "钟嘉嘉",
+    "payload": {
+      "entity_id": "钟嘉嘉",
+      "field": "status_note",
+      "new": "status_note → 转为江晨新项目合作伙伴，亲自送素材"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch011-state-钟嘉嘉",
+    "chapter": 11,
+    "event_type": "character_state_changed",
+    "subject": "钟嘉嘉",
+    "payload": {
+      "entity_id": "钟嘉嘉",
+      "field": "status_note",
+      "new": "status_note → 转为江晨新项目合作伙伴，亲自送素材"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch011-loop-F026",
+    "chapter": 11,
+    "event_type": "open_loop_created",
+    "subject": "系统奖励《如愿》伴奏，江晨已预判将其用于老兵主题视频，为下一章内容制作铺垫",
+    "payload": {
+      "content": "系统奖励《如愿》伴奏，江晨已预判将其用于老兵主题视频，为下一章内容制作铺垫"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch011-loop-F027",
+    "chapter": 11,
+    "event_type": "open_loop_created",
+    "subject": "新任务要求话题热度300万+，奖励视最终热度而定，悬念结算留给后续章节",
+    "payload": {
+      "content": "新任务要求话题热度300万+，奖励视最终热度而定，悬念结算留给后续章节"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch011-loop-F028",
+    "chapter": 11,
+    "event_type": "open_loop_created",
+    "subject": "钟嘉嘉提及老兵们生活艰难、故事鲜为人知，暗示后续将有具体老兵人物登场",
+    "payload": {
+      "content": "钟嘉嘉提及老兵们生活艰难、故事鲜为人知，暗示后续将有具体老兵人物登场"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch011-time-0577",
+    "chapter": 11,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "任务结算节点：火箭军抖音粉丝即将破100万时系统结算上一任务",
+      "timeline": "任务结算节点：火箭军抖音粉丝即将破100万时系统结算上一任务"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch011-time-2f77",
+    "chapter": 11,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "剧情摘要",
+      "timeline": "剧情摘要"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch011-time-7b2a",
+    "chapter": 11,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "国运生效：任务结算后立即触发多条国家层面提升通知",
+      "timeline": "国运生效：任务结算后立即触发多条国家层面提升通知"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch011-time-ee00",
+    "chapter": 11,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "钟嘉嘉昨天参加老兵慰问活动，昨晚半夜才回，本章通话在次日进行",
+      "timeline": "钟嘉嘉昨天参加老兵慰问活动，昨晚半夜才回，本章通话在次日进行"
+    }
+  }
+]

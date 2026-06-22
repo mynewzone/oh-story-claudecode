@@ -1,0 +1,70 @@
+[
+  {
+    "event_id": "bootstrap-ch004-loop-F009",
+    "chapter": 4,
+    "event_type": "open_loop_created",
+    "subject": "李林记下「江晨」名字并道谢——暗示两人后续将有交集",
+    "payload": {
+      "content": "李林记下「江晨」名字并道谢——暗示两人后续将有交集"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch004-loop-F010",
+    "chapter": 4,
+    "event_type": "open_loop_created",
+    "subject": "视频「几小时内如野火般疯传」——铺垫江晨爆红、更大范围关注到来",
+    "payload": {
+      "content": "视频「几小时内如野火般疯传」——铺垫江晨爆红、更大范围关注到来"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch004-time-33f1",
+    "chapter": 4,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "「同一时间」视频被推送给上千用户",
+      "timeline": "「同一时间」视频被推送给上千用户"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch004-time-09a5",
+    "chapter": 4,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "「短短几小时内」视频在网上疯传",
+      "timeline": "「短短几小时内」视频在网上疯传"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch004-time-2f77",
+    "chapter": 4,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "剧情摘要",
+      "timeline": "剧情摘要"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch004-time-914f",
+    "chapter": 4,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "歌曲第二段触发李林对青藏高原服役生涯的具体回忆（凌晨五点起床、五公里越野拉练跑第一）",
+      "timeline": "歌曲第二段触发李林对青藏高原服役生涯的具体回忆（凌晨五点起床、五公里越野拉练跑第一）"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch004-time-3fdf",
+    "chapter": 4,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "视频播放结束后，李林立刻开始二刷",
+      "timeline": "视频播放结束后，李林立刻开始二刷"
+    }
+  }
+]

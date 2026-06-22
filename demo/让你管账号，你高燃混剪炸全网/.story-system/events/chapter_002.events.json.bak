@@ -1,0 +1,89 @@
+[
+  {
+    "event_id": "bootstrap-ch002-loop-F004",
+    "chapter": 2,
+    "event_type": "open_loop_created",
+    "subject": "李林点开视频但本章未展示视频内容及反应结果，悬念留至下章",
+    "payload": {
+      "content": "李林点开视频但本章未展示视频内容及反应结果，悬念留至下章"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch002-loop-F005",
+    "chapter": 2,
+    "event_type": "open_loop_created",
+    "subject": "军事论坛网友对账号真假和内容议论纷纷，预示视频即将引发广泛关注",
+    "payload": {
+      "content": "军事论坛网友对账号真假和内容议论纷纷，预示视频即将引发广泛关注"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch002-loop-F006",
+    "chapter": 2,
+    "event_type": "open_loop_created",
+    "subject": "周薄森担忧宣传效果短期难以突破，与江晨即将爆红形成张力",
+    "payload": {
+      "content": "周薄森担忧宣传效果短期难以突破，与江晨即将爆红形成张力"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch002-time-aefd",
+    "chapter": 2,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "凌晨：完成剪辑，注册抖手账号并发布视频",
+      "timeline": "凌晨：完成剪辑，注册抖手账号并发布视频"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch002-time-2f77",
+    "chapter": 2,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "剧情摘要",
+      "timeline": "剧情摘要"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch002-time-14b9",
+    "chapter": 2,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "发布同时：李林刷到视频，军事论坛出现截图讨论",
+      "timeline": "发布同时：李林刷到视频，军事论坛出现截图讨论"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch002-time-1ea5",
+    "chapter": 2,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "当晚：进剪辑室开始剪辑",
+      "timeline": "当晚：进剪辑室开始剪辑"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch002-time-3c16",
+    "chapter": 2,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "某日：江晨开始创作，进入训练场拍摄（半天多）",
+      "timeline": "某日：江晨开始创作，进入训练场拍摄（半天多）"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch002-time-a4c0",
+    "chapter": 2,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "江晨连轴转半天多后进剪辑室熬通宵，凌晨完成最后一个镜头",
+      "timeline": "江晨连轴转半天多后进剪辑室熬通宵，凌晨完成最后一个镜头"
+    }
+  }
+]

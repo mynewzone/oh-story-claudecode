@@ -1,0 +1,102 @@
+[
+  {
+    "event_id": "bootstrap-ch018-state-江晨",
+    "chapter": 18,
+    "event_type": "character_state_changed",
+    "subject": "江晨",
+    "payload": {
+      "entity_id": "江晨",
+      "field": "status_note",
+      "new": "status_note → 播放破千万，反派吴伟出局"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch018-state-江晨",
+    "chapter": 18,
+    "event_type": "character_state_changed",
+    "subject": "江晨",
+    "payload": {
+      "entity_id": "江晨",
+      "field": "status_note",
+      "new": "status_note → 播放破千万，反派吴伟出局"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch018-loop-F042",
+    "chapter": 18,
+    "event_type": "open_loop_created",
+    "subject": "吴伟被提起寻衅滋事公诉，后续法律程序结果未交代，留有后续展开空间",
+    "payload": {
+      "content": "吴伟被提起寻衅滋事公诉，后续法律程序结果未交代，留有后续展开空间"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch018-loop-F043",
+    "chapter": 18,
+    "event_type": "open_loop_created",
+    "subject": "退伍老兵全民热议和网友自发探访行动，为后续社会反响或主角更大影响力铺垫",
+    "payload": {
+      "content": "退伍老兵全民热议和网友自发探访行动，为后续社会反响或主角更大影响力铺垫"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch018-time-72e9",
+    "chapter": 18,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "一夜之间：《如愿》播放量从百万跳至千万，全民热议发酵",
+      "timeline": "一夜之间：《如愿》播放量从百万跳至千万，全民热议发酵"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch018-time-2f77",
+    "chapter": 18,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "剧情摘要",
+      "timeline": "剧情摘要"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch018-time-46b3",
+    "chapter": 18,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "同日稍后：平台永久封禁吴伟账号",
+      "timeline": "同日稍后：平台永久封禁吴伟账号"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch018-time-5dd3",
+    "chapter": 18,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "同日：吴伟收到公诉通知",
+      "timeline": "同日：吴伟收到公诉通知"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch018-time-d9db",
+    "chapter": 18,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "同日：吴伟遭网暴、删视频、录道歉视频均失败",
+      "timeline": "同日：吴伟遭网暴、删视频、录道歉视频均失败"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch018-time-6ab7",
+    "chapter": 18,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "视频爆红当日：点赞转发破百万，官方媒体转发",
+      "timeline": "视频爆红当日：点赞转发破百万，官方媒体转发"
+    }
+  }
+]

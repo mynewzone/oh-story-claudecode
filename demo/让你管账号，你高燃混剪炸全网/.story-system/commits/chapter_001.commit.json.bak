@@ -1,0 +1,206 @@
+{
+  "meta": {
+    "schema_version": "story-system/v1",
+    "chapter": 1,
+    "status": "accepted",
+    "bootstrap": true,
+    "bootstrap_source": "import_bootstrap.py",
+    "bootstrap_schema": "oh-import-bootstrap/v1"
+  },
+  "contract_refs": {
+    "master": "MASTER_SETTING.json",
+    "volume": "volume_001.json",
+    "chapter": "chapter_001.json",
+    "review": "chapter_001.review.json"
+  },
+  "provenance": {
+    "write_fact_role": "bootstrap_import",
+    "projection_role": "derived_read_models",
+    "legacy_state_role": "oh_tracking_seed"
+  },
+  "outline_snapshot": {
+    "planned_nodes": [
+      "江晨在病床上去世，穿越到平行世界，附身于军艺毕业生前身",
+      "江晨在文工团办公室与副团长周薄森完成报到，接受新媒体运营任务",
+      "江晨查看文工团十几个新媒体账号后台，发现粉丝总数不足账号数量，平均个位数",
+      "江晨搜索平行世界新媒体行业现状，发现全行业粉丝过万者屈指可数，整体落后于前世起步水平",
+      "江晨判断这是处女地，回忆前世运营MCN公司经验，决心从整顿军宣开始",
+      "江晨为军宣MV选BGM时发愁，'文娱国运系统'自动觉醒绑定，赠予天王级唱功、大师级导演能力、《中国军魂》伴奏",
+      "系统发布任务'军宣新星'：5天内将任意一个连队新媒体账号粉丝提升至100万，奖励现金10万元及随机文娱天赋等",
+      "章首钩子：开篇以\"江晨同志，欢迎你加入我们文工团\"切入，江晨一脸恍惚回忆病床去世画面，用穿越懵逼感抓住读者。",
+      "爽点：文娱国运系统在江晨为BGM发愁的瞬间自动觉醒，一口气赠出天王级唱功、大师级导演能力与《中国军魂》伴奏，主角金手指一触即发。",
+      "章尾钩子：系统任务要求5天内新媒体账号涨粉至100万，江晨差点喷饭——\"这是人能做到的吗？\"留下巨大任务悬念。",
+      "出场角色：江晨、周薄森",
+      "字数目标：约 1842 字（原文实际）"
+    ],
+    "covered_nodes": [
+      "江晨在病床上去世，穿越到平行世界，附身于军艺毕业生前身",
+      "江晨在文工团办公室与副团长周薄森完成报到，接受新媒体运营任务",
+      "江晨查看文工团十几个新媒体账号后台，发现粉丝总数不足账号数量，平均个位数",
+      "江晨搜索平行世界新媒体行业现状，发现全行业粉丝过万者屈指可数，整体落后于前世起步水平",
+      "江晨判断这是处女地，回忆前世运营MCN公司经验，决心从整顿军宣开始",
+      "江晨为军宣MV选BGM时发愁，'文娱国运系统'自动觉醒绑定，赠予天王级唱功、大师级导演能力、《中国军魂》伴奏",
+      "系统发布任务'军宣新星'：5天内将任意一个连队新媒体账号粉丝提升至100万，奖励现金10万元及随机文娱天赋等",
+      "章首钩子：开篇以\"江晨同志，欢迎你加入我们文工团\"切入，江晨一脸恍惚回忆病床去世画面，用穿越懵逼感抓住读者。",
+      "爽点：文娱国运系统在江晨为BGM发愁的瞬间自动觉醒，一口气赠出天王级唱功、大师级导演能力与《中国军魂》伴奏，主角金手指一触即发。",
+      "章尾钩子：系统任务要求5天内新媒体账号涨粉至100万，江晨差点喷饭——\"这是人能做到的吗？\"留下巨大任务悬念。",
+      "出场角色：江晨、周薄森",
+      "字数目标：约 1842 字（原文实际）"
+    ],
+    "missed_nodes": [],
+    "extra_nodes": []
+  },
+  "review_result": {
+    "blocking_count": 0
+  },
+  "fulfillment_result": {
+    "planned_nodes": [
+      "江晨在病床上去世，穿越到平行世界，附身于军艺毕业生前身",
+      "江晨在文工团办公室与副团长周薄森完成报到，接受新媒体运营任务",
+      "江晨查看文工团十几个新媒体账号后台，发现粉丝总数不足账号数量，平均个位数",
+      "江晨搜索平行世界新媒体行业现状，发现全行业粉丝过万者屈指可数，整体落后于前世起步水平",
+      "江晨判断这是处女地，回忆前世运营MCN公司经验，决心从整顿军宣开始",
+      "江晨为军宣MV选BGM时发愁，'文娱国运系统'自动觉醒绑定，赠予天王级唱功、大师级导演能力、《中国军魂》伴奏",
+      "系统发布任务'军宣新星'：5天内将任意一个连队新媒体账号粉丝提升至100万，奖励现金10万元及随机文娱天赋等",
+      "章首钩子：开篇以\"江晨同志，欢迎你加入我们文工团\"切入，江晨一脸恍惚回忆病床去世画面，用穿越懵逼感抓住读者。",
+      "爽点：文娱国运系统在江晨为BGM发愁的瞬间自动觉醒，一口气赠出天王级唱功、大师级导演能力与《中国军魂》伴奏，主角金手指一触即发。",
+      "章尾钩子：系统任务要求5天内新媒体账号涨粉至100万，江晨差点喷饭——\"这是人能做到的吗？\"留下巨大任务悬念。",
+      "出场角色：江晨、周薄森",
+      "字数目标：约 1842 字（原文实际）"
+    ],
+    "covered_nodes": [
+      "江晨在病床上去世，穿越到平行世界，附身于军艺毕业生前身",
+      "江晨在文工团办公室与副团长周薄森完成报到，接受新媒体运营任务",
+      "江晨查看文工团十几个新媒体账号后台，发现粉丝总数不足账号数量，平均个位数",
+      "江晨搜索平行世界新媒体行业现状，发现全行业粉丝过万者屈指可数，整体落后于前世起步水平",
+      "江晨判断这是处女地，回忆前世运营MCN公司经验，决心从整顿军宣开始",
+      "江晨为军宣MV选BGM时发愁，'文娱国运系统'自动觉醒绑定，赠予天王级唱功、大师级导演能力、《中国军魂》伴奏",
+      "系统发布任务'军宣新星'：5天内将任意一个连队新媒体账号粉丝提升至100万，奖励现金10万元及随机文娱天赋等",
+      "章首钩子：开篇以\"江晨同志，欢迎你加入我们文工团\"切入，江晨一脸恍惚回忆病床去世画面，用穿越懵逼感抓住读者。",
+      "爽点：文娱国运系统在江晨为BGM发愁的瞬间自动觉醒，一口气赠出天王级唱功、大师级导演能力与《中国军魂》伴奏，主角金手指一触即发。",
+      "章尾钩子：系统任务要求5天内新媒体账号涨粉至100万，江晨差点喷饭——\"这是人能做到的吗？\"留下巨大任务悬念。",
+      "出场角色：江晨、周薄森",
+      "字数目标：约 1842 字（原文实际）"
+    ],
+    "missed_nodes": [],
+    "extra_nodes": []
+  },
+  "disambiguation_result": {
+    "pending": []
+  },
+  "extraction_result": {
+    "accepted_events": [
+      {
+        "event_id": "bootstrap-ch001-loop-F001",
+        "chapter": 1,
+        "event_type": "open_loop_created",
+        "subject": "系统发布5天100万粉丝任务，远超江晨前世第一个百万账号一个多月的速度，难度悬念",
+        "payload": {
+          "content": "系统发布5天100万粉丝任务，远超江晨前世第一个百万账号一个多月的速度，难度悬念留待后续章节解决"
+        }
+      },
+      {
+        "event_id": "bootstrap-ch001-loop-F002",
+        "chapter": 1,
+        "event_type": "open_loop_created",
+        "subject": "《中国军魂》伴奏已获得，江晨计划用其制作军宣MV，首支爆款内容雏形已定",
+        "payload": {
+          "content": "《中国军魂》伴奏已获得，江晨计划用其制作军宣MV，首支爆款内容雏形已定"
+        }
+      },
+      {
+        "event_id": "bootstrap-ch001-loop-F003",
+        "chapter": 1,
+        "event_type": "open_loop_created",
+        "subject": "前世因胃癌英年早逝、公司即将上市时去世，暗示主角有强烈的遗憾驱动力",
+        "payload": {
+          "content": "前世因胃癌英年早逝、公司即将上市时去世，暗示主角有强烈的遗憾驱动力"
+        }
+      },
+      {
+        "event_id": "bootstrap-ch001-time-6adf",
+        "chapter": 1,
+        "event_type": "world_rule_revealed",
+        "subject": "timeline",
+        "payload": {
+          "time_anchor": "5天内：系统任务截止期限，需将账号粉丝提升至100万",
+          "timeline": "5天内：系统任务截止期限，需将账号粉丝提升至100万"
+        }
+      },
+      {
+        "event_id": "bootstrap-ch001-time-b685",
+        "chapter": 1,
+        "event_type": "world_rule_revealed",
+        "subject": "timeline",
+        "payload": {
+          "time_anchor": "今天：江晨在火箭军文工团正式报到（故事开始当日）",
+          "timeline": "今天：江晨在火箭军文工团正式报到（故事开始当日）"
+        }
+      },
+      {
+        "event_id": "bootstrap-ch001-time-d1f9",
+        "chapter": 1,
+        "event_type": "world_rule_revealed",
+        "subject": "timeline",
+        "payload": {
+          "time_anchor": "剧情摘要",
+          "timeline": "剧情摘要"
+        }
+      }
+    ],
+    "state_deltas": [],
+    "entity_deltas": [
+      {
+        "entity_id": "江晨",
+        "canonical_name": "江晨",
+        "tier": "主角",
+        "is_protagonist": true
+      },
+      {
+        "entity_id": "吴伟",
+        "canonical_name": "吴伟",
+        "tier": "支线",
+        "is_protagonist": false
+      },
+      {
+        "entity_id": "周薄森",
+        "canonical_name": "周薄森",
+        "tier": "支线",
+        "is_protagonist": false
+      },
+      {
+        "entity_id": "张耀祖",
+        "canonical_name": "张耀祖",
+        "tier": "支线",
+        "is_protagonist": false
+      },
+      {
+        "entity_id": "李林（早期配角，当前蛰伏）",
+        "canonical_name": "李林（早期配角，当前蛰伏）",
+        "tier": "支线",
+        "is_protagonist": false
+      },
+      {
+        "entity_id": "钟嘉嘉",
+        "canonical_name": "钟嘉嘉",
+        "tier": "支线",
+        "is_protagonist": false
+      }
+    ],
+    "entities_appeared": [],
+    "scenes": [],
+    "chapter_meta": {
+      "title": "军宣新星",
+      "word_count": 2226
+    },
+    "dominant_strand": "quest",
+    "summary_text": "## 剧情摘要\n“江晨同志，欢迎你加入我们文工团。”\n"
+  },
+  "projection_status": {
+    "state": "done",
+    "index": "done",
+    "summary": "done",
+    "memory": "done",
+    "vector": "failed:store_failed"
+  }
+}

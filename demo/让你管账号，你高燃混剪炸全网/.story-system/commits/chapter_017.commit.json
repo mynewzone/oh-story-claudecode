@@ -1,0 +1,181 @@
+{
+  "meta": {
+    "schema_version": "story-system/v1",
+    "chapter": 17,
+    "status": "accepted",
+    "bootstrap": true,
+    "bootstrap_source": "import_bootstrap.py",
+    "bootstrap_schema": "oh-import-bootstrap/v1"
+  },
+  "contract_refs": {
+    "master": "MASTER_SETTING.json",
+    "volume": "volume_001.json",
+    "chapter": "chapter_017.json",
+    "review": "chapter_017.review.json"
+  },
+  "provenance": {
+    "write_fact_role": "bootstrap_import",
+    "projection_role": "derived_read_models",
+    "legacy_state_role": "oh_tracking_seed"
+  },
+  "outline_snapshot": {
+    "planned_nodes": [
+      "江晨与钟嘉嘉合作的MV《如愿》正式在各大网站发布",
+      "发布一小时内播放量破50万、评论超3万，随后突破百万",
+      "网友弹幕大量刷屏，纷纷道歉称错怪江晨，舆论风向明显转向",
+      "吴伟在出租屋发帖污蔑江晨投机蹭热度、消费老兵，号召投诉封号",
+      "吴伟的恶意言论遭网友反向围攻，被淹没在赞美声中",
+      "话题#这盛世如您所愿#冲上热搜榜首，热度超过此前爆款《诸君，且听龙吟》",
+      "火箭军驻地官兵得知官方媒体转发MV并致敬退伍老兵，办公室全场沸腾",
+      "章首钩子：MV发布半小时，播放量正以「惊人速度飙升」——数字还在跳动，读者跟着江晨和钟嘉嘉一起盯着屏幕，被数字的上涨节奏牵着走。",
+      "爽点：官方媒体突然转发MV、配文致敬退伍老兵，火箭军驻地全场炸锅——江晨从民间爆款直接升格为官方认证，一句「这一下稳了」完成本章最高燃点。",
+      "章尾钩子：官方媒体转发一出，火箭军办公室全场沸腾——「这一下稳了！」悬念已解，但官方背书之后江晨的下一步行动留作牵引。",
+      "出场角色：江晨、钟嘉嘉、吴伟、周薄森、齐首长",
+      "字数目标：约 1438 字（原文实际）"
+    ],
+    "covered_nodes": [
+      "江晨与钟嘉嘉合作的MV《如愿》正式在各大网站发布",
+      "发布一小时内播放量破50万、评论超3万，随后突破百万",
+      "网友弹幕大量刷屏，纷纷道歉称错怪江晨，舆论风向明显转向",
+      "吴伟在出租屋发帖污蔑江晨投机蹭热度、消费老兵，号召投诉封号",
+      "吴伟的恶意言论遭网友反向围攻，被淹没在赞美声中",
+      "话题#这盛世如您所愿#冲上热搜榜首，热度超过此前爆款《诸君，且听龙吟》",
+      "火箭军驻地官兵得知官方媒体转发MV并致敬退伍老兵，办公室全场沸腾",
+      "章首钩子：MV发布半小时，播放量正以「惊人速度飙升」——数字还在跳动，读者跟着江晨和钟嘉嘉一起盯着屏幕，被数字的上涨节奏牵着走。",
+      "爽点：官方媒体突然转发MV、配文致敬退伍老兵，火箭军驻地全场炸锅——江晨从民间爆款直接升格为官方认证，一句「这一下稳了」完成本章最高燃点。",
+      "章尾钩子：官方媒体转发一出，火箭军办公室全场沸腾——「这一下稳了！」悬念已解，但官方背书之后江晨的下一步行动留作牵引。",
+      "出场角色：江晨、钟嘉嘉、吴伟、周薄森、齐首长",
+      "字数目标：约 1438 字（原文实际）"
+    ],
+    "missed_nodes": [],
+    "extra_nodes": []
+  },
+  "review_result": {
+    "blocking_count": 0
+  },
+  "fulfillment_result": {
+    "planned_nodes": [
+      "江晨与钟嘉嘉合作的MV《如愿》正式在各大网站发布",
+      "发布一小时内播放量破50万、评论超3万，随后突破百万",
+      "网友弹幕大量刷屏，纷纷道歉称错怪江晨，舆论风向明显转向",
+      "吴伟在出租屋发帖污蔑江晨投机蹭热度、消费老兵，号召投诉封号",
+      "吴伟的恶意言论遭网友反向围攻，被淹没在赞美声中",
+      "话题#这盛世如您所愿#冲上热搜榜首，热度超过此前爆款《诸君，且听龙吟》",
+      "火箭军驻地官兵得知官方媒体转发MV并致敬退伍老兵，办公室全场沸腾",
+      "章首钩子：MV发布半小时，播放量正以「惊人速度飙升」——数字还在跳动，读者跟着江晨和钟嘉嘉一起盯着屏幕，被数字的上涨节奏牵着走。",
+      "爽点：官方媒体突然转发MV、配文致敬退伍老兵，火箭军驻地全场炸锅——江晨从民间爆款直接升格为官方认证，一句「这一下稳了」完成本章最高燃点。",
+      "章尾钩子：官方媒体转发一出，火箭军办公室全场沸腾——「这一下稳了！」悬念已解，但官方背书之后江晨的下一步行动留作牵引。",
+      "出场角色：江晨、钟嘉嘉、吴伟、周薄森、齐首长",
+      "字数目标：约 1438 字（原文实际）"
+    ],
+    "covered_nodes": [
+      "江晨与钟嘉嘉合作的MV《如愿》正式在各大网站发布",
+      "发布一小时内播放量破50万、评论超3万，随后突破百万",
+      "网友弹幕大量刷屏，纷纷道歉称错怪江晨，舆论风向明显转向",
+      "吴伟在出租屋发帖污蔑江晨投机蹭热度、消费老兵，号召投诉封号",
+      "吴伟的恶意言论遭网友反向围攻，被淹没在赞美声中",
+      "话题#这盛世如您所愿#冲上热搜榜首，热度超过此前爆款《诸君，且听龙吟》",
+      "火箭军驻地官兵得知官方媒体转发MV并致敬退伍老兵，办公室全场沸腾",
+      "章首钩子：MV发布半小时，播放量正以「惊人速度飙升」——数字还在跳动，读者跟着江晨和钟嘉嘉一起盯着屏幕，被数字的上涨节奏牵着走。",
+      "爽点：官方媒体突然转发MV、配文致敬退伍老兵，火箭军驻地全场炸锅——江晨从民间爆款直接升格为官方认证，一句「这一下稳了」完成本章最高燃点。",
+      "章尾钩子：官方媒体转发一出，火箭军办公室全场沸腾——「这一下稳了！」悬念已解，但官方背书之后江晨的下一步行动留作牵引。",
+      "出场角色：江晨、钟嘉嘉、吴伟、周薄森、齐首长",
+      "字数目标：约 1438 字（原文实际）"
+    ],
+    "missed_nodes": [],
+    "extra_nodes": []
+  },
+  "disambiguation_result": {
+    "pending": []
+  },
+  "extraction_result": {
+    "accepted_events": [
+      {
+        "event_id": "bootstrap-ch017-loop-F041",
+        "chapter": 17,
+        "event_type": "open_loop_created",
+        "subject": "官方媒体介入背书，暗示江晨后续可能获得更高层的认可或资源",
+        "payload": {
+          "content": "官方媒体介入背书，暗示江晨后续可能获得更高层的认可或资源"
+        }
+      },
+      {
+        "event_id": "bootstrap-ch017-time-77d8",
+        "chapter": 17,
+        "event_type": "world_rule_revealed",
+        "subject": "timeline",
+        "payload": {
+          "time_anchor": "MV发布半小时后：播放量飙升中，钟嘉嘉与江晨在文工团办公室实时盯屏",
+          "timeline": "MV发布半小时后：播放量飙升中，钟嘉嘉与江晨在文工团办公室实时盯屏"
+        }
+      },
+      {
+        "event_id": "bootstrap-ch017-time-d1f9",
+        "chapter": 17,
+        "event_type": "world_rule_revealed",
+        "subject": "timeline",
+        "payload": {
+          "time_anchor": "剧情摘要",
+          "timeline": "剧情摘要"
+        }
+      },
+      {
+        "event_id": "bootstrap-ch017-time-5aea",
+        "chapter": 17,
+        "event_type": "world_rule_revealed",
+        "subject": "timeline",
+        "payload": {
+          "time_anchor": "发布约一小时：播放量破50万，评论超3万",
+          "timeline": "发布约一小时：播放量破50万，评论超3万"
+        }
+      },
+      {
+        "event_id": "bootstrap-ch017-time-f4de",
+        "chapter": 17,
+        "event_type": "world_rule_revealed",
+        "subject": "timeline",
+        "payload": {
+          "time_anchor": "同期（地点切换）：吴伟在出租屋发帖污蔑，随即被淹没",
+          "timeline": "同期（地点切换）：吴伟在出租屋发帖污蔑，随即被淹没"
+        }
+      },
+      {
+        "event_id": "bootstrap-ch017-time-7c95",
+        "chapter": 17,
+        "event_type": "world_rule_revealed",
+        "subject": "timeline",
+        "payload": {
+          "time_anchor": "同期（地点切换）：火箭军驻地办公室收到官方媒体转发消息，全场沸腾",
+          "timeline": "同期（地点切换）：火箭军驻地办公室收到官方媒体转发消息，全场沸腾"
+        }
+      },
+      {
+        "event_id": "bootstrap-ch017-time-89b4",
+        "chapter": 17,
+        "event_type": "world_rule_revealed",
+        "subject": "timeline",
+        "payload": {
+          "time_anchor": "短时间内：播放量突破百万，话题冲上热搜榜首",
+          "timeline": "短时间内：播放量突破百万，话题冲上热搜榜首"
+        }
+      }
+    ],
+    "state_deltas": [],
+    "entity_deltas": [],
+    "entities_appeared": [],
+    "scenes": [],
+    "chapter_meta": {
+      "title": "舆论反转",
+      "word_count": 1750
+    },
+    "dominant_strand": "quest",
+    "summary_text": "## 剧情摘要\n江晨坐在文工团办公室的椅子上，目不转睛地盯着电脑屏幕。\n"
+  },
+  "projection_status": {
+    "state": "done",
+    "index": "done",
+    "summary": "done",
+    "memory": "done",
+    "vector": "skipped"
+  }
+}

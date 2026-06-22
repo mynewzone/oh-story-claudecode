@@ -1,0 +1,40 @@
+[
+  {
+    "event_id": "bootstrap-ch003-loop-F007",
+    "chapter": 3,
+    "event_type": "open_loop_created",
+    "subject": "群友询问「这导弹实战画面，是可以公布的吗？」「这应该是机密吧？」——暗示后续可能",
+    "payload": {
+      "content": "群友询问「这导弹实战画面，是可以公布的吗？」「这应该是机密吧？」——暗示后续可能围绕视频内容是否涉密产生风波"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch003-loop-F008",
+    "chapter": 3,
+    "event_type": "open_loop_created",
+    "subject": "「这个江晨是谁？」——江晨身份尚未在本章揭开，为后续角色展开留下悬念",
+    "payload": {
+      "content": "「这个江晨是谁？」——江晨身份尚未在本章揭开，为后续角色展开留下悬念"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch003-time-7549",
+    "chapter": 3,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "事件发生顺序：帖子被顶热→转发至军迷群→群内批评举报高潮→李林发言反驳→甩出链接→群友依次观看视频→舆论逆转",
+      "timeline": "事件发生顺序：帖子被顶热→转发至军迷群→群内批评举报高潮→李林发言反驳→甩出链接→群友依次观看视频→舆论逆转"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch003-time-d1f9",
+    "chapter": 3,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "剧情摘要",
+      "timeline": "剧情摘要"
+    }
+  }
+]

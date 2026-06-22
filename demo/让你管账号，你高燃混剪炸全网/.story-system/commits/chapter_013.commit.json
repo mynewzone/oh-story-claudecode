@@ -1,0 +1,189 @@
+{
+  "meta": {
+    "schema_version": "story-system/v1",
+    "chapter": 13,
+    "status": "accepted",
+    "bootstrap": true,
+    "bootstrap_source": "import_bootstrap.py",
+    "bootstrap_schema": "oh-import-bootstrap/v1"
+  },
+  "contract_refs": {
+    "master": "MASTER_SETTING.json",
+    "volume": "volume_001.json",
+    "chapter": "chapter_013.json",
+    "review": "chapter_013.review.json"
+  },
+  "provenance": {
+    "write_fact_role": "bootstrap_import",
+    "projection_role": "derived_read_models",
+    "legacy_state_role": "oh_tracking_seed"
+  },
+  "outline_snapshot": {
+    "planned_nodes": [
+      "江晨抖手粉丝突破120万，发布为退伍老兵创作歌曲MV的预告视频",
+      "预告视频十几分钟内播放量破50万，点赞十分钟内破10万",
+      "评论区出现两极分化：大多数粉丝支持，少数声音质疑炒作",
+      "文工团军官周薄森看到预告，陷入对舆论风险和军队形象的担忧",
+      "周薄森因下属汇报工作被打断，暂时搁置对江晨的处置考量",
+      "小博主吴伟看到预告，判断这是炒作机会，录制指控视频",
+      "吴伟在流量高峰期发布攻击视频并@大V，主动引爆舆论争议",
+      "章首钩子：江晨120万粉丝账号的预告视频像炸弹一样引爆评论区，热度直线攀升。",
+      "爽点：吴伟一边嘴角勾起得意笑容，一边对镜头声嘶力竭指控江晨\"消费老兵\"，恶意炒作的嘴脸被写得极为鲜明。",
+      "章尾钩子：吴伟制作完毕攻击视频，选在流量高峰期发布并@大V，一场有预谋的舆论风暴即将到来。",
+      "出场角色：江晨、周薄森、吴伟",
+      "字数目标：约 1615 字（原文实际）"
+    ],
+    "covered_nodes": [
+      "江晨抖手粉丝突破120万，发布为退伍老兵创作歌曲MV的预告视频",
+      "预告视频十几分钟内播放量破50万，点赞十分钟内破10万",
+      "评论区出现两极分化：大多数粉丝支持，少数声音质疑炒作",
+      "文工团军官周薄森看到预告，陷入对舆论风险和军队形象的担忧",
+      "周薄森因下属汇报工作被打断，暂时搁置对江晨的处置考量",
+      "小博主吴伟看到预告，判断这是炒作机会，录制指控视频",
+      "吴伟在流量高峰期发布攻击视频并@大V，主动引爆舆论争议",
+      "章首钩子：江晨120万粉丝账号的预告视频像炸弹一样引爆评论区，热度直线攀升。",
+      "爽点：吴伟一边嘴角勾起得意笑容，一边对镜头声嘶力竭指控江晨\"消费老兵\"，恶意炒作的嘴脸被写得极为鲜明。",
+      "章尾钩子：吴伟制作完毕攻击视频，选在流量高峰期发布并@大V，一场有预谋的舆论风暴即将到来。",
+      "出场角色：江晨、周薄森、吴伟",
+      "字数目标：约 1615 字（原文实际）"
+    ],
+    "missed_nodes": [],
+    "extra_nodes": []
+  },
+  "review_result": {
+    "blocking_count": 0
+  },
+  "fulfillment_result": {
+    "planned_nodes": [
+      "江晨抖手粉丝突破120万，发布为退伍老兵创作歌曲MV的预告视频",
+      "预告视频十几分钟内播放量破50万，点赞十分钟内破10万",
+      "评论区出现两极分化：大多数粉丝支持，少数声音质疑炒作",
+      "文工团军官周薄森看到预告，陷入对舆论风险和军队形象的担忧",
+      "周薄森因下属汇报工作被打断，暂时搁置对江晨的处置考量",
+      "小博主吴伟看到预告，判断这是炒作机会，录制指控视频",
+      "吴伟在流量高峰期发布攻击视频并@大V，主动引爆舆论争议",
+      "章首钩子：江晨120万粉丝账号的预告视频像炸弹一样引爆评论区，热度直线攀升。",
+      "爽点：吴伟一边嘴角勾起得意笑容，一边对镜头声嘶力竭指控江晨\"消费老兵\"，恶意炒作的嘴脸被写得极为鲜明。",
+      "章尾钩子：吴伟制作完毕攻击视频，选在流量高峰期发布并@大V，一场有预谋的舆论风暴即将到来。",
+      "出场角色：江晨、周薄森、吴伟",
+      "字数目标：约 1615 字（原文实际）"
+    ],
+    "covered_nodes": [
+      "江晨抖手粉丝突破120万，发布为退伍老兵创作歌曲MV的预告视频",
+      "预告视频十几分钟内播放量破50万，点赞十分钟内破10万",
+      "评论区出现两极分化：大多数粉丝支持，少数声音质疑炒作",
+      "文工团军官周薄森看到预告，陷入对舆论风险和军队形象的担忧",
+      "周薄森因下属汇报工作被打断，暂时搁置对江晨的处置考量",
+      "小博主吴伟看到预告，判断这是炒作机会，录制指控视频",
+      "吴伟在流量高峰期发布攻击视频并@大V，主动引爆舆论争议",
+      "章首钩子：江晨120万粉丝账号的预告视频像炸弹一样引爆评论区，热度直线攀升。",
+      "爽点：吴伟一边嘴角勾起得意笑容，一边对镜头声嘶力竭指控江晨\"消费老兵\"，恶意炒作的嘴脸被写得极为鲜明。",
+      "章尾钩子：吴伟制作完毕攻击视频，选在流量高峰期发布并@大V，一场有预谋的舆论风暴即将到来。",
+      "出场角色：江晨、周薄森、吴伟",
+      "字数目标：约 1615 字（原文实际）"
+    ],
+    "missed_nodes": [],
+    "extra_nodes": []
+  },
+  "disambiguation_result": {
+    "pending": []
+  },
+  "extraction_result": {
+    "accepted_events": [
+      {
+        "event_id": "bootstrap-ch013-loop-F032",
+        "chapter": 13,
+        "event_type": "open_loop_created",
+        "subject": "周薄森担忧江晨未经报备擅自宣布计划，暗示后续可能有上级介入或组织层面的压力",
+        "payload": {
+          "content": "周薄森担忧江晨未经报备擅自宣布计划，暗示后续可能有上级介入或组织层面的压力"
+        }
+      },
+      {
+        "event_id": "bootstrap-ch013-loop-F033",
+        "chapter": 13,
+        "event_type": "open_loop_created",
+        "subject": "吴伟@大V并选流量高峰期发布，预示舆论风波将在下一章大规模扩散",
+        "payload": {
+          "content": "吴伟@大V并选流量高峰期发布，预示舆论风波将在下一章大规模扩散"
+        }
+      },
+      {
+        "event_id": "bootstrap-ch013-loop-F034",
+        "chapter": 13,
+        "event_type": "open_loop_created",
+        "subject": "吴伟提到江晨背后站着火箭军形象，与周薄森的顾虑一致，暗示此事可能上升为军队公关危",
+        "payload": {
+          "content": "吴伟提到江晨背后站着火箭军形象，与周薄森的顾虑一致，暗示此事可能上升为军队公关危机"
+        }
+      },
+      {
+        "event_id": "bootstrap-ch013-time-d1f9",
+        "chapter": 13,
+        "event_type": "world_rule_revealed",
+        "subject": "timeline",
+        "payload": {
+          "time_anchor": "剧情摘要",
+          "timeline": "剧情摘要"
+        }
+      },
+      {
+        "event_id": "bootstrap-ch013-time-edb1",
+        "chapter": 13,
+        "event_type": "world_rule_revealed",
+        "subject": "timeline",
+        "payload": {
+          "time_anchor": "发布后约十几分钟：播放量破50万",
+          "timeline": "发布后约十几分钟：播放量破50万"
+        }
+      },
+      {
+        "event_id": "bootstrap-ch013-time-67ac",
+        "chapter": 13,
+        "event_type": "world_rule_revealed",
+        "subject": "timeline",
+        "payload": {
+          "time_anchor": "同一时间段：吴伟在出租屋录制并发布攻击视频",
+          "timeline": "同一时间段：吴伟在出租屋录制并发布攻击视频"
+        }
+      },
+      {
+        "event_id": "bootstrap-ch013-time-b13c",
+        "chapter": 13,
+        "event_type": "world_rule_revealed",
+        "subject": "timeline",
+        "payload": {
+          "time_anchor": "同一时间段：周薄森在文工团办公室看到预告，被下属打断沉思",
+          "timeline": "同一时间段：周薄森在文工团办公室看到预告，被下属打断沉思"
+        }
+      },
+      {
+        "event_id": "bootstrap-ch013-time-0d56",
+        "chapter": 13,
+        "event_type": "world_rule_revealed",
+        "subject": "timeline",
+        "payload": {
+          "time_anchor": "江晨发布预告视频后约10分钟：点赞破10万",
+          "timeline": "江晨发布预告视频后约10分钟：点赞破10万"
+        }
+      }
+    ],
+    "state_deltas": [],
+    "entity_deltas": [],
+    "entities_appeared": [],
+    "scenes": [],
+    "chapter_meta": {
+      "title": "争议",
+      "word_count": 1903
+    },
+    "dominant_strand": "quest",
+    "summary_text": "## 剧情摘要\n经过了之前《诸君，且听龙吟！》的热度，如今，江晨的抖手粉丝数已经突破了 120 万。\n"
+  },
+  "projection_status": {
+    "state": "done",
+    "index": "done",
+    "summary": "done",
+    "memory": "done",
+    "vector": "skipped"
+  }
+}

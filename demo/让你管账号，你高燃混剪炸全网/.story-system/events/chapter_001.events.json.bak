@@ -1,0 +1,59 @@
+[
+  {
+    "event_id": "bootstrap-ch001-loop-F001",
+    "chapter": 1,
+    "event_type": "open_loop_created",
+    "subject": "系统发布5天100万粉丝任务，远超江晨前世第一个百万账号一个多月的速度，难度悬念",
+    "payload": {
+      "content": "系统发布5天100万粉丝任务，远超江晨前世第一个百万账号一个多月的速度，难度悬念留待后续章节解决"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch001-loop-F002",
+    "chapter": 1,
+    "event_type": "open_loop_created",
+    "subject": "《中国军魂》伴奏已获得，江晨计划用其制作军宣MV，首支爆款内容雏形已定",
+    "payload": {
+      "content": "《中国军魂》伴奏已获得，江晨计划用其制作军宣MV，首支爆款内容雏形已定"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch001-loop-F003",
+    "chapter": 1,
+    "event_type": "open_loop_created",
+    "subject": "前世因胃癌英年早逝、公司即将上市时去世，暗示主角有强烈的遗憾驱动力",
+    "payload": {
+      "content": "前世因胃癌英年早逝、公司即将上市时去世，暗示主角有强烈的遗憾驱动力"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch001-time-3d6e",
+    "chapter": 1,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "5天内：系统任务截止期限，需将账号粉丝提升至100万",
+      "timeline": "5天内：系统任务截止期限，需将账号粉丝提升至100万"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch001-time-7ea5",
+    "chapter": 1,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "今天：江晨在火箭军文工团正式报到（故事开始当日）",
+      "timeline": "今天：江晨在火箭军文工团正式报到（故事开始当日）"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch001-time-2f77",
+    "chapter": 1,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "剧情摘要",
+      "timeline": "剧情摘要"
+    }
+  }
+]

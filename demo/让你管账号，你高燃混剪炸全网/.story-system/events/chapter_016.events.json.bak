@@ -1,0 +1,95 @@
+[
+  {
+    "event_id": "bootstrap-ch016-state-江晨",
+    "chapter": 16,
+    "event_type": "character_state_changed",
+    "subject": "江晨",
+    "payload": {
+      "entity_id": "江晨",
+      "field": "status_note",
+      "new": "status_note → 《如愿》上线，口碑全网翻盘"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch016-state-江晨",
+    "chapter": 16,
+    "event_type": "character_state_changed",
+    "subject": "江晨",
+    "payload": {
+      "entity_id": "江晨",
+      "field": "status_note",
+      "new": "status_note → 《如愿》上线，口碑全网翻盘"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch016-state-钟嘉嘉",
+    "chapter": 16,
+    "event_type": "character_state_changed",
+    "subject": "钟嘉嘉",
+    "payload": {
+      "entity_id": "钟嘉嘉",
+      "field": "status_note",
+      "new": "status_note → 同台演《如愿》MV"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch016-state-钟嘉嘉",
+    "chapter": 16,
+    "event_type": "character_state_changed",
+    "subject": "钟嘉嘉",
+    "payload": {
+      "entity_id": "钟嘉嘉",
+      "field": "status_note",
+      "new": "status_note → 同台演《如愿》MV"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch016-loop-F040",
+    "chapter": 16,
+    "event_type": "open_loop_created",
+    "subject": "钟嘉嘉以MV女主角身份首次登场，后续可能成为与江晨有交集的新角色",
+    "payload": {
+      "content": "钟嘉嘉以MV女主角身份首次登场，后续可能成为与江晨有交集的新角色"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch016-time-2f77",
+    "chapter": 16,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "剧情摘要",
+      "timeline": "剧情摘要"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch016-time-230f",
+    "chapter": 16,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "江晨发布视频（当日）",
+      "timeline": "江晨发布视频（当日）"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch016-time-ad28",
+    "chapter": 16,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "视频播放期间弹幕实时变化（同一时段内）",
+      "timeline": "视频播放期间弹幕实时变化（同一时段内）"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch016-time-421e",
+    "chapter": 16,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "视频结束后网友反应（同日）",
+      "timeline": "视频结束后网友反应（同日）"
+    }
+  }
+]

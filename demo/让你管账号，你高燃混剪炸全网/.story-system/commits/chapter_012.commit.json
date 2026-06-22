@@ -1,0 +1,203 @@
+{
+  "meta": {
+    "schema_version": "story-system/v1",
+    "chapter": 12,
+    "status": "accepted",
+    "bootstrap": true,
+    "bootstrap_source": "import_bootstrap.py",
+    "bootstrap_schema": "oh-import-bootstrap/v1"
+  },
+  "contract_refs": {
+    "master": "MASTER_SETTING.json",
+    "volume": "volume_001.json",
+    "chapter": "chapter_012.json",
+    "review": "chapter_012.review.json"
+  },
+  "provenance": {
+    "write_fact_role": "bootstrap_import",
+    "projection_role": "derived_read_models",
+    "legacy_state_role": "oh_tracking_seed"
+  },
+  "outline_snapshot": {
+    "planned_nodes": [
+      "江晨电话让钟嘉嘉发资料，钟嘉嘉直接挂断电话亲自赶来",
+      "钟嘉嘉乘军车抵达火箭军营地，老守卫认出她并办理入营手续",
+      "钟嘉嘉进入江晨办公室，交接U盘资料，两人轻松互动",
+      "江晨和钟嘉嘉共同观看老兵采访视频，被老兵事迹触动",
+      "江晨感叹老兵的牺牲与奉献，钟嘉嘉说「他们才是真正的偶像」",
+      "江晨回忆上一世掌握二十余个爆款账号的经历，萌生两世以来最强烈的创作冲动",
+      "江晨决定结合系统奖励的《如愿》伴奏制作致敬老兵视频，感谢钟嘉嘉提供素材",
+      "江晨在抖手app发布预告视频，宣布将创作一首致敬老兵的歌曲并制作MV",
+      "章首钩子：江晨本想让钟嘉嘉发电子文件，话没说完对方已挂断电话直接赶来，意外引发两人的近距离互动。",
+      "爽点：江晨看完老兵视频，两世积累的创作本能被彻底点燃，决心以《如愿》致敬真正的英雄。",
+      "章尾钩子：江晨在抖手发出预告，宣布即将献上一首振奋人心的歌曲向老兵致敬——正式为爆款内容的诞生埋下悬念。",
+      "出场角色：江晨、钟嘉嘉",
+      "字数目标：约 1729 字（原文实际）"
+    ],
+    "covered_nodes": [
+      "江晨电话让钟嘉嘉发资料，钟嘉嘉直接挂断电话亲自赶来",
+      "钟嘉嘉乘军车抵达火箭军营地，老守卫认出她并办理入营手续",
+      "钟嘉嘉进入江晨办公室，交接U盘资料，两人轻松互动",
+      "江晨和钟嘉嘉共同观看老兵采访视频，被老兵事迹触动",
+      "江晨感叹老兵的牺牲与奉献，钟嘉嘉说「他们才是真正的偶像」",
+      "江晨回忆上一世掌握二十余个爆款账号的经历，萌生两世以来最强烈的创作冲动",
+      "江晨决定结合系统奖励的《如愿》伴奏制作致敬老兵视频，感谢钟嘉嘉提供素材",
+      "江晨在抖手app发布预告视频，宣布将创作一首致敬老兵的歌曲并制作MV",
+      "章首钩子：江晨本想让钟嘉嘉发电子文件，话没说完对方已挂断电话直接赶来，意外引发两人的近距离互动。",
+      "爽点：江晨看完老兵视频，两世积累的创作本能被彻底点燃，决心以《如愿》致敬真正的英雄。",
+      "章尾钩子：江晨在抖手发出预告，宣布即将献上一首振奋人心的歌曲向老兵致敬——正式为爆款内容的诞生埋下悬念。",
+      "出场角色：江晨、钟嘉嘉",
+      "字数目标：约 1729 字（原文实际）"
+    ],
+    "missed_nodes": [],
+    "extra_nodes": []
+  },
+  "review_result": {
+    "blocking_count": 0
+  },
+  "fulfillment_result": {
+    "planned_nodes": [
+      "江晨电话让钟嘉嘉发资料，钟嘉嘉直接挂断电话亲自赶来",
+      "钟嘉嘉乘军车抵达火箭军营地，老守卫认出她并办理入营手续",
+      "钟嘉嘉进入江晨办公室，交接U盘资料，两人轻松互动",
+      "江晨和钟嘉嘉共同观看老兵采访视频，被老兵事迹触动",
+      "江晨感叹老兵的牺牲与奉献，钟嘉嘉说「他们才是真正的偶像」",
+      "江晨回忆上一世掌握二十余个爆款账号的经历，萌生两世以来最强烈的创作冲动",
+      "江晨决定结合系统奖励的《如愿》伴奏制作致敬老兵视频，感谢钟嘉嘉提供素材",
+      "江晨在抖手app发布预告视频，宣布将创作一首致敬老兵的歌曲并制作MV",
+      "章首钩子：江晨本想让钟嘉嘉发电子文件，话没说完对方已挂断电话直接赶来，意外引发两人的近距离互动。",
+      "爽点：江晨看完老兵视频，两世积累的创作本能被彻底点燃，决心以《如愿》致敬真正的英雄。",
+      "章尾钩子：江晨在抖手发出预告，宣布即将献上一首振奋人心的歌曲向老兵致敬——正式为爆款内容的诞生埋下悬念。",
+      "出场角色：江晨、钟嘉嘉",
+      "字数目标：约 1729 字（原文实际）"
+    ],
+    "covered_nodes": [
+      "江晨电话让钟嘉嘉发资料，钟嘉嘉直接挂断电话亲自赶来",
+      "钟嘉嘉乘军车抵达火箭军营地，老守卫认出她并办理入营手续",
+      "钟嘉嘉进入江晨办公室，交接U盘资料，两人轻松互动",
+      "江晨和钟嘉嘉共同观看老兵采访视频，被老兵事迹触动",
+      "江晨感叹老兵的牺牲与奉献，钟嘉嘉说「他们才是真正的偶像」",
+      "江晨回忆上一世掌握二十余个爆款账号的经历，萌生两世以来最强烈的创作冲动",
+      "江晨决定结合系统奖励的《如愿》伴奏制作致敬老兵视频，感谢钟嘉嘉提供素材",
+      "江晨在抖手app发布预告视频，宣布将创作一首致敬老兵的歌曲并制作MV",
+      "章首钩子：江晨本想让钟嘉嘉发电子文件，话没说完对方已挂断电话直接赶来，意外引发两人的近距离互动。",
+      "爽点：江晨看完老兵视频，两世积累的创作本能被彻底点燃，决心以《如愿》致敬真正的英雄。",
+      "章尾钩子：江晨在抖手发出预告，宣布即将献上一首振奋人心的歌曲向老兵致敬——正式为爆款内容的诞生埋下悬念。",
+      "出场角色：江晨、钟嘉嘉",
+      "字数目标：约 1729 字（原文实际）"
+    ],
+    "missed_nodes": [],
+    "extra_nodes": []
+  },
+  "disambiguation_result": {
+    "pending": []
+  },
+  "extraction_result": {
+    "accepted_events": [
+      {
+        "event_id": "bootstrap-ch012-loop-F029",
+        "chapter": 12,
+        "event_type": "open_loop_created",
+        "subject": "系统奖励的《如愿》伴奏与老兵主题契合，预示后续将产出一首高传播度的致敬歌曲",
+        "payload": {
+          "content": "系统奖励的《如愿》伴奏与老兵主题契合，预示后续将产出一首高传播度的致敬歌曲"
+        }
+      },
+      {
+        "event_id": "bootstrap-ch012-loop-F030",
+        "chapter": 12,
+        "event_type": "open_loop_created",
+        "subject": "江晨在抖手发布预告，暗示后续视频/MV上线后的流量爆发",
+        "payload": {
+          "content": "江晨在抖手发布预告，暗示后续视频/MV上线后的流量爆发"
+        }
+      },
+      {
+        "event_id": "bootstrap-ch012-loop-F031",
+        "chapter": 12,
+        "event_type": "open_loop_created",
+        "subject": "钟嘉嘉心跳加快、脚步不自觉加快去见江晨，江晨直呼「嘉嘉」，两人情感线持续升温",
+        "payload": {
+          "content": "钟嘉嘉心跳加快、脚步不自觉加快去见江晨，江晨直呼「嘉嘉」，两人情感线持续升温"
+        }
+      },
+      {
+        "event_id": "bootstrap-ch012-time-fd36",
+        "chapter": 12,
+        "event_type": "world_rule_revealed",
+        "subject": "timeline",
+        "payload": {
+          "time_anchor": "两人观看老兵视频后江晨确定创作方向（同日）",
+          "timeline": "两人观看老兵视频后江晨确定创作方向（同日）"
+        }
+      },
+      {
+        "event_id": "bootstrap-ch012-time-d1f9",
+        "chapter": 12,
+        "event_type": "world_rule_revealed",
+        "subject": "timeline",
+        "payload": {
+          "time_anchor": "剧情摘要",
+          "timeline": "剧情摘要"
+        }
+      },
+      {
+        "event_id": "bootstrap-ch012-time-698c",
+        "chapter": 12,
+        "event_type": "world_rule_revealed",
+        "subject": "timeline",
+        "payload": {
+          "time_anchor": "江晨当日在抖手发布预告视频（同日）",
+          "timeline": "江晨当日在抖手发布预告视频（同日）"
+        }
+      },
+      {
+        "event_id": "bootstrap-ch012-time-89e2",
+        "chapter": 12,
+        "event_type": "world_rule_revealed",
+        "subject": "timeline",
+        "payload": {
+          "time_anchor": "江晨致电钟嘉嘉索要资料（章节起点）",
+          "timeline": "江晨致电钟嘉嘉索要资料（章节起点）"
+        }
+      },
+      {
+        "event_id": "bootstrap-ch012-time-7903",
+        "chapter": 12,
+        "event_type": "world_rule_revealed",
+        "subject": "timeline",
+        "payload": {
+          "time_anchor": "钟嘉嘉抵达营地、办手续、进入江晨办公室（同日）",
+          "timeline": "钟嘉嘉抵达营地、办手续、进入江晨办公室（同日）"
+        }
+      },
+      {
+        "event_id": "bootstrap-ch012-time-e652",
+        "chapter": 12,
+        "event_type": "world_rule_revealed",
+        "subject": "timeline",
+        "payload": {
+          "time_anchor": "钟嘉嘉立即出发，乘军车赶往营地（与上一幕同时进行）",
+          "timeline": "钟嘉嘉立即出发，乘军车赶往营地（与上一幕同时进行）"
+        }
+      }
+    ],
+    "state_deltas": [],
+    "entity_deltas": [],
+    "entities_appeared": [],
+    "scenes": [],
+    "chapter_meta": {
+      "title": "他们才是真正的偶像啊",
+      "word_count": 2067
+    },
+    "dominant_strand": "quest",
+    "summary_text": "## 剧情摘要\n江晨继续说道：“你把相关的采访视频发过来吧，我先构思一下。”\n"
+  },
+  "projection_status": {
+    "state": "done",
+    "index": "done",
+    "summary": "done",
+    "memory": "done",
+    "vector": "skipped"
+  }
+}

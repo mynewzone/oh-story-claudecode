@@ -1,0 +1,216 @@
+{
+  "meta": {
+    "schema_version": "story-system/v1",
+    "chapter": 11,
+    "status": "accepted",
+    "bootstrap": true,
+    "bootstrap_source": "import_bootstrap.py",
+    "bootstrap_schema": "oh-import-bootstrap/v1"
+  },
+  "contract_refs": {
+    "master": "MASTER_SETTING.json",
+    "volume": "volume_001.json",
+    "chapter": "chapter_011.json",
+    "review": "chapter_011.review.json"
+  },
+  "provenance": {
+    "write_fact_role": "bootstrap_import",
+    "projection_role": "derived_read_models",
+    "legacy_state_role": "oh_tracking_seed"
+  },
+  "outline_snapshot": {
+    "planned_nodes": [
+      "火箭军将《亮剑》作为宣传曲并原版视频作宣传片，全网引发轰动，二创热潮涌现",
+      "火箭军抖音账号粉丝即将突破100万，系统结算上一任务",
+      "系统奖励天王级嗓音、《如愿》伴奏、10万现金、华国国运+10000，并即时触发多项国家提升（航母研发缩短5年、芯片人才效率+10%等）",
+      "周薄森神秘递上最新《军报》，内有钟嘉嘉署名的专题报道，高度评价江晨作品",
+      "钟嘉嘉主动来电邀功，聊及老兵慰问活动新闻稿反响寥寥（点赞不到千），与《亮剑》相关微博30万点赞形成强烈反差",
+      "江晨萌生以老兵话题制作新视频的想法，并关联到系统奖励的《如愿》伴奏",
+      "系统下达新任务：制作百岁老兵主题Vlog，全网话题热度300万+",
+      "江晨邀请钟嘉嘉提供老兵素材，双方确定合作方向",
+      "章首钩子：火箭军官宣《亮剑》为宣传曲，全网轰动，系统任务结算在即——开篇即爽。",
+      "爽点：国运+10000生效瞬间，系统连刷多条国家级提升（航母、芯片、大学排名、军训效果），江晨感叹\"直接点国家技能树\"。",
+      "章尾钩子：系统同步下达百岁老兵Vlog任务，江晨与钟嘉嘉当即拍板合作，悬念指向：这期视频能否引爆300万+热度？",
+      "出场角色：江晨、周薄森、钟嘉嘉",
+      "字数目标：约 1766 字（原文实际）"
+    ],
+    "covered_nodes": [
+      "火箭军将《亮剑》作为宣传曲并原版视频作宣传片，全网引发轰动，二创热潮涌现",
+      "火箭军抖音账号粉丝即将突破100万，系统结算上一任务",
+      "系统奖励天王级嗓音、《如愿》伴奏、10万现金、华国国运+10000，并即时触发多项国家提升（航母研发缩短5年、芯片人才效率+10%等）",
+      "周薄森神秘递上最新《军报》，内有钟嘉嘉署名的专题报道，高度评价江晨作品",
+      "钟嘉嘉主动来电邀功，聊及老兵慰问活动新闻稿反响寥寥（点赞不到千），与《亮剑》相关微博30万点赞形成强烈反差",
+      "江晨萌生以老兵话题制作新视频的想法，并关联到系统奖励的《如愿》伴奏",
+      "系统下达新任务：制作百岁老兵主题Vlog，全网话题热度300万+",
+      "江晨邀请钟嘉嘉提供老兵素材，双方确定合作方向",
+      "章首钩子：火箭军官宣《亮剑》为宣传曲，全网轰动，系统任务结算在即——开篇即爽。",
+      "爽点：国运+10000生效瞬间，系统连刷多条国家级提升（航母、芯片、大学排名、军训效果），江晨感叹\"直接点国家技能树\"。",
+      "章尾钩子：系统同步下达百岁老兵Vlog任务，江晨与钟嘉嘉当即拍板合作，悬念指向：这期视频能否引爆300万+热度？",
+      "出场角色：江晨、周薄森、钟嘉嘉",
+      "字数目标：约 1766 字（原文实际）"
+    ],
+    "missed_nodes": [],
+    "extra_nodes": []
+  },
+  "review_result": {
+    "blocking_count": 0
+  },
+  "fulfillment_result": {
+    "planned_nodes": [
+      "火箭军将《亮剑》作为宣传曲并原版视频作宣传片，全网引发轰动，二创热潮涌现",
+      "火箭军抖音账号粉丝即将突破100万，系统结算上一任务",
+      "系统奖励天王级嗓音、《如愿》伴奏、10万现金、华国国运+10000，并即时触发多项国家提升（航母研发缩短5年、芯片人才效率+10%等）",
+      "周薄森神秘递上最新《军报》，内有钟嘉嘉署名的专题报道，高度评价江晨作品",
+      "钟嘉嘉主动来电邀功，聊及老兵慰问活动新闻稿反响寥寥（点赞不到千），与《亮剑》相关微博30万点赞形成强烈反差",
+      "江晨萌生以老兵话题制作新视频的想法，并关联到系统奖励的《如愿》伴奏",
+      "系统下达新任务：制作百岁老兵主题Vlog，全网话题热度300万+",
+      "江晨邀请钟嘉嘉提供老兵素材，双方确定合作方向",
+      "章首钩子：火箭军官宣《亮剑》为宣传曲，全网轰动，系统任务结算在即——开篇即爽。",
+      "爽点：国运+10000生效瞬间，系统连刷多条国家级提升（航母、芯片、大学排名、军训效果），江晨感叹\"直接点国家技能树\"。",
+      "章尾钩子：系统同步下达百岁老兵Vlog任务，江晨与钟嘉嘉当即拍板合作，悬念指向：这期视频能否引爆300万+热度？",
+      "出场角色：江晨、周薄森、钟嘉嘉",
+      "字数目标：约 1766 字（原文实际）"
+    ],
+    "covered_nodes": [
+      "火箭军将《亮剑》作为宣传曲并原版视频作宣传片，全网引发轰动，二创热潮涌现",
+      "火箭军抖音账号粉丝即将突破100万，系统结算上一任务",
+      "系统奖励天王级嗓音、《如愿》伴奏、10万现金、华国国运+10000，并即时触发多项国家提升（航母研发缩短5年、芯片人才效率+10%等）",
+      "周薄森神秘递上最新《军报》，内有钟嘉嘉署名的专题报道，高度评价江晨作品",
+      "钟嘉嘉主动来电邀功，聊及老兵慰问活动新闻稿反响寥寥（点赞不到千），与《亮剑》相关微博30万点赞形成强烈反差",
+      "江晨萌生以老兵话题制作新视频的想法，并关联到系统奖励的《如愿》伴奏",
+      "系统下达新任务：制作百岁老兵主题Vlog，全网话题热度300万+",
+      "江晨邀请钟嘉嘉提供老兵素材，双方确定合作方向",
+      "章首钩子：火箭军官宣《亮剑》为宣传曲，全网轰动，系统任务结算在即——开篇即爽。",
+      "爽点：国运+10000生效瞬间，系统连刷多条国家级提升（航母、芯片、大学排名、军训效果），江晨感叹\"直接点国家技能树\"。",
+      "章尾钩子：系统同步下达百岁老兵Vlog任务，江晨与钟嘉嘉当即拍板合作，悬念指向：这期视频能否引爆300万+热度？",
+      "出场角色：江晨、周薄森、钟嘉嘉",
+      "字数目标：约 1766 字（原文实际）"
+    ],
+    "missed_nodes": [],
+    "extra_nodes": []
+  },
+  "disambiguation_result": {
+    "pending": []
+  },
+  "extraction_result": {
+    "accepted_events": [
+      {
+        "event_id": "bootstrap-ch011-state-钟嘉嘉",
+        "chapter": 11,
+        "event_type": "character_state_changed",
+        "subject": "钟嘉嘉",
+        "payload": {
+          "entity_id": "钟嘉嘉",
+          "field": "status_note",
+          "new": "status_note → status_note → 转为江晨新项目合作伙伴，亲自送素材"
+        }
+      },
+      {
+        "event_id": "bootstrap-ch011-state-钟嘉嘉",
+        "chapter": 11,
+        "event_type": "character_state_changed",
+        "subject": "钟嘉嘉",
+        "payload": {
+          "entity_id": "钟嘉嘉",
+          "field": "status_note",
+          "new": "status_note → status_note → 转为江晨新项目合作伙伴，亲自送素材"
+        }
+      },
+      {
+        "event_id": "bootstrap-ch011-loop-F026",
+        "chapter": 11,
+        "event_type": "open_loop_created",
+        "subject": "系统奖励《如愿》伴奏，江晨已预判将其用于老兵主题视频，为下一章内容制作铺垫",
+        "payload": {
+          "content": "系统奖励《如愿》伴奏，江晨已预判将其用于老兵主题视频，为下一章内容制作铺垫"
+        }
+      },
+      {
+        "event_id": "bootstrap-ch011-loop-F027",
+        "chapter": 11,
+        "event_type": "open_loop_created",
+        "subject": "新任务要求话题热度300万+，奖励视最终热度而定，悬念结算留给后续章节",
+        "payload": {
+          "content": "新任务要求话题热度300万+，奖励视最终热度而定，悬念结算留给后续章节"
+        }
+      },
+      {
+        "event_id": "bootstrap-ch011-loop-F028",
+        "chapter": 11,
+        "event_type": "open_loop_created",
+        "subject": "钟嘉嘉提及老兵们生活艰难、故事鲜为人知，暗示后续将有具体老兵人物登场",
+        "payload": {
+          "content": "钟嘉嘉提及老兵们生活艰难、故事鲜为人知，暗示后续将有具体老兵人物登场"
+        }
+      },
+      {
+        "event_id": "bootstrap-ch011-time-e918",
+        "chapter": 11,
+        "event_type": "world_rule_revealed",
+        "subject": "timeline",
+        "payload": {
+          "time_anchor": "任务结算节点：火箭军抖音粉丝即将破100万时系统结算上一任务",
+          "timeline": "任务结算节点：火箭军抖音粉丝即将破100万时系统结算上一任务"
+        }
+      },
+      {
+        "event_id": "bootstrap-ch011-time-d1f9",
+        "chapter": 11,
+        "event_type": "world_rule_revealed",
+        "subject": "timeline",
+        "payload": {
+          "time_anchor": "剧情摘要",
+          "timeline": "剧情摘要"
+        }
+      },
+      {
+        "event_id": "bootstrap-ch011-time-360a",
+        "chapter": 11,
+        "event_type": "world_rule_revealed",
+        "subject": "timeline",
+        "payload": {
+          "time_anchor": "国运生效：任务结算后立即触发多条国家层面提升通知",
+          "timeline": "国运生效：任务结算后立即触发多条国家层面提升通知"
+        }
+      },
+      {
+        "event_id": "bootstrap-ch011-time-d0a8",
+        "chapter": 11,
+        "event_type": "world_rule_revealed",
+        "subject": "timeline",
+        "payload": {
+          "time_anchor": "钟嘉嘉昨天参加老兵慰问活动，昨晚半夜才回，本章通话在次日进行",
+          "timeline": "钟嘉嘉昨天参加老兵慰问活动，昨晚半夜才回，本章通话在次日进行"
+        }
+      }
+    ],
+    "state_deltas": [
+      {
+        "entity_id": "钟嘉嘉",
+        "field": "status_note",
+        "new": "status_note → status_note → 转为江晨新项目合作伙伴，亲自送素材"
+      },
+      {
+        "entity_id": "钟嘉嘉",
+        "field": "status_note",
+        "new": "status_note → status_note → 转为江晨新项目合作伙伴，亲自送素材"
+      }
+    ],
+    "entity_deltas": [],
+    "entities_appeared": [],
+    "scenes": [],
+    "chapter_meta": {
+      "title": "新任务_老兵的愿望",
+      "word_count": 2164
+    },
+    "dominant_strand": "quest",
+    "summary_text": "## 剧情摘要\n火箭军宣布将江晨创作的这首《亮剑》作为军队宣传曲，甚至连他拍摄的视频一点没剪地成为军队宣传片，立刻在网上引起了轰动。\n"
+  },
+  "projection_status": {
+    "state": "done",
+    "index": "done",
+    "summary": "done",
+    "memory": "done",
+    "vector": "failed:store_failed"
+  }
+}

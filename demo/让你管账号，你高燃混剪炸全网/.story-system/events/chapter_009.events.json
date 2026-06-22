@@ -1,0 +1,79 @@
+[
+  {
+    "event_id": "bootstrap-ch009-loop-F020",
+    "chapter": 9,
+    "event_type": "open_loop_created",
+    "subject": "张耀祖透露首长授意「亮剑亮肌肉」，暗示后续可能有更大规模的军事动作或外交博弈",
+    "payload": {
+      "content": "张耀祖透露首长授意「亮剑亮肌肉」，暗示后续可能有更大规模的军事动作或外交博弈"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch009-loop-F021",
+    "chapter": 9,
+    "event_type": "open_loop_created",
+    "subject": "《军报》宣布建军纪念日军事开放日，火箭军首次公众开放，为后续开放日活动埋下伏线",
+    "payload": {
+      "content": "《军报》宣布建军纪念日军事开放日，火箭军首次公众开放，为后续开放日活动埋下伏线"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch009-loop-F022",
+    "chapter": 9,
+    "event_type": "open_loop_created",
+    "subject": "周薄森与张耀祖判断此次宣传若成功将是「国内首次」，江晨将成「功臣」，暗示江晨后续",
+    "payload": {
+      "content": "周薄森与张耀祖判断此次宣传若成功将是「国内首次」，江晨将成「功臣」，暗示江晨后续将获得更大荣誉或任务"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch009-time-d41e",
+    "chapter": 9,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "《军报》转发时机：网络热度持续发酵期间（具体日期未写明）",
+      "timeline": "《军报》转发时机：网络热度持续发酵期间（具体日期未写明）"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch009-time-d1f9",
+    "chapter": 9,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "剧情摘要",
+      "timeline": "剧情摘要"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch009-time-db61",
+    "chapter": 9,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "建军纪念日（未来时间节点）：军事开放日举办",
+      "timeline": "建军纪念日（未来时间节点）：军事开放日举办"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch009-time-e0ff",
+    "chapter": 9,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "征兵热情空前高涨，征兵办公室电话被打爆，有网友当天入伍并晒照",
+      "timeline": "征兵热情空前高涨，征兵办公室电话被打爆，有网友当天入伍并晒照"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch009-time-1250",
+    "chapter": 9,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "视频上线后「一天之内」热搜挤进前三十",
+      "timeline": "视频上线后「一天之内」热搜挤进前三十"
+    }
+  }
+]

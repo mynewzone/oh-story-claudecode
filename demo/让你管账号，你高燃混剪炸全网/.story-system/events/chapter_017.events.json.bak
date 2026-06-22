@@ -1,0 +1,71 @@
+[
+  {
+    "event_id": "bootstrap-ch017-loop-F041",
+    "chapter": 17,
+    "event_type": "open_loop_created",
+    "subject": "官方媒体介入背书，暗示江晨后续可能获得更高层的认可或资源",
+    "payload": {
+      "content": "官方媒体介入背书，暗示江晨后续可能获得更高层的认可或资源"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch017-time-0255",
+    "chapter": 17,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "MV发布半小时后：播放量飙升中，钟嘉嘉与江晨在文工团办公室实时盯屏",
+      "timeline": "MV发布半小时后：播放量飙升中，钟嘉嘉与江晨在文工团办公室实时盯屏"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch017-time-2f77",
+    "chapter": 17,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "剧情摘要",
+      "timeline": "剧情摘要"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch017-time-24ee",
+    "chapter": 17,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "发布约一小时：播放量破50万，评论超3万",
+      "timeline": "发布约一小时：播放量破50万，评论超3万"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch017-time-b18f",
+    "chapter": 17,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "同期（地点切换）：吴伟在出租屋发帖污蔑，随即被淹没",
+      "timeline": "同期（地点切换）：吴伟在出租屋发帖污蔑，随即被淹没"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch017-time-c23f",
+    "chapter": 17,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "同期（地点切换）：火箭军驻地办公室收到官方媒体转发消息，全场沸腾",
+      "timeline": "同期（地点切换）：火箭军驻地办公室收到官方媒体转发消息，全场沸腾"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch017-time-89b3",
+    "chapter": 17,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "短时间内：播放量突破百万，话题冲上热搜榜首",
+      "timeline": "短时间内：播放量突破百万，话题冲上热搜榜首"
+    }
+  }
+]

@@ -1,0 +1,203 @@
+{
+  "meta": {
+    "schema_version": "story-system/v1",
+    "chapter": 2,
+    "status": "accepted",
+    "bootstrap": true,
+    "bootstrap_source": "import_bootstrap.py",
+    "bootstrap_schema": "oh-import-bootstrap/v1"
+  },
+  "contract_refs": {
+    "master": "MASTER_SETTING.json",
+    "volume": "volume_001.json",
+    "chapter": "chapter_002.json",
+    "review": "chapter_002.review.json"
+  },
+  "provenance": {
+    "write_fact_role": "bootstrap_import",
+    "projection_role": "derived_read_models",
+    "legacy_state_role": "oh_tracking_seed"
+  },
+  "outline_snapshot": {
+    "planned_nodes": [
+      "江晨决定将背景音乐《中国军魂》改名为《亮剑》，并亲自操刀拍摄，依赖系统奖励的大师级导演能力",
+      "江晨带华威手机进入火箭军训练场拍摄，士兵和军官热情配合，争相介绍装备",
+      "副团长周薄森现场察看江晨拍摄，对其闯劲表示欣慰，但也担忧宣传效果无法短期见效",
+      "江晨连轴转半天多后进剪辑室熬通宵，凌晨完成最后一个镜头",
+      "江晨选择抖手平台作为主战场，注册账号\"西南军区某火箭军\"并申请官方认证",
+      "江晨发布首个视频《诸君，且听龙吟》",
+      "退伍军人李林在抖手刷到该视频，半信半疑点开观看",
+      "军事论坛有人截图讨论，网友对账号真假及意图议论纷纷",
+      "章首钩子：江晨二话不说直接开干，系统大师级导演能力加持，只用手机就要拍出大片",
+      "爽点：江晨一人蹲坦克底盘、爬装甲车顶、伏地匍匐拍素材，熬夜通宵剪辑，凭一部华威手机完成火箭军首支短视频",
+      "章尾钩子：李林将信将疑点开视频——视频内容与反响悬而未揭",
+      "出场角色：江晨、周薄森、李林",
+      "字数目标：约 1800 字（原文实际）"
+    ],
+    "covered_nodes": [
+      "江晨决定将背景音乐《中国军魂》改名为《亮剑》，并亲自操刀拍摄，依赖系统奖励的大师级导演能力",
+      "江晨带华威手机进入火箭军训练场拍摄，士兵和军官热情配合，争相介绍装备",
+      "副团长周薄森现场察看江晨拍摄，对其闯劲表示欣慰，但也担忧宣传效果无法短期见效",
+      "江晨连轴转半天多后进剪辑室熬通宵，凌晨完成最后一个镜头",
+      "江晨选择抖手平台作为主战场，注册账号\"西南军区某火箭军\"并申请官方认证",
+      "江晨发布首个视频《诸君，且听龙吟》",
+      "退伍军人李林在抖手刷到该视频，半信半疑点开观看",
+      "军事论坛有人截图讨论，网友对账号真假及意图议论纷纷",
+      "章首钩子：江晨二话不说直接开干，系统大师级导演能力加持，只用手机就要拍出大片",
+      "爽点：江晨一人蹲坦克底盘、爬装甲车顶、伏地匍匐拍素材，熬夜通宵剪辑，凭一部华威手机完成火箭军首支短视频",
+      "章尾钩子：李林将信将疑点开视频——视频内容与反响悬而未揭",
+      "出场角色：江晨、周薄森、李林",
+      "字数目标：约 1800 字（原文实际）"
+    ],
+    "missed_nodes": [],
+    "extra_nodes": []
+  },
+  "review_result": {
+    "blocking_count": 0
+  },
+  "fulfillment_result": {
+    "planned_nodes": [
+      "江晨决定将背景音乐《中国军魂》改名为《亮剑》，并亲自操刀拍摄，依赖系统奖励的大师级导演能力",
+      "江晨带华威手机进入火箭军训练场拍摄，士兵和军官热情配合，争相介绍装备",
+      "副团长周薄森现场察看江晨拍摄，对其闯劲表示欣慰，但也担忧宣传效果无法短期见效",
+      "江晨连轴转半天多后进剪辑室熬通宵，凌晨完成最后一个镜头",
+      "江晨选择抖手平台作为主战场，注册账号\"西南军区某火箭军\"并申请官方认证",
+      "江晨发布首个视频《诸君，且听龙吟》",
+      "退伍军人李林在抖手刷到该视频，半信半疑点开观看",
+      "军事论坛有人截图讨论，网友对账号真假及意图议论纷纷",
+      "章首钩子：江晨二话不说直接开干，系统大师级导演能力加持，只用手机就要拍出大片",
+      "爽点：江晨一人蹲坦克底盘、爬装甲车顶、伏地匍匐拍素材，熬夜通宵剪辑，凭一部华威手机完成火箭军首支短视频",
+      "章尾钩子：李林将信将疑点开视频——视频内容与反响悬而未揭",
+      "出场角色：江晨、周薄森、李林",
+      "字数目标：约 1800 字（原文实际）"
+    ],
+    "covered_nodes": [
+      "江晨决定将背景音乐《中国军魂》改名为《亮剑》，并亲自操刀拍摄，依赖系统奖励的大师级导演能力",
+      "江晨带华威手机进入火箭军训练场拍摄，士兵和军官热情配合，争相介绍装备",
+      "副团长周薄森现场察看江晨拍摄，对其闯劲表示欣慰，但也担忧宣传效果无法短期见效",
+      "江晨连轴转半天多后进剪辑室熬通宵，凌晨完成最后一个镜头",
+      "江晨选择抖手平台作为主战场，注册账号\"西南军区某火箭军\"并申请官方认证",
+      "江晨发布首个视频《诸君，且听龙吟》",
+      "退伍军人李林在抖手刷到该视频，半信半疑点开观看",
+      "军事论坛有人截图讨论，网友对账号真假及意图议论纷纷",
+      "章首钩子：江晨二话不说直接开干，系统大师级导演能力加持，只用手机就要拍出大片",
+      "爽点：江晨一人蹲坦克底盘、爬装甲车顶、伏地匍匐拍素材，熬夜通宵剪辑，凭一部华威手机完成火箭军首支短视频",
+      "章尾钩子：李林将信将疑点开视频——视频内容与反响悬而未揭",
+      "出场角色：江晨、周薄森、李林",
+      "字数目标：约 1800 字（原文实际）"
+    ],
+    "missed_nodes": [],
+    "extra_nodes": []
+  },
+  "disambiguation_result": {
+    "pending": []
+  },
+  "extraction_result": {
+    "accepted_events": [
+      {
+        "event_id": "bootstrap-ch002-loop-F004",
+        "chapter": 2,
+        "event_type": "open_loop_created",
+        "subject": "李林点开视频但本章未展示视频内容及反应结果，悬念留至下章",
+        "payload": {
+          "content": "李林点开视频但本章未展示视频内容及反应结果，悬念留至下章"
+        }
+      },
+      {
+        "event_id": "bootstrap-ch002-loop-F005",
+        "chapter": 2,
+        "event_type": "open_loop_created",
+        "subject": "军事论坛网友对账号真假和内容议论纷纷，预示视频即将引发广泛关注",
+        "payload": {
+          "content": "军事论坛网友对账号真假和内容议论纷纷，预示视频即将引发广泛关注"
+        }
+      },
+      {
+        "event_id": "bootstrap-ch002-loop-F006",
+        "chapter": 2,
+        "event_type": "open_loop_created",
+        "subject": "周薄森担忧宣传效果短期难以突破，与江晨即将爆红形成张力",
+        "payload": {
+          "content": "周薄森担忧宣传效果短期难以突破，与江晨即将爆红形成张力"
+        }
+      },
+      {
+        "event_id": "bootstrap-ch002-time-2ed6",
+        "chapter": 2,
+        "event_type": "world_rule_revealed",
+        "subject": "timeline",
+        "payload": {
+          "time_anchor": "凌晨：完成剪辑，注册抖手账号并发布视频",
+          "timeline": "凌晨：完成剪辑，注册抖手账号并发布视频"
+        }
+      },
+      {
+        "event_id": "bootstrap-ch002-time-d1f9",
+        "chapter": 2,
+        "event_type": "world_rule_revealed",
+        "subject": "timeline",
+        "payload": {
+          "time_anchor": "剧情摘要",
+          "timeline": "剧情摘要"
+        }
+      },
+      {
+        "event_id": "bootstrap-ch002-time-91e9",
+        "chapter": 2,
+        "event_type": "world_rule_revealed",
+        "subject": "timeline",
+        "payload": {
+          "time_anchor": "发布同时：李林刷到视频，军事论坛出现截图讨论",
+          "timeline": "发布同时：李林刷到视频，军事论坛出现截图讨论"
+        }
+      },
+      {
+        "event_id": "bootstrap-ch002-time-8ef7",
+        "chapter": 2,
+        "event_type": "world_rule_revealed",
+        "subject": "timeline",
+        "payload": {
+          "time_anchor": "当晚：进剪辑室开始剪辑",
+          "timeline": "当晚：进剪辑室开始剪辑"
+        }
+      },
+      {
+        "event_id": "bootstrap-ch002-time-550c",
+        "chapter": 2,
+        "event_type": "world_rule_revealed",
+        "subject": "timeline",
+        "payload": {
+          "time_anchor": "某日：江晨开始创作，进入训练场拍摄（半天多）",
+          "timeline": "某日：江晨开始创作，进入训练场拍摄（半天多）"
+        }
+      },
+      {
+        "event_id": "bootstrap-ch002-time-ca65",
+        "chapter": 2,
+        "event_type": "world_rule_revealed",
+        "subject": "timeline",
+        "payload": {
+          "time_anchor": "江晨连轴转半天多后进剪辑室熬通宵，凌晨完成最后一个镜头",
+          "timeline": "江晨连轴转半天多后进剪辑室熬通宵，凌晨完成最后一个镜头"
+        }
+      }
+    ],
+    "state_deltas": [],
+    "entity_deltas": [],
+    "entities_appeared": [],
+    "scenes": [],
+    "chapter_meta": {
+      "title": "诸君_且听龙吟",
+      "word_count": 2143
+    },
+    "dominant_strand": "quest",
+    "summary_text": "## 剧情摘要\n虽然心中吐槽，但是江晨也没有犹豫，直接开干。\n"
+  },
+  "projection_status": {
+    "state": "done",
+    "index": "done",
+    "summary": "done",
+    "memory": "done",
+    "vector": "skipped"
+  }
+}

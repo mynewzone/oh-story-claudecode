@@ -1,0 +1,60 @@
+[
+  {
+    "event_id": "bootstrap-ch007-loop-F015",
+    "chapter": 7,
+    "event_type": "open_loop_created",
+    "subject": "张耀祖观察钟嘉嘉配车和随行兵后，内心判断她来头不简单，绝非普通军报实习生——暗示",
+    "payload": {
+      "content": "张耀祖观察钟嘉嘉配车和随行兵后，内心判断她来头不简单，绝非普通军报实习生——暗示钟嘉嘉身份存在隐情"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch007-loop-F016",
+    "chapter": 7,
+    "event_type": "open_loop_created",
+    "subject": "张耀祖以「军令」形式要求江晨多与钟嘉嘉联系，为两人后续互动埋下官方背书的伏笔",
+    "payload": {
+      "content": "张耀祖以「军令」形式要求江晨多与钟嘉嘉联系，为两人后续互动埋下官方背书的伏笔"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch007-time-8316",
+    "chapter": 7,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "傍晚：返回营地，钟嘉嘉婉拒饭局，乘军车离开",
+      "timeline": "傍晚：返回营地，钟嘉嘉婉拒饭局，乘军车离开"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch007-time-2f77",
+    "chapter": 7,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "剧情摘要",
+      "timeline": "剧情摘要"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch007-time-216a",
+    "chapter": 7,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "采访当天上午：钟嘉嘉在办公室等候，江晨抵达，双方会面并完成采访",
+      "timeline": "采访当天上午：钟嘉嘉在办公室等候，江晨抵达，双方会面并完成采访"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch007-time-71b1",
+    "chapter": 7,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "采访结束后：江晨带钟嘉嘉参观训练场，持续至「太阳西斜」",
+      "timeline": "采访结束后：江晨带钟嘉嘉参观训练场，持续至「太阳西斜」"
+    }
+  }
+]

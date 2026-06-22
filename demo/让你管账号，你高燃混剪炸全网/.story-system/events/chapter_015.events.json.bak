@@ -1,0 +1,90 @@
+[
+  {
+    "event_id": "bootstrap-ch015-loop-F038",
+    "chapter": 15,
+    "event_type": "open_loop_created",
+    "subject": "齐首长暗示此次舆论危机是「让更多人关注退伍老兵的契机」，暗示《如愿》发布后可能引",
+    "payload": {
+      "content": "齐首长暗示此次舆论危机是「让更多人关注退伍老兵的契机」，暗示《如愿》发布后可能引发更大反响"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch015-loop-F039",
+    "chapter": 15,
+    "event_type": "open_loop_created",
+    "subject": "钟嘉嘉凌晨紧张守候视频上线，章末视频刚刚发出，舆论走向悬而未决",
+    "payload": {
+      "content": "钟嘉嘉凌晨紧张守候视频上线，章末视频刚刚发出，舆论走向悬而未决"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch015-time-b34a",
+    "chapter": 15,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "凌晨江晨在抖手发布视频《这盛世，如您所愿！》，钟嘉嘉紧张等待舆论反应",
+      "timeline": "凌晨江晨在抖手发布视频《这盛世，如您所愿！》，钟嘉嘉紧张等待舆论反应"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch015-time-b687",
+    "chapter": 15,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "凌晨：江晨在抖手发布《这盛世，如您所愿！》",
+      "timeline": "凌晨：江晨在抖手发布《这盛世，如您所愿！》"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch015-time-2f77",
+    "chapter": 15,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "剧情摘要",
+      "timeline": "剧情摘要"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch015-time-9c5c",
+    "chapter": 15,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "午夜：江晨完成《如愿》录制，交周薄森审核",
+      "timeline": "午夜：江晨完成《如愿》录制，交周薄森审核"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch015-time-8715",
+    "chapter": 15,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "同日白天：预告视频引发舆论，官方账号被数万条差评淹没",
+      "timeline": "同日白天：预告视频引发舆论，官方账号被数万条差评淹没"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch015-time-a580",
+    "chapter": 15,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "同日：周薄森接张耀祖电话，两人赶赴齐军长办公室汇报",
+      "timeline": "同日：周薄森接张耀祖电话，两人赶赴齐军长办公室汇报"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch015-time-c950",
+    "chapter": 15,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "同日：录音室录制《如愿》进行中，周薄森返回传达好消息",
+      "timeline": "同日：录音室录制《如愿》进行中，周薄森返回传达好消息"
+    }
+  }
+]

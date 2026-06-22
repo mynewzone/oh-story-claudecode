@@ -1,0 +1,82 @@
+[
+  {
+    "event_id": "bootstrap-ch006-state-钟嘉嘉",
+    "chapter": 6,
+    "event_type": "character_state_changed",
+    "subject": "钟嘉嘉",
+    "payload": {
+      "entity_id": "钟嘉嘉",
+      "field": "status_note",
+      "new": "status_note → 上门采访，对江晨由陌生转好奇"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch006-state-钟嘉嘉",
+    "chapter": 6,
+    "event_type": "character_state_changed",
+    "subject": "钟嘉嘉",
+    "payload": {
+      "entity_id": "钟嘉嘉",
+      "field": "status_note",
+      "new": "status_note → 上门采访，对江晨由陌生转好奇"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch006-loop-F013",
+    "chapter": 6,
+    "event_type": "open_loop_created",
+    "subject": "钟嘉嘉提及「军队的表彰都在路上了」，正式嘉奖场景尚未发生",
+    "payload": {
+      "content": "钟嘉嘉提及「军队的表彰都在路上了」，正式嘉奖场景尚未发生"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch006-loop-F014",
+    "chapter": 6,
+    "event_type": "open_loop_created",
+    "subject": "钟嘉嘉对江晨越来越感兴趣，暗示两人后续有更多交集",
+    "payload": {
+      "content": "钟嘉嘉对江晨越来越感兴趣，暗示两人后续有更多交集"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch006-time-10b2",
+    "chapter": 6,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "军报领导已在周会上表扬江晨（周会已过）",
+      "timeline": "军报领导已在周会上表扬江晨（周会已过）"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch006-time-2f77",
+    "chapter": 6,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "剧情摘要",
+      "timeline": "剧情摘要"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch006-time-8aa2",
+    "chapter": 6,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "本章发生在年中总结评比前夕",
+      "timeline": "本章发生在年中总结评比前夕"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch006-time-27c6",
+    "chapter": 6,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "钟嘉嘉提前来做专访，正式表彰尚未到达",
+      "timeline": "钟嘉嘉提前来做专访，正式表彰尚未到达"
+    }
+  }
+]

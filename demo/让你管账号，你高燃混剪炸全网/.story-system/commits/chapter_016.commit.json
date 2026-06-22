@@ -1,0 +1,262 @@
+{
+  "meta": {
+    "schema_version": "story-system/v1",
+    "chapter": 16,
+    "status": "accepted",
+    "bootstrap": true,
+    "bootstrap_source": "import_bootstrap.py",
+    "bootstrap_schema": "oh-import-bootstrap/v1"
+  },
+  "contract_refs": {
+    "master": "MASTER_SETTING.json",
+    "volume": "volume_001.json",
+    "chapter": "chapter_016.json",
+    "review": "chapter_016.review.json"
+  },
+  "provenance": {
+    "write_fact_role": "bootstrap_import",
+    "projection_role": "derived_read_models",
+    "legacy_state_role": "oh_tracking_seed"
+  },
+  "outline_snapshot": {
+    "planned_nodes": [
+      "江晨发布视频，收到消息的网友带着嘲讽心态涌入，弹幕满是谩骂",
+      "视频播放：庄严标题浮现，百年前爱国志士誓言与泛黄照片拉开序幕",
+      "江晨录音棚演唱《这盛世，如您所愿》，歌声震撼弹幕骂声止息",
+      "视频穿插战场誓言片段，百岁老兵哽咽念牺牲战友遗书，观众泪目",
+      "悬崖场景：江晨扮演旧时代士兵问国家与人民，钟嘉嘉扮演新时代女兵作答，士兵身影消散、女兵立正敬礼",
+      "歌曲进入高潮，画面快速闪回展示现代繁荣华国（城市/工厂/高铁/军队）",
+      "MV结束，钟嘉嘉画外音道出「这盛世，如您所愿」八字结语",
+      "弹幕彻底翻转，嘲骂消失，网友道歉、感恩、自发安利",
+      "章首钩子：开篇满屏嘲骂弹幕与「手指蓄势待发」的对立气氛，吊着读者想看江晨如何被骂惨——或翻盘。",
+      "爽点：百岁老兵哽咽念战友遗书，叠加江晨声音哽咽、手颤抖的演唱特写，弹幕从谩骂骤变泪目，一浪高过一浪的情绪翻转。",
+      "章尾钩子：弹幕彻底翻转、网友集体道歉安利，口碑逆转完成，但未交代平台数据（播放量/热度）与江晨本人反应，留悬念。",
+      "出场角色：江晨、钟嘉嘉",
+      "字数目标：约 2824 字（原文实际）"
+    ],
+    "covered_nodes": [
+      "江晨发布视频，收到消息的网友带着嘲讽心态涌入，弹幕满是谩骂",
+      "视频播放：庄严标题浮现，百年前爱国志士誓言与泛黄照片拉开序幕",
+      "江晨录音棚演唱《这盛世，如您所愿》，歌声震撼弹幕骂声止息",
+      "视频穿插战场誓言片段，百岁老兵哽咽念牺牲战友遗书，观众泪目",
+      "悬崖场景：江晨扮演旧时代士兵问国家与人民，钟嘉嘉扮演新时代女兵作答，士兵身影消散、女兵立正敬礼",
+      "歌曲进入高潮，画面快速闪回展示现代繁荣华国（城市/工厂/高铁/军队）",
+      "MV结束，钟嘉嘉画外音道出「这盛世，如您所愿」八字结语",
+      "弹幕彻底翻转，嘲骂消失，网友道歉、感恩、自发安利",
+      "章首钩子：开篇满屏嘲骂弹幕与「手指蓄势待发」的对立气氛，吊着读者想看江晨如何被骂惨——或翻盘。",
+      "爽点：百岁老兵哽咽念战友遗书，叠加江晨声音哽咽、手颤抖的演唱特写，弹幕从谩骂骤变泪目，一浪高过一浪的情绪翻转。",
+      "章尾钩子：弹幕彻底翻转、网友集体道歉安利，口碑逆转完成，但未交代平台数据（播放量/热度）与江晨本人反应，留悬念。",
+      "出场角色：江晨、钟嘉嘉",
+      "字数目标：约 2824 字（原文实际）"
+    ],
+    "missed_nodes": [],
+    "extra_nodes": []
+  },
+  "review_result": {
+    "blocking_count": 0
+  },
+  "fulfillment_result": {
+    "planned_nodes": [
+      "江晨发布视频，收到消息的网友带着嘲讽心态涌入，弹幕满是谩骂",
+      "视频播放：庄严标题浮现，百年前爱国志士誓言与泛黄照片拉开序幕",
+      "江晨录音棚演唱《这盛世，如您所愿》，歌声震撼弹幕骂声止息",
+      "视频穿插战场誓言片段，百岁老兵哽咽念牺牲战友遗书，观众泪目",
+      "悬崖场景：江晨扮演旧时代士兵问国家与人民，钟嘉嘉扮演新时代女兵作答，士兵身影消散、女兵立正敬礼",
+      "歌曲进入高潮，画面快速闪回展示现代繁荣华国（城市/工厂/高铁/军队）",
+      "MV结束，钟嘉嘉画外音道出「这盛世，如您所愿」八字结语",
+      "弹幕彻底翻转，嘲骂消失，网友道歉、感恩、自发安利",
+      "章首钩子：开篇满屏嘲骂弹幕与「手指蓄势待发」的对立气氛，吊着读者想看江晨如何被骂惨——或翻盘。",
+      "爽点：百岁老兵哽咽念战友遗书，叠加江晨声音哽咽、手颤抖的演唱特写，弹幕从谩骂骤变泪目，一浪高过一浪的情绪翻转。",
+      "章尾钩子：弹幕彻底翻转、网友集体道歉安利，口碑逆转完成，但未交代平台数据（播放量/热度）与江晨本人反应，留悬念。",
+      "出场角色：江晨、钟嘉嘉",
+      "字数目标：约 2824 字（原文实际）"
+    ],
+    "covered_nodes": [
+      "江晨发布视频，收到消息的网友带着嘲讽心态涌入，弹幕满是谩骂",
+      "视频播放：庄严标题浮现，百年前爱国志士誓言与泛黄照片拉开序幕",
+      "江晨录音棚演唱《这盛世，如您所愿》，歌声震撼弹幕骂声止息",
+      "视频穿插战场誓言片段，百岁老兵哽咽念牺牲战友遗书，观众泪目",
+      "悬崖场景：江晨扮演旧时代士兵问国家与人民，钟嘉嘉扮演新时代女兵作答，士兵身影消散、女兵立正敬礼",
+      "歌曲进入高潮，画面快速闪回展示现代繁荣华国（城市/工厂/高铁/军队）",
+      "MV结束，钟嘉嘉画外音道出「这盛世，如您所愿」八字结语",
+      "弹幕彻底翻转，嘲骂消失，网友道歉、感恩、自发安利",
+      "章首钩子：开篇满屏嘲骂弹幕与「手指蓄势待发」的对立气氛，吊着读者想看江晨如何被骂惨——或翻盘。",
+      "爽点：百岁老兵哽咽念战友遗书，叠加江晨声音哽咽、手颤抖的演唱特写，弹幕从谩骂骤变泪目，一浪高过一浪的情绪翻转。",
+      "章尾钩子：弹幕彻底翻转、网友集体道歉安利，口碑逆转完成，但未交代平台数据（播放量/热度）与江晨本人反应，留悬念。",
+      "出场角色：江晨、钟嘉嘉",
+      "字数目标：约 2824 字（原文实际）"
+    ],
+    "missed_nodes": [],
+    "extra_nodes": []
+  },
+  "disambiguation_result": {
+    "pending": []
+  },
+  "extraction_result": {
+    "accepted_events": [
+      {
+        "event_id": "bootstrap-ch016-state-江晨",
+        "chapter": 16,
+        "event_type": "character_state_changed",
+        "subject": "江晨",
+        "payload": {
+          "entity_id": "江晨",
+          "field": "status_note",
+          "new": "status_note → status_note → 《如愿》上线，口碑全网翻盘"
+        }
+      },
+      {
+        "event_id": "bootstrap-ch016-state-江晨",
+        "chapter": 16,
+        "event_type": "character_state_changed",
+        "subject": "江晨",
+        "payload": {
+          "entity_id": "江晨",
+          "field": "status_note",
+          "new": "status_note → status_note → 《如愿》上线，口碑全网翻盘"
+        }
+      },
+      {
+        "event_id": "bootstrap-ch016-state-钟嘉嘉",
+        "chapter": 16,
+        "event_type": "character_state_changed",
+        "subject": "钟嘉嘉",
+        "payload": {
+          "entity_id": "钟嘉嘉",
+          "field": "status_note",
+          "new": "status_note → status_note → 同台演《如愿》MV"
+        }
+      },
+      {
+        "event_id": "bootstrap-ch016-state-钟嘉嘉",
+        "chapter": 16,
+        "event_type": "character_state_changed",
+        "subject": "钟嘉嘉",
+        "payload": {
+          "entity_id": "钟嘉嘉",
+          "field": "status_note",
+          "new": "status_note → status_note → 同台演《如愿》MV"
+        }
+      },
+      {
+        "event_id": "bootstrap-ch016-state-钟嘉嘉",
+        "chapter": 16,
+        "event_type": "character_state_changed",
+        "subject": "钟嘉嘉",
+        "payload": {
+          "entity_id": "钟嘉嘉",
+          "field": "status_note",
+          "new": "status_note → status_note → 同台演《如愿》MV"
+        }
+      },
+      {
+        "event_id": "bootstrap-ch016-state-钟嘉嘉",
+        "chapter": 16,
+        "event_type": "character_state_changed",
+        "subject": "钟嘉嘉",
+        "payload": {
+          "entity_id": "钟嘉嘉",
+          "field": "status_note",
+          "new": "status_note → status_note → 同台演《如愿》MV"
+        }
+      },
+      {
+        "event_id": "bootstrap-ch016-loop-F040",
+        "chapter": 16,
+        "event_type": "open_loop_created",
+        "subject": "钟嘉嘉以MV女主角身份首次登场，后续可能成为与江晨有交集的新角色",
+        "payload": {
+          "content": "钟嘉嘉以MV女主角身份首次登场，后续可能成为与江晨有交集的新角色"
+        }
+      },
+      {
+        "event_id": "bootstrap-ch016-time-d1f9",
+        "chapter": 16,
+        "event_type": "world_rule_revealed",
+        "subject": "timeline",
+        "payload": {
+          "time_anchor": "剧情摘要",
+          "timeline": "剧情摘要"
+        }
+      },
+      {
+        "event_id": "bootstrap-ch016-time-9e32",
+        "chapter": 16,
+        "event_type": "world_rule_revealed",
+        "subject": "timeline",
+        "payload": {
+          "time_anchor": "江晨发布视频（当日）",
+          "timeline": "江晨发布视频（当日）"
+        }
+      },
+      {
+        "event_id": "bootstrap-ch016-time-f6b1",
+        "chapter": 16,
+        "event_type": "world_rule_revealed",
+        "subject": "timeline",
+        "payload": {
+          "time_anchor": "视频播放期间弹幕实时变化（同一时段内）",
+          "timeline": "视频播放期间弹幕实时变化（同一时段内）"
+        }
+      },
+      {
+        "event_id": "bootstrap-ch016-time-a81d",
+        "chapter": 16,
+        "event_type": "world_rule_revealed",
+        "subject": "timeline",
+        "payload": {
+          "time_anchor": "视频结束后网友反应（同日）",
+          "timeline": "视频结束后网友反应（同日）"
+        }
+      }
+    ],
+    "state_deltas": [
+      {
+        "entity_id": "江晨",
+        "field": "status_note",
+        "new": "status_note → status_note → 《如愿》上线，口碑全网翻盘"
+      },
+      {
+        "entity_id": "江晨",
+        "field": "status_note",
+        "new": "status_note → status_note → 《如愿》上线，口碑全网翻盘"
+      },
+      {
+        "entity_id": "钟嘉嘉",
+        "field": "status_note",
+        "new": "status_note → status_note → 同台演《如愿》MV"
+      },
+      {
+        "entity_id": "钟嘉嘉",
+        "field": "status_note",
+        "new": "status_note → status_note → 同台演《如愿》MV"
+      },
+      {
+        "entity_id": "钟嘉嘉",
+        "field": "status_note",
+        "new": "status_note → status_note → 同台演《如愿》MV"
+      },
+      {
+        "entity_id": "钟嘉嘉",
+        "field": "status_note",
+        "new": "status_note → status_note → 同台演《如愿》MV"
+      }
+    ],
+    "entity_deltas": [],
+    "entities_appeared": [],
+    "scenes": [],
+    "chapter_meta": {
+      "title": "如愿",
+      "word_count": 3364
+    },
+    "dominant_strand": "quest",
+    "summary_text": "## 剧情摘要\n在江晨发布视频的瞬间，很多收到消息的网友们就打开了视频。\n"
+  },
+  "projection_status": {
+    "state": "done",
+    "index": "done",
+    "summary": "done",
+    "memory": "done",
+    "vector": "skipped"
+  }
+}

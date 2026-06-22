@@ -1,0 +1,617 @@
+{
+  "project_info": {
+    "title": "让你管账号，你高燃混剪炸全网",
+    "genre": "都市 · 系统 · 文娱（军事主旋律）· 脑洞",
+    "created_at": "2026-06-22",
+    "consistency_engine_version": "0.1.0-phase1",
+    "oh_layout": true
+  },
+  "progress": {
+    "current_chapter": 21,
+    "total_words": 53768,
+    "last_updated": "2026-06-22 17:41:23",
+    "volumes_completed": [],
+    "current_volume": 1,
+    "volumes_planned": [],
+    "chapter_status": {
+      "1": "chapter_committed",
+      "2": "chapter_committed",
+      "3": "chapter_committed",
+      "4": "chapter_committed",
+      "5": "chapter_committed",
+      "6": "chapter_committed",
+      "7": "chapter_committed",
+      "8": "chapter_committed",
+      "9": "chapter_committed",
+      "10": "chapter_committed",
+      "11": "chapter_committed",
+      "12": "chapter_committed",
+      "13": "chapter_committed",
+      "14": "chapter_committed",
+      "15": "chapter_committed",
+      "16": "chapter_committed",
+      "17": "chapter_committed",
+      "18": "chapter_committed",
+      "19": "chapter_committed",
+      "20": "chapter_committed",
+      "21": "chapter_committed"
+    }
+  },
+  "protagonist_state": {
+    "name": "江晨",
+    "power": {
+      "realm": "",
+      "layer": 1,
+      "bottleneck": ""
+    },
+    "location": {
+      "current": "",
+      "last_chapter": 0
+    },
+    "golden_finger": {
+      "name": "",
+      "level": 1,
+      "cooldown": 0,
+      "skills": []
+    },
+    "attributes": {}
+  },
+  "relationships": {
+    "江晨": {
+      "吴伟": "敌对，已将其打倒（封号+被公诉）",
+      "周薄森 / 张耀祖 / 齐首长": "被赏识、被力保",
+      "钟嘉嘉": "工作伙伴→暧昧升温（第12章起改口「嘉嘉」）"
+    },
+    "吴伟": {
+      "待补充": "待补充"
+    },
+    "周薄森": {
+      "待补充": "待补充"
+    },
+    "张耀祖": {
+      "待补充": "待补充"
+    },
+    "李林（早期配角，当前蛰伏）": {
+      "待补充": "待补充"
+    },
+    "钟嘉嘉": {
+      "待补充": "待补充"
+    }
+  },
+  "disambiguation_warnings": [],
+  "disambiguation_pending": [],
+  "world_settings": {
+    "power_system": [],
+    "factions": [],
+    "locations": []
+  },
+  "plot_threads": {
+    "active_threads": [],
+    "foreshadowing": [
+      {
+        "content": "系统发布5天100万粉丝任务，远超江晨前世第一个百万账号一个多月的速度，难度悬念留待后续章节解决",
+        "status": "未回收",
+        "planted_chapter": 1,
+        "target_chapter": null,
+        "tier": "支线",
+        "foreshadow_id": "F001"
+      },
+      {
+        "content": "《中国军魂》伴奏已获得，江晨计划用其制作军宣MV，首支爆款内容雏形已定",
+        "status": "未回收",
+        "planted_chapter": 1,
+        "target_chapter": null,
+        "tier": "支线",
+        "foreshadow_id": "F002"
+      },
+      {
+        "content": "前世因胃癌英年早逝、公司即将上市时去世，暗示主角有强烈的遗憾驱动力",
+        "status": "未回收",
+        "planted_chapter": 1,
+        "target_chapter": null,
+        "tier": "支线",
+        "foreshadow_id": "F003"
+      },
+      {
+        "content": "李林点开视频但本章未展示视频内容及反应结果，悬念留至下章",
+        "status": "未回收",
+        "planted_chapter": 2,
+        "target_chapter": null,
+        "tier": "支线",
+        "foreshadow_id": "F004"
+      },
+      {
+        "content": "军事论坛网友对账号真假和内容议论纷纷，预示视频即将引发广泛关注",
+        "status": "未回收",
+        "planted_chapter": 2,
+        "target_chapter": null,
+        "tier": "支线",
+        "foreshadow_id": "F005"
+      },
+      {
+        "content": "周薄森担忧宣传效果短期难以突破，与江晨即将爆红形成张力",
+        "status": "未回收",
+        "planted_chapter": 2,
+        "target_chapter": null,
+        "tier": "支线",
+        "foreshadow_id": "F006"
+      },
+      {
+        "content": "群友询问「这导弹实战画面，是可以公布的吗？」「这应该是机密吧？」——暗示后续可能围绕视频内容是否涉密产生风波",
+        "status": "未回收",
+        "planted_chapter": 3,
+        "target_chapter": null,
+        "tier": "支线",
+        "foreshadow_id": "F007"
+      },
+      {
+        "content": "「这个江晨是谁？」——江晨身份尚未在本章揭开，为后续角色展开留下悬念",
+        "status": "未回收",
+        "planted_chapter": 3,
+        "target_chapter": null,
+        "tier": "支线",
+        "foreshadow_id": "F008"
+      },
+      {
+        "content": "李林记下「江晨」名字并道谢——暗示两人后续将有交集",
+        "status": "未回收",
+        "planted_chapter": 4,
+        "target_chapter": null,
+        "tier": "支线",
+        "foreshadow_id": "F009"
+      },
+      {
+        "content": "视频「几小时内如野火般疯传」——铺垫江晨爆红、更大范围关注到来",
+        "status": "未回收",
+        "planted_chapter": 4,
+        "target_chapter": null,
+        "tier": "支线",
+        "foreshadow_id": "F010"
+      },
+      {
+        "content": "系统倒计时显示距100万粉丝目标仍差84.4万，剩余3天多，当前进度严重不足，后续必须持续爆发才能完成任务",
+        "status": "未回收",
+        "planted_chapter": 5,
+        "target_chapter": null,
+        "tier": "支线",
+        "foreshadow_id": "F011"
+      },
+      {
+        "content": "网友大量追问江晨身份、希望他退伍后进娱乐圈、求更多歌曲，暗示后续可能有更多歌曲发布或身份曝光的情节",
+        "status": "未回收",
+        "planted_chapter": 5,
+        "target_chapter": null,
+        "tier": "支线",
+        "foreshadow_id": "F012"
+      },
+      {
+        "content": "钟嘉嘉提及「军队的表彰都在路上了」，正式嘉奖场景尚未发生",
+        "status": "未回收",
+        "planted_chapter": 6,
+        "target_chapter": null,
+        "tier": "支线",
+        "foreshadow_id": "F013"
+      },
+      {
+        "content": "钟嘉嘉对江晨越来越感兴趣，暗示两人后续有更多交集",
+        "status": "未回收",
+        "planted_chapter": 6,
+        "target_chapter": null,
+        "tier": "支线",
+        "foreshadow_id": "F014"
+      },
+      {
+        "content": "张耀祖观察钟嘉嘉配车和随行兵后，内心判断她来头不简单，绝非普通军报实习生——暗示钟嘉嘉身份存在隐情",
+        "status": "未回收",
+        "planted_chapter": 7,
+        "target_chapter": null,
+        "tier": "支线",
+        "foreshadow_id": "F015"
+      },
+      {
+        "content": "张耀祖以「军令」形式要求江晨多与钟嘉嘉联系，为两人后续互动埋下官方背书的伏笔",
+        "status": "未回收",
+        "planted_chapter": 7,
+        "target_chapter": null,
+        "tier": "支线",
+        "foreshadow_id": "F016"
+      },
+      {
+        "content": "钟嘉嘉爷爷是退休高级军官，答应帮忙宣传，且独自判断视频符合军队高层胃口——暗示后续将有来自军方高层的更大推力",
+        "status": "未回收",
+        "planted_chapter": 8,
+        "target_chapter": null,
+        "tier": "支线",
+        "foreshadow_id": "F017"
+      },
+      {
+        "content": "爷爷提及「最近西方有些不安分」，暗示宏观军政背景将对主角涨粉/事业产生推动",
+        "status": "未回收",
+        "planted_chapter": 8,
+        "target_chapter": null,
+        "tier": "支线",
+        "foreshadow_id": "F018"
+      },
+      {
+        "content": "钟嘉嘉对江晨产生好感（脸红、甜笑），感情线正式铺开",
+        "status": "未回收",
+        "planted_chapter": 8,
+        "target_chapter": null,
+        "tier": "支线",
+        "foreshadow_id": "F019"
+      },
+      {
+        "content": "张耀祖透露首长授意「亮剑亮肌肉」，暗示后续可能有更大规模的军事动作或外交博弈",
+        "status": "未回收",
+        "planted_chapter": 9,
+        "target_chapter": null,
+        "tier": "支线",
+        "foreshadow_id": "F020"
+      },
+      {
+        "content": "《军报》宣布建军纪念日军事开放日，火箭军首次公众开放，为后续开放日活动埋下伏线",
+        "status": "未回收",
+        "planted_chapter": 9,
+        "target_chapter": null,
+        "tier": "支线",
+        "foreshadow_id": "F021"
+      },
+      {
+        "content": "周薄森与张耀祖判断此次宣传若成功将是「国内首次」，江晨将成「功臣」，暗示江晨后续将获得更大荣誉或任务",
+        "status": "未回收",
+        "planted_chapter": 9,
+        "target_chapter": null,
+        "tier": "支线",
+        "foreshadow_id": "F022"
+      },
+      {
+        "content": "任务目标100万粉丝距离当前小几万差距悬殊，《军报》文章刊发将是下一波流量爆发点",
+        "status": "未回收",
+        "planted_chapter": 10,
+        "target_chapter": null,
+        "tier": "支线",
+        "foreshadow_id": "F023"
+      },
+      {
+        "content": "专业团队拍的版本'缺灵魂'，暗示江晨的创作天赋不可复制，后续可能有更多场合验证这一点",
+        "status": "未回收",
+        "planted_chapter": 10,
+        "target_chapter": null,
+        "tier": "支线",
+        "foreshadow_id": "F024"
+      },
+      {
+        "content": "钟嘉嘉说'你猜对了一半'，暗示军方培养江晨背后还有未透露的原因或计划",
+        "status": "未回收",
+        "planted_chapter": 10,
+        "target_chapter": null,
+        "tier": "支线",
+        "foreshadow_id": "F025"
+      },
+      {
+        "content": "系统奖励《如愿》伴奏，江晨已预判将其用于老兵主题视频，为下一章内容制作铺垫",
+        "status": "未回收",
+        "planted_chapter": 11,
+        "target_chapter": null,
+        "tier": "支线",
+        "foreshadow_id": "F026"
+      },
+      {
+        "content": "新任务要求话题热度300万+，奖励视最终热度而定，悬念结算留给后续章节",
+        "status": "未回收",
+        "planted_chapter": 11,
+        "target_chapter": null,
+        "tier": "支线",
+        "foreshadow_id": "F027"
+      },
+      {
+        "content": "钟嘉嘉提及老兵们生活艰难、故事鲜为人知，暗示后续将有具体老兵人物登场",
+        "status": "未回收",
+        "planted_chapter": 11,
+        "target_chapter": null,
+        "tier": "支线",
+        "foreshadow_id": "F028"
+      },
+      {
+        "content": "系统奖励的《如愿》伴奏与老兵主题契合，预示后续将产出一首高传播度的致敬歌曲",
+        "status": "未回收",
+        "planted_chapter": 12,
+        "target_chapter": null,
+        "tier": "支线",
+        "foreshadow_id": "F029"
+      },
+      {
+        "content": "江晨在抖手发布预告，暗示后续视频/MV上线后的流量爆发",
+        "status": "未回收",
+        "planted_chapter": 12,
+        "target_chapter": null,
+        "tier": "支线",
+        "foreshadow_id": "F030"
+      },
+      {
+        "content": "钟嘉嘉心跳加快、脚步不自觉加快去见江晨，江晨直呼「嘉嘉」，两人情感线持续升温",
+        "status": "未回收",
+        "planted_chapter": 12,
+        "target_chapter": null,
+        "tier": "支线",
+        "foreshadow_id": "F031"
+      },
+      {
+        "content": "周薄森担忧江晨未经报备擅自宣布计划，暗示后续可能有上级介入或组织层面的压力",
+        "status": "未回收",
+        "planted_chapter": 13,
+        "target_chapter": null,
+        "tier": "支线",
+        "foreshadow_id": "F032"
+      },
+      {
+        "content": "吴伟@大V并选流量高峰期发布，预示舆论风波将在下一章大规模扩散",
+        "status": "未回收",
+        "planted_chapter": 13,
+        "target_chapter": null,
+        "tier": "支线",
+        "foreshadow_id": "F033"
+      },
+      {
+        "content": "吴伟提到江晨背后站着火箭军形象，与周薄森的顾虑一致，暗示此事可能上升为军队公关危机",
+        "status": "未回收",
+        "planted_chapter": 13,
+        "target_chapter": null,
+        "tier": "支线",
+        "foreshadow_id": "F034"
+      },
+      {
+        "content": "江晨对网络风波毫不知情，仍在专注制作新歌，后续必将面对一个已经全面恶化的舆论局面",
+        "status": "未回收",
+        "planted_chapter": 14,
+        "target_chapter": null,
+        "tier": "支线",
+        "foreshadow_id": "F035"
+      },
+      {
+        "content": "吴伟已接广告商，利益驱动下将继续炒作，攻势不会停止",
+        "status": "未回收",
+        "planted_chapter": 14,
+        "target_chapter": null,
+        "tier": "支线",
+        "foreshadow_id": "F036"
+      },
+      {
+        "content": "粉丝群体出现动摇和混乱，江晨的基本盘开始松动",
+        "status": "未回收",
+        "planted_chapter": 14,
+        "target_chapter": null,
+        "tier": "支线",
+        "foreshadow_id": "F037"
+      },
+      {
+        "content": "齐首长暗示此次舆论危机是「让更多人关注退伍老兵的契机」，暗示《如愿》发布后可能引发更大反响",
+        "status": "未回收",
+        "planted_chapter": 15,
+        "target_chapter": null,
+        "tier": "支线",
+        "foreshadow_id": "F038"
+      },
+      {
+        "content": "钟嘉嘉凌晨紧张守候视频上线，章末视频刚刚发出，舆论走向悬而未决",
+        "status": "未回收",
+        "planted_chapter": 15,
+        "target_chapter": null,
+        "tier": "支线",
+        "foreshadow_id": "F039"
+      },
+      {
+        "content": "钟嘉嘉以MV女主角身份首次登场，后续可能成为与江晨有交集的新角色",
+        "status": "未回收",
+        "planted_chapter": 16,
+        "target_chapter": null,
+        "tier": "支线",
+        "foreshadow_id": "F040"
+      },
+      {
+        "content": "官方媒体介入背书，暗示江晨后续可能获得更高层的认可或资源",
+        "status": "未回收",
+        "planted_chapter": 17,
+        "target_chapter": null,
+        "tier": "支线",
+        "foreshadow_id": "F041"
+      },
+      {
+        "content": "吴伟被提起寻衅滋事公诉，后续法律程序结果未交代，留有后续展开空间",
+        "status": "未回收",
+        "planted_chapter": 18,
+        "target_chapter": null,
+        "tier": "支线",
+        "foreshadow_id": "F042"
+      },
+      {
+        "content": "退伍老兵全民热议和网友自发探访行动，为后续社会反响或主角更大影响力铺垫",
+        "status": "未回收",
+        "planted_chapter": 18,
+        "target_chapter": null,
+        "tier": "支线",
+        "foreshadow_id": "F043"
+      },
+      {
+        "content": "老刘'永不倒翁'的说法暗示视频将成为牺牲者精神延续的象征，为后续视频更大范围传播做铺垫",
+        "status": "未回收",
+        "planted_chapter": 19,
+        "target_chapter": null,
+        "tier": "支线",
+        "foreshadow_id": "F044"
+      },
+      {
+        "content": "老李孙子说'您可火了'，视频传播规模仍未交代上限，留悬念",
+        "status": "未回收",
+        "planted_chapter": 19,
+        "target_chapter": null,
+        "tier": "支线",
+        "foreshadow_id": "F045"
+      },
+      {
+        "content": "一位老兵私信江晨，邀请他'改天来我家坐坐，跟你讲讲当年的故事'——暗示后续可能有拜访老兵、获取创作素材的情节",
+        "status": "未回收",
+        "planted_chapter": 20,
+        "target_chapter": null,
+        "tier": "支线",
+        "foreshadow_id": "F046"
+      },
+      {
+        "content": "系统奖励中出现《离别开出花》伴奏——新歌伴奏到手，预示下一首歌曲创作任务即将开启",
+        "status": "未回收",
+        "planted_chapter": 20,
+        "target_chapter": null,
+        "tier": "支线",
+        "foreshadow_id": "F047"
+      },
+      {
+        "content": "系统奖励中出现专业级钢琴演奏技能——新技能落地，后续可能有钢琴相关表演或创作情节",
+        "status": "未回收",
+        "planted_chapter": 20,
+        "target_chapter": null,
+        "tier": "支线",
+        "foreshadow_id": "F048"
+      }
+    ]
+  },
+  "review_checkpoints": [],
+  "chapter_meta": {},
+  "strand_tracker": {
+    "last_quest_chapter": 21,
+    "last_fire_chapter": 0,
+    "last_constellation_chapter": 0,
+    "current_dominant": "quest",
+    "chapters_since_switch": 21,
+    "history": [
+      {
+        "chapter": 1,
+        "dominant": "quest"
+      },
+      {
+        "chapter": 2,
+        "dominant": "quest"
+      },
+      {
+        "chapter": 3,
+        "dominant": "quest"
+      },
+      {
+        "chapter": 4,
+        "dominant": "quest"
+      },
+      {
+        "chapter": 5,
+        "dominant": "quest"
+      },
+      {
+        "chapter": 6,
+        "dominant": "quest"
+      },
+      {
+        "chapter": 7,
+        "dominant": "quest"
+      },
+      {
+        "chapter": 8,
+        "dominant": "quest"
+      },
+      {
+        "chapter": 9,
+        "dominant": "quest"
+      },
+      {
+        "chapter": 10,
+        "dominant": "quest"
+      },
+      {
+        "chapter": 11,
+        "dominant": "quest"
+      },
+      {
+        "chapter": 12,
+        "dominant": "quest"
+      },
+      {
+        "chapter": 13,
+        "dominant": "quest"
+      },
+      {
+        "chapter": 14,
+        "dominant": "quest"
+      },
+      {
+        "chapter": 15,
+        "dominant": "quest"
+      },
+      {
+        "chapter": 16,
+        "dominant": "quest"
+      },
+      {
+        "chapter": 17,
+        "dominant": "quest"
+      },
+      {
+        "chapter": 18,
+        "dominant": "quest"
+      },
+      {
+        "chapter": 19,
+        "dominant": "quest"
+      },
+      {
+        "chapter": 20,
+        "dominant": "quest"
+      },
+      {
+        "chapter": 21,
+        "dominant": "quest"
+      }
+    ]
+  },
+  "entity_state": {
+    "江晨": {
+      "canonical_name": "江晨",
+      "identity": "火箭军文工团宣传兵；全网爆红的「最帅文艺兵」、军宣顶流创作者（《亮剑》《如愿》两大爆款的词曲/导演/演唱者）",
+      "ability": "文娱国运系统加持——天王级唱功 / 天王级嗓音、大师级导演能力、专业级钢琴演奏；已取用地球作品库《亮剑》(主题曲)、《如愿 / 这盛世，如您所愿》、《离别开出花》(伴奏)；累计现金奖励约 40 万；华夏国运值累计约 +40000（已推动航母/芯片/无人机/国产大飞机等国家科技跃升）；另有前世 MCN 爆款运营经验",
+      "public_image": "最帅文艺兵、军宣顶流、致敬老兵的正能量创作者；曾被造谣「消费老兵/富二代」已彻底翻盘",
+      "foreshadowing": "见 `追踪/伏笔.md` 已埋项；重点——系统新任务持续派发、前世胃癌早逝的遗憾驱动、前世 MCN 身份是否暴露、与钟嘉嘉感情走向、原书简介预告的「戏曲/小说/电影圈」扩张",
+      "status_note": "第三轮任务启动，钢琴技能首秀，与钟嘉嘉出发拜访老兵"
+    },
+    "钟嘉嘉": {
+      "canonical_name": "钟嘉嘉",
+      "identity": "军报记者（挂实习生身份，实有军方背景——爷爷为退休高级军官）",
+      "ability": "军报版面/媒体资源、军方人脉（爷爷牵线）",
+      "public_image": "军报记者；《如愿》MV 中扮演新时代女兵、贡献结尾「这盛世，如您所愿」画外音",
+      "foreshadowing": "见 `追踪/伏笔.md`；重点——钟嘉嘉「来头不简单」的军方背景、爷爷尚未兑现的更大推力、与江晨感情线"
+    },
+    "周薄森": {
+      "canonical_name": "周薄森",
+      "identity": "火箭军文工团副团长，分管新媒体",
+      "ability": "文工团中层管理权限",
+      "public_image": "内部——从宣传垫底挨批，到带出顶流的副团长",
+      "foreshadowing": "见 `追踪/伏笔.md`"
+    },
+    "张耀祖": {
+      "canonical_name": "张耀祖",
+      "identity": "火箭军文工团团长",
+      "ability": "文工团一把手决策权；懂大局、会借势",
+      "public_image": "内部——慧眼识人、借势「亮剑」的团长",
+      "foreshadowing": "见 `追踪/伏笔.md`；「首长授意亮剑」的战略线后续走向"
+    },
+    "吴伟": {
+      "canonical_name": "吴伟",
+      "identity": "自媒体黑博主（账号已被永久封禁）",
+      "ability": "已失（封号停摆），面临寻衅滋事罪公诉",
+      "public_image": "从造谣涨粉到被全网唾弃、封号、被起诉的反面典型",
+      "foreshadowing": "寻衅滋事公诉的最终结果（续写法律余波）"
+    },
+    "李林（早期配角，当前蛰伏）": {
+      "canonical_name": "李林（早期配角，当前蛰伏）",
+      "identity": "退伍老兵（十年服役经历）",
+      "ability": "—",
+      "public_image": "军迷退伍群里的意见领袖",
+      "foreshadowing": "第4章记下「江晨」之名并道谢——与江晨是否再有交集（已埋）"
+    }
+  }
+}

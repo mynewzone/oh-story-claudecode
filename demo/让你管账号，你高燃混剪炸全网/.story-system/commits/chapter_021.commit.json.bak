@@ -1,0 +1,150 @@
+{
+  "meta": {
+    "schema_version": "story-system/v1",
+    "chapter": 21,
+    "status": "accepted"
+  },
+  "contract_refs": {
+    "master": "MASTER_SETTING.json",
+    "volume": "volume_001.json",
+    "chapter": "chapter_021.json",
+    "review": "chapter_021.review.json"
+  },
+  "provenance": {
+    "write_fact_role": "chapter_commit",
+    "projection_role": "derived_read_models",
+    "legacy_state_role": "projection_only"
+  },
+  "outline_snapshot": {
+    "planned_nodes": [
+      "江晨将老兵书法「为国奉献，无问西东」郑重挂好，回味《如愿》余温未散",
+      "系统发布第三轮任务：以《离别开出花》为主题创作视频，7 日内全平台播放量达 500 万，火箭军账号涨粉 50 万",
+      "江晨翻出老兵赵大柱私信，想起对方邀他登门听当年故事，决定以此为创作切口",
+      "钟嘉嘉主动提出同行采访，两人敲定次日拜访赵大柱及几位受访老兵",
+      "周薄森来电提醒：建军纪念日火箭军首次公众开放日临近，上级希望江晨提前准备宣传素材",
+      "江晨试弹新获钢琴技能，在伴奏里找到《离别开出花》情绪落点，定下「军人离别与团圆」叙事方向"
+    ],
+    "covered_nodes": [
+      "江晨将老兵书法「为国奉献，无问西东」郑重挂好，回味《如愿》余温未散",
+      "系统发布第三轮任务：以《离别开出花》为主题创作视频，7 日内全平台播放量达 500 万，火箭军账号涨粉 50 万",
+      "江晨翻出老兵赵大柱私信，想起对方邀他登门听当年故事，决定以此为创作切口",
+      "钟嘉嘉主动提出同行采访，两人敲定次日拜访赵大柱及几位受访老兵",
+      "周薄森来电提醒：建军纪念日火箭军首次公众开放日临近，上级希望江晨提前准备宣传素材",
+      "江晨试弹新获钢琴技能，在伴奏里找到《离别开出花》情绪落点，定下「军人离别与团圆」叙事方向"
+    ],
+    "missed_nodes": [],
+    "extra_nodes": []
+  },
+  "review_result": {
+    "blocking_count": 0,
+    "chapter": 21,
+    "issues": [],
+    "issues_count": 0,
+    "has_blocking": false,
+    "summary": "demo ch21 重提交：引号已统一为弯引号“”，细纲节点全覆盖，无事实 blocking"
+  },
+  "fulfillment_result": {
+    "planned_nodes": [
+      "江晨将老兵书法「为国奉献，无问西东」郑重挂好，回味《如愿》余温未散",
+      "系统发布第三轮任务：以《离别开出花》为主题创作视频，7 日内全平台播放量达 500 万，火箭军账号涨粉 50 万",
+      "江晨翻出老兵赵大柱私信，想起对方邀他登门听当年故事，决定以此为创作切口",
+      "钟嘉嘉主动提出同行采访，两人敲定次日拜访赵大柱及几位受访老兵",
+      "周薄森来电提醒：建军纪念日火箭军首次公众开放日临近，上级希望江晨提前准备宣传素材",
+      "江晨试弹新获钢琴技能，在伴奏里找到《离别开出花》情绪落点，定下「军人离别与团圆」叙事方向"
+    ],
+    "covered_nodes": [
+      "江晨将老兵书法「为国奉献，无问西东」郑重挂好，回味《如愿》余温未散",
+      "系统发布第三轮任务：以《离别开出花》为主题创作视频，7 日内全平台播放量达 500 万，火箭军账号涨粉 50 万",
+      "江晨翻出老兵赵大柱私信，想起对方邀他登门听当年故事，决定以此为创作切口",
+      "钟嘉嘉主动提出同行采访，两人敲定次日拜访赵大柱及几位受访老兵",
+      "周薄森来电提醒：建军纪念日火箭军首次公众开放日临近，上级希望江晨提前准备宣传素材",
+      "江晨试弹新获钢琴技能，在伴奏里找到《离别开出花》情绪落点，定下「军人离别与团圆」叙事方向"
+    ],
+    "missed_nodes": [],
+    "extra_nodes": []
+  },
+  "disambiguation_result": {
+    "pending": []
+  },
+  "extraction_result": {
+    "accepted_events": [
+      {
+        "event_id": "ch021-loop-task",
+        "chapter": 21,
+        "event_type": "open_loop_created",
+        "subject": "《离别开出花》第三轮系统任务",
+        "payload": {
+          "content": "7日内全平台播放量500万，火箭军账号涨粉50万"
+        }
+      },
+      {
+        "event_id": "ch021-state-江晨",
+        "chapter": 21,
+        "event_type": "character_state_changed",
+        "subject": "江晨",
+        "payload": {
+          "entity_id": "江晨",
+          "field": "status_note",
+          "new": "第三轮任务启动，钢琴技能首秀，与钟嘉嘉出发拜访老兵"
+        }
+      }
+    ],
+    "state_deltas": [],
+    "entity_deltas": [],
+    "entities_appeared": [
+      {
+        "id": "江晨",
+        "type": "角色",
+        "mentions": [
+          "江晨"
+        ],
+        "confidence": 1.0
+      },
+      {
+        "id": "钟嘉嘉",
+        "type": "角色",
+        "mentions": [
+          "钟嘉嘉",
+          "嘉嘉"
+        ],
+        "confidence": 1.0
+      },
+      {
+        "id": "周薄森",
+        "type": "角色",
+        "mentions": [
+          "周薄森",
+          "团长"
+        ],
+        "confidence": 0.95
+      }
+    ],
+    "scenes": [
+      {
+        "scene_id": "ch021-office-calligraphy",
+        "summary": "江晨挂好老兵书法，系统发布第三轮任务"
+      },
+      {
+        "scene_id": "ch021-piano-planning",
+        "summary": "试弹《离别开出花》，确定离别与团圆叙事方向"
+      },
+      {
+        "scene_id": "ch021-departure",
+        "summary": "与钟嘉嘉驱车拜访老兵，开放日海报现身营区"
+      }
+    ],
+    "chapter_meta": {
+      "title": "离别开出花",
+      "word_count": 1718
+    },
+    "dominant_strand": "quest",
+    "summary_text": "第21章承接《如愿》破亿余温，系统发布7日500万播放的《离别开出花》新任务。江晨以赵大柱私信为切口，与钟嘉嘉敲定老兵采访，周薄森提醒开放日宣传节点。章末二人驱车出发，开放日与系统倒计时双线并进。"
+  },
+  "projection_status": {
+    "state": "done",
+    "index": "done",
+    "summary": "done",
+    "memory": "done",
+    "vector": "failed:store_failed"
+  }
+}

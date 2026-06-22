@@ -1,0 +1,69 @@
+[
+  {
+    "event_id": "bootstrap-ch014-loop-F035",
+    "chapter": 14,
+    "event_type": "open_loop_created",
+    "subject": "江晨对网络风波毫不知情，仍在专注制作新歌，后续必将面对一个已经全面恶化的舆论局面",
+    "payload": {
+      "content": "江晨对网络风波毫不知情，仍在专注制作新歌，后续必将面对一个已经全面恶化的舆论局面"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch014-loop-F036",
+    "chapter": 14,
+    "event_type": "open_loop_created",
+    "subject": "吴伟已接广告商，利益驱动下将继续炒作，攻势不会停止",
+    "payload": {
+      "content": "吴伟已接广告商，利益驱动下将继续炒作，攻势不会停止"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch014-loop-F037",
+    "chapter": 14,
+    "event_type": "open_loop_created",
+    "subject": "粉丝群体出现动摇和混乱，江晨的基本盘开始松动",
+    "payload": {
+      "content": "粉丝群体出现动摇和混乱，江晨的基本盘开始松动"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch014-time-2f77",
+    "chapter": 14,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "剧情摘要",
+      "timeline": "剧情摘要"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch014-time-6dea",
+    "chapter": 14,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "吴伟粉丝先后突破20万、50万两个节点",
+      "timeline": "吴伟粉丝先后突破20万、50万两个节点"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch014-time-5d29",
+    "chapter": 14,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "吴伟视频发布后数小时内点击量突破百万",
+      "timeline": "吴伟视频发布后数小时内点击量突破百万"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch014-time-5bb7",
+    "chapter": 14,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "江晨与钟嘉嘉制作MV（与吴伟视频传播同时发生，江晨不知情）",
+      "timeline": "江晨与钟嘉嘉制作MV（与吴伟视频传播同时发生，江晨不知情）"
+    }
+  }
+]

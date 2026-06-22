@@ -1,0 +1,70 @@
+[
+  {
+    "event_id": "bootstrap-ch005-loop-F011",
+    "chapter": 5,
+    "event_type": "open_loop_created",
+    "subject": "系统倒计时显示距100万粉丝目标仍差84.4万，剩余3天多，当前进度严重不足，后",
+    "payload": {
+      "content": "系统倒计时显示距100万粉丝目标仍差84.4万，剩余3天多，当前进度严重不足，后续必须持续爆发才能完成任务"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch005-loop-F012",
+    "chapter": 5,
+    "event_type": "open_loop_created",
+    "subject": "网友大量追问江晨身份、希望他退伍后进娱乐圈、求更多歌曲，暗示后续可能有更多歌曲发",
+    "payload": {
+      "content": "网友大量追问江晨身份、希望他退伍后进娱乐圈、求更多歌曲，暗示后续可能有更多歌曲发布或身份曝光的情节"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch005-time-f954",
+    "chapter": 5,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "《亮剑》一夜火遍大江南北，MV中录音棚画面曝光江晨军人身份，弹幕被花痴刷屏",
+      "timeline": "《亮剑》一夜火遍大江南北，MV中录音棚画面曝光江晨军人身份，弹幕被花痴刷屏"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch005-time-2f77",
+    "chapter": 5,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "剧情摘要",
+      "timeline": "剧情摘要"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch005-time-0da0",
+    "chapter": 5,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "次日早晨系统弹出倒计时：距100万粉丝目标剩余3天7小时34分",
+      "timeline": "次日早晨系统弹出倒计时：距100万粉丝目标剩余3天7小时34分"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch005-time-8818",
+    "chapter": 5,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "视频发布当晚：点击量从数百几何级增长，评论区沸腾，歌曲一夜火遍大江南北",
+      "timeline": "视频发布当晚：点击量从数百几何级增长，评论区沸腾，歌曲一夜火遍大江南北"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch005-time-4932",
+    "chapter": 5,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "视频发布次日早晨：江晨醒来查看账号，数据为15.6万粉丝、89万点赞",
+      "timeline": "视频发布次日早晨：江晨醒来查看账号，数据为15.6万粉丝、89万点赞"
+    }
+  }
+]

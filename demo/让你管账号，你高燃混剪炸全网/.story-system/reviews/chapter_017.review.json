@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "schema_version": "story-system/v1",
+    "contract_type": "REVIEW_CONTRACT",
+    "generator_version": "0.1.0-phase1",
+    "generator": "blueprint_to_contract.py",
+    "chapter": 17
+  },
+  "must_check": [
+    "江晨与钟嘉嘉合作的MV《如愿》正式在各大网站发布",
+    "发布一小时内播放量破50万、评论超3万，随后突破百万",
+    "网友弹幕大量刷屏，纷纷道歉称错怪江晨，舆论风向明显转向",
+    "吴伟在出租屋发帖污蔑江晨投机蹭热度、消费老兵，号召投诉封号",
+    "吴伟的恶意言论遭网友反向围攻，被淹没在赞美声中",
+    "话题#这盛世如您所愿#冲上热搜榜首，热度超过此前爆款《诸君，且听龙吟》",
+    "火箭军驻地官兵得知官方媒体转发MV并致敬退伍老兵，办公室全场沸腾"
+  ],
+  "blocking_rules": [],
+  "genre_specific_risks": [
+    "都市"
+  ],
+  "anti_patterns": [
+    "设定即物理：未达等级不得使用高阶能力",
+    "追踪/ 为人类读投影；accepted commit 为机器真源"
+  ],
+  "system_constraints": [
+    "前世 MCN 老板穿越成火箭军文艺兵，用地球神作整顿平行世界军宣，每首歌/每条 MV 都是围观者从嘲讽到泪目的反转炸弹，同时推升华国国运值"
+  ],
+  "review_thresholds": {
+    "blocking_count": 0,
+    "missed_nodes": 0
+  },
+  "target_emotion": "",
+  "must_cover_nodes": [
+    "江晨与钟嘉嘉合作的MV《如愿》正式在各大网站发布",
+    "发布一小时内播放量破50万、评论超3万，随后突破百万",
+    "网友弹幕大量刷屏，纷纷道歉称错怪江晨，舆论风向明显转向",
+    "吴伟在出租屋发帖污蔑江晨投机蹭热度、消费老兵，号召投诉封号",
+    "吴伟的恶意言论遭网友反向围攻，被淹没在赞美声中",
+    "话题#这盛世如您所愿#冲上热搜榜首，热度超过此前爆款《诸君，且听龙吟》",
+    "火箭军驻地官兵得知官方媒体转发MV并致敬退伍老兵，办公室全场沸腾"
+  ],
+  "overrides": {
+    "locked": {},
+    "append_only": {},
+    "override_allowed": {}
+  }
+}

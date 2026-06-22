@@ -1,0 +1,1308 @@
+{
+  "character_state": [
+    {
+      "id": "mem-character_state-532c80b973292255",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "江晨",
+      "field": "status_note",
+      "value": "账号一夜爆红 15.6 万粉 / 89 万赞",
+      "payload": {
+        "old_value": null
+      },
+      "status": "outdated",
+      "source_chapter": 5,
+      "evidence": [
+        "state_change:江晨:status_note:5"
+      ],
+      "updated_at": "2026-06-22T16:47:30"
+    },
+    {
+      "id": "mem-character_state-0c0ed17dd14ca9dc",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "江晨",
+      "field": "status_note",
+      "value": "身份被网友扒出，封「最帅文艺兵」",
+      "payload": {
+        "old_value": null
+      },
+      "status": "outdated",
+      "source_chapter": 9,
+      "evidence": [
+        "state_change:江晨:status_note:9"
+      ],
+      "updated_at": "2026-06-22T16:47:31"
+    },
+    {
+      "id": "mem-character_state-2bad449691f1e29e",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "钟嘉嘉",
+      "field": "status_note",
+      "value": "status_note → 上门采访，对江晨由陌生转好奇",
+      "payload": {
+        "old_value": null
+      },
+      "status": "outdated",
+      "source_chapter": 6,
+      "evidence": [
+        "state_change:钟嘉嘉:status_note:6"
+      ],
+      "updated_at": "2026-06-22T16:48:51"
+    },
+    {
+      "id": "mem-character_state-abc4d198ba3ef352",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "钟嘉嘉",
+      "field": "status_note",
+      "value": "status_note → 加微信，借爷爷资源为江晨助力",
+      "payload": {
+        "old_value": null
+      },
+      "status": "outdated",
+      "source_chapter": 8,
+      "evidence": [
+        "state_change:钟嘉嘉:status_note:8"
+      ],
+      "updated_at": "2026-06-22T16:48:52"
+    },
+    {
+      "id": "mem-character_state-3119da2598e1d806",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "江晨",
+      "field": "status_note",
+      "value": "status_note → 完成涨粉任务，获国运+10000 与《如愿》伴奏、天王级嗓音",
+      "payload": {
+        "old_value": null
+      },
+      "status": "outdated",
+      "source_chapter": 11,
+      "evidence": [
+        "state_change:江晨:status_note:11"
+      ],
+      "updated_at": "2026-06-22T16:48:53"
+    },
+    {
+      "id": "mem-character_state-057707cb19f4138f",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "江晨",
+      "field": "status_note",
+      "value": "status_note → 粉破 120 万，遭吴伟造谣",
+      "payload": {
+        "old_value": null
+      },
+      "status": "outdated",
+      "source_chapter": 13,
+      "evidence": [
+        "state_change:江晨:status_note:13"
+      ],
+      "updated_at": "2026-06-22T16:48:54"
+    },
+    {
+      "id": "mem-character_state-c01990f9c76df822",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "江晨",
+      "field": "first_seen",
+      "value": "江晨",
+      "payload": {
+        "tier": "主角",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 1,
+      "evidence": [
+        "entity_new:江晨:1"
+      ],
+      "updated_at": "2026-06-22T16:49:30"
+    },
+    {
+      "id": "mem-character_state-04bad00db969423a",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "吴伟",
+      "field": "first_seen",
+      "value": "吴伟",
+      "payload": {
+        "tier": "支线",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 1,
+      "evidence": [
+        "entity_new:吴伟:1"
+      ],
+      "updated_at": "2026-06-22T16:49:30"
+    },
+    {
+      "id": "mem-character_state-cdf6dc96021cce99",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "周薄森",
+      "field": "first_seen",
+      "value": "周薄森",
+      "payload": {
+        "tier": "支线",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 1,
+      "evidence": [
+        "entity_new:周薄森:1"
+      ],
+      "updated_at": "2026-06-22T16:49:30"
+    },
+    {
+      "id": "mem-character_state-cce18e90ebdf06f4",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "张耀祖",
+      "field": "first_seen",
+      "value": "张耀祖",
+      "payload": {
+        "tier": "支线",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 1,
+      "evidence": [
+        "entity_new:张耀祖:1"
+      ],
+      "updated_at": "2026-06-22T16:49:30"
+    },
+    {
+      "id": "mem-character_state-aeecdf89cfe35992",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "李林（早期配角，当前蛰伏）",
+      "field": "first_seen",
+      "value": "李林（早期配角，当前蛰伏）",
+      "payload": {
+        "tier": "支线",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 1,
+      "evidence": [
+        "entity_new:李林（早期配角，当前蛰伏）:1"
+      ],
+      "updated_at": "2026-06-22T16:49:30"
+    },
+    {
+      "id": "mem-character_state-0079361149dca59e",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "钟嘉嘉",
+      "field": "first_seen",
+      "value": "钟嘉嘉",
+      "payload": {
+        "tier": "支线",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 1,
+      "evidence": [
+        "entity_new:钟嘉嘉:1"
+      ],
+      "updated_at": "2026-06-22T16:49:30"
+    },
+    {
+      "id": "mem-character_state-34d824c22320db68",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "钟嘉嘉",
+      "field": "status_note",
+      "value": "status_note → status_note → 转为江晨新项目合作伙伴，亲自送素材",
+      "payload": {
+        "old_value": null
+      },
+      "status": "outdated",
+      "source_chapter": 11,
+      "evidence": [
+        "state_change:钟嘉嘉:status_note:11"
+      ],
+      "updated_at": "2026-06-22T16:49:35"
+    },
+    {
+      "id": "mem-character_state-d2bef85627c3c334",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "江晨",
+      "field": "status_note",
+      "value": "status_note → status_note → 《如愿》上线，口碑全网翻盘",
+      "payload": {
+        "old_value": null
+      },
+      "status": "outdated",
+      "source_chapter": 16,
+      "evidence": [
+        "state_change:江晨:status_note:16"
+      ],
+      "updated_at": "2026-06-22T16:49:36"
+    },
+    {
+      "id": "mem-character_state-7a92d2eca0a2144c",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "钟嘉嘉",
+      "field": "status_note",
+      "value": "status_note → status_note → 同台演《如愿》MV",
+      "payload": {
+        "old_value": null
+      },
+      "status": "outdated",
+      "source_chapter": 16,
+      "evidence": [
+        "state_change:钟嘉嘉:status_note:16"
+      ],
+      "updated_at": "2026-06-22T16:49:37"
+    },
+    {
+      "id": "mem-character_state-869f91b927319171",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "江晨",
+      "field": "status_note",
+      "value": "status_note → status_note → 播放破千万，反派吴伟出局",
+      "payload": {
+        "old_value": null
+      },
+      "status": "outdated",
+      "source_chapter": 18,
+      "evidence": [
+        "state_change:江晨:status_note:18"
+      ],
+      "updated_at": "2026-06-22T16:49:37"
+    },
+    {
+      "id": "mem-character_state-786e5ee4fa712ea6",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "江晨",
+      "field": "status_note",
+      "value": "status_note → status_note → 点击破亿 / 260 万粉，获《离别开出花》伴奏 + 钢琴技能 + 国运+20000，获老兵书法赠礼",
+      "payload": {
+        "old_value": null
+      },
+      "status": "active",
+      "source_chapter": 20,
+      "evidence": [
+        "state_change:江晨:status_note:20"
+      ],
+      "updated_at": "2026-06-22T16:49:37"
+    },
+    {
+      "id": "mem-character_state-2525e480d0decc9e",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "钟嘉嘉",
+      "field": "status_note",
+      "value": "status_note → status_note → 携老兵书法礼登门，互动温馨",
+      "payload": {
+        "old_value": null
+      },
+      "status": "active",
+      "source_chapter": 20,
+      "evidence": [
+        "state_change:钟嘉嘉:status_note:20"
+      ],
+      "updated_at": "2026-06-22T16:49:37"
+    }
+  ],
+  "story_facts": [],
+  "world_rules": [],
+  "timeline": [],
+  "open_loops": [
+    {
+      "id": "mem-open_loop-0cc1892ccaaf4a35",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "系统发布5天100万粉丝任务，远超江晨前世第一个百万账号一个多月的速度，难度悬念留待后续章节解决",
+      "field": "status",
+      "value": "系统发布5天100万粉丝任务，远超江晨前世第一个百万账号一个多月的速度，难度悬念留待后续章节解决",
+      "payload": {
+        "urgency": 0.0,
+        "planted_chapter": 1,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 1,
+      "evidence": [
+        "memory_facts:open_loop:1"
+      ],
+      "updated_at": "2026-06-22T16:49:30"
+    },
+    {
+      "id": "mem-open_loop-01f495c1fc3152cf",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "《中国军魂》伴奏已获得，江晨计划用其制作军宣MV，首支爆款内容雏形已定",
+      "field": "status",
+      "value": "《中国军魂》伴奏已获得，江晨计划用其制作军宣MV，首支爆款内容雏形已定",
+      "payload": {
+        "urgency": 0.0,
+        "planted_chapter": 1,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 1,
+      "evidence": [
+        "memory_facts:open_loop:1"
+      ],
+      "updated_at": "2026-06-22T16:49:30"
+    },
+    {
+      "id": "mem-open_loop-f38ec0a76a31c7d7",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "前世因胃癌英年早逝、公司即将上市时去世，暗示主角有强烈的遗憾驱动力",
+      "field": "status",
+      "value": "前世因胃癌英年早逝、公司即将上市时去世，暗示主角有强烈的遗憾驱动力",
+      "payload": {
+        "urgency": 0.0,
+        "planted_chapter": 1,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 1,
+      "evidence": [
+        "memory_facts:open_loop:1"
+      ],
+      "updated_at": "2026-06-22T16:49:30"
+    },
+    {
+      "id": "mem-open_loop-badc22b41ecf7f9c",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "李林点开视频但本章未展示视频内容及反应结果，悬念留至下章",
+      "field": "status",
+      "value": "李林点开视频但本章未展示视频内容及反应结果，悬念留至下章",
+      "payload": {
+        "urgency": 0.0,
+        "planted_chapter": 2,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 2,
+      "evidence": [
+        "memory_facts:open_loop:2"
+      ],
+      "updated_at": "2026-06-22T16:49:30"
+    },
+    {
+      "id": "mem-open_loop-c1c80c6a912e6812",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "军事论坛网友对账号真假和内容议论纷纷，预示视频即将引发广泛关注",
+      "field": "status",
+      "value": "军事论坛网友对账号真假和内容议论纷纷，预示视频即将引发广泛关注",
+      "payload": {
+        "urgency": 0.0,
+        "planted_chapter": 2,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 2,
+      "evidence": [
+        "memory_facts:open_loop:2"
+      ],
+      "updated_at": "2026-06-22T16:49:30"
+    },
+    {
+      "id": "mem-open_loop-619e5f2d68931f09",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "周薄森担忧宣传效果短期难以突破，与江晨即将爆红形成张力",
+      "field": "status",
+      "value": "周薄森担忧宣传效果短期难以突破，与江晨即将爆红形成张力",
+      "payload": {
+        "urgency": 0.0,
+        "planted_chapter": 2,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 2,
+      "evidence": [
+        "memory_facts:open_loop:2"
+      ],
+      "updated_at": "2026-06-22T16:49:30"
+    },
+    {
+      "id": "mem-open_loop-c3b174efa71cdcfe",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "群友询问「这导弹实战画面，是可以公布的吗？」「这应该是机密吧？」——暗示后续可能围绕视频内容是否涉密产生风波",
+      "field": "status",
+      "value": "群友询问「这导弹实战画面，是可以公布的吗？」「这应该是机密吧？」——暗示后续可能围绕视频内容是否涉密产生风波",
+      "payload": {
+        "urgency": 0.0,
+        "planted_chapter": 3,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 3,
+      "evidence": [
+        "memory_facts:open_loop:3"
+      ],
+      "updated_at": "2026-06-22T16:49:30"
+    },
+    {
+      "id": "mem-open_loop-fe057bc1569d4003",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "「这个江晨是谁？」——江晨身份尚未在本章揭开，为后续角色展开留下悬念",
+      "field": "status",
+      "value": "「这个江晨是谁？」——江晨身份尚未在本章揭开，为后续角色展开留下悬念",
+      "payload": {
+        "urgency": 0.0,
+        "planted_chapter": 3,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 3,
+      "evidence": [
+        "memory_facts:open_loop:3"
+      ],
+      "updated_at": "2026-06-22T16:49:30"
+    },
+    {
+      "id": "mem-open_loop-f5086f7d70603081",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "李林记下「江晨」名字并道谢——暗示两人后续将有交集",
+      "field": "status",
+      "value": "李林记下「江晨」名字并道谢——暗示两人后续将有交集",
+      "payload": {
+        "urgency": 0.0,
+        "planted_chapter": 4,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 4,
+      "evidence": [
+        "memory_facts:open_loop:4"
+      ],
+      "updated_at": "2026-06-22T16:49:31"
+    },
+    {
+      "id": "mem-open_loop-229aa8f7dc11d176",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "视频「几小时内如野火般疯传」——铺垫江晨爆红、更大范围关注到来",
+      "field": "status",
+      "value": "视频「几小时内如野火般疯传」——铺垫江晨爆红、更大范围关注到来",
+      "payload": {
+        "urgency": 0.0,
+        "planted_chapter": 4,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 4,
+      "evidence": [
+        "memory_facts:open_loop:4"
+      ],
+      "updated_at": "2026-06-22T16:49:31"
+    },
+    {
+      "id": "mem-open_loop-820077eb173fb09e",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "系统倒计时显示距100万粉丝目标仍差84.4万，剩余3天多，当前进度严重不足，后续必须持续爆发才能完成任务",
+      "field": "status",
+      "value": "系统倒计时显示距100万粉丝目标仍差84.4万，剩余3天多，当前进度严重不足，后续必须持续爆发才能完成任务",
+      "payload": {
+        "urgency": 0.0,
+        "planted_chapter": 5,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 5,
+      "evidence": [
+        "memory_facts:open_loop:5"
+      ],
+      "updated_at": "2026-06-22T16:49:31"
+    },
+    {
+      "id": "mem-open_loop-5f9e473ecb1e36ea",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "网友大量追问江晨身份、希望他退伍后进娱乐圈、求更多歌曲，暗示后续可能有更多歌曲发布或身份曝光的情节",
+      "field": "status",
+      "value": "网友大量追问江晨身份、希望他退伍后进娱乐圈、求更多歌曲，暗示后续可能有更多歌曲发布或身份曝光的情节",
+      "payload": {
+        "urgency": 0.0,
+        "planted_chapter": 5,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 5,
+      "evidence": [
+        "memory_facts:open_loop:5"
+      ],
+      "updated_at": "2026-06-22T16:49:31"
+    },
+    {
+      "id": "mem-open_loop-f64aea3bf2d2247c",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "钟嘉嘉提及「军队的表彰都在路上了」，正式嘉奖场景尚未发生",
+      "field": "status",
+      "value": "钟嘉嘉提及「军队的表彰都在路上了」，正式嘉奖场景尚未发生",
+      "payload": {
+        "urgency": 0.0,
+        "planted_chapter": 6,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 6,
+      "evidence": [
+        "memory_facts:open_loop:6"
+      ],
+      "updated_at": "2026-06-22T16:49:31"
+    },
+    {
+      "id": "mem-open_loop-3262102f39b2bac6",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "钟嘉嘉对江晨越来越感兴趣，暗示两人后续有更多交集",
+      "field": "status",
+      "value": "钟嘉嘉对江晨越来越感兴趣，暗示两人后续有更多交集",
+      "payload": {
+        "urgency": 0.0,
+        "planted_chapter": 6,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 6,
+      "evidence": [
+        "memory_facts:open_loop:6"
+      ],
+      "updated_at": "2026-06-22T16:49:31"
+    },
+    {
+      "id": "mem-open_loop-44ca06b8e51164a5",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "张耀祖观察钟嘉嘉配车和随行兵后，内心判断她来头不简单，绝非普通军报实习生——暗示钟嘉嘉身份存在隐情",
+      "field": "status",
+      "value": "张耀祖观察钟嘉嘉配车和随行兵后，内心判断她来头不简单，绝非普通军报实习生——暗示钟嘉嘉身份存在隐情",
+      "payload": {
+        "urgency": 0.0,
+        "planted_chapter": 7,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 7,
+      "evidence": [
+        "memory_facts:open_loop:7"
+      ],
+      "updated_at": "2026-06-22T16:49:32"
+    },
+    {
+      "id": "mem-open_loop-7e2c13f285a29911",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "张耀祖以「军令」形式要求江晨多与钟嘉嘉联系，为两人后续互动埋下官方背书的伏笔",
+      "field": "status",
+      "value": "张耀祖以「军令」形式要求江晨多与钟嘉嘉联系，为两人后续互动埋下官方背书的伏笔",
+      "payload": {
+        "urgency": 0.0,
+        "planted_chapter": 7,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 7,
+      "evidence": [
+        "memory_facts:open_loop:7"
+      ],
+      "updated_at": "2026-06-22T16:49:32"
+    },
+    {
+      "id": "mem-open_loop-c8de075d912d8193",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "钟嘉嘉爷爷是退休高级军官，答应帮忙宣传，且独自判断视频符合军队高层胃口——暗示后续将有来自军方高层的更大推力",
+      "field": "status",
+      "value": "钟嘉嘉爷爷是退休高级军官，答应帮忙宣传，且独自判断视频符合军队高层胃口——暗示后续将有来自军方高层的更大推力",
+      "payload": {
+        "urgency": 0.0,
+        "planted_chapter": 8,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 8,
+      "evidence": [
+        "memory_facts:open_loop:8"
+      ],
+      "updated_at": "2026-06-22T16:49:32"
+    },
+    {
+      "id": "mem-open_loop-05ddedc4b11d2817",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "爷爷提及「最近西方有些不安分」，暗示宏观军政背景将对主角涨粉/事业产生推动",
+      "field": "status",
+      "value": "爷爷提及「最近西方有些不安分」，暗示宏观军政背景将对主角涨粉/事业产生推动",
+      "payload": {
+        "urgency": 0.0,
+        "planted_chapter": 8,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 8,
+      "evidence": [
+        "memory_facts:open_loop:8"
+      ],
+      "updated_at": "2026-06-22T16:49:32"
+    },
+    {
+      "id": "mem-open_loop-da3058e9b9087514",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "钟嘉嘉对江晨产生好感（脸红、甜笑），感情线正式铺开",
+      "field": "status",
+      "value": "钟嘉嘉对江晨产生好感（脸红、甜笑），感情线正式铺开",
+      "payload": {
+        "urgency": 0.0,
+        "planted_chapter": 8,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 8,
+      "evidence": [
+        "memory_facts:open_loop:8"
+      ],
+      "updated_at": "2026-06-22T16:49:32"
+    },
+    {
+      "id": "mem-open_loop-e725f8fccecbdb6c",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "张耀祖透露首长授意「亮剑亮肌肉」，暗示后续可能有更大规模的军事动作或外交博弈",
+      "field": "status",
+      "value": "张耀祖透露首长授意「亮剑亮肌肉」，暗示后续可能有更大规模的军事动作或外交博弈",
+      "payload": {
+        "urgency": 0.0,
+        "planted_chapter": 9,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 9,
+      "evidence": [
+        "memory_facts:open_loop:9"
+      ],
+      "updated_at": "2026-06-22T16:49:32"
+    },
+    {
+      "id": "mem-open_loop-74521674395ce071",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "《军报》宣布建军纪念日军事开放日，火箭军首次公众开放，为后续开放日活动埋下伏线",
+      "field": "status",
+      "value": "《军报》宣布建军纪念日军事开放日，火箭军首次公众开放，为后续开放日活动埋下伏线",
+      "payload": {
+        "urgency": 0.0,
+        "planted_chapter": 9,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 9,
+      "evidence": [
+        "memory_facts:open_loop:9"
+      ],
+      "updated_at": "2026-06-22T16:49:32"
+    },
+    {
+      "id": "mem-open_loop-69ea1c0d8144d396",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "周薄森与张耀祖判断此次宣传若成功将是「国内首次」，江晨将成「功臣」，暗示江晨后续将获得更大荣誉或任务",
+      "field": "status",
+      "value": "周薄森与张耀祖判断此次宣传若成功将是「国内首次」，江晨将成「功臣」，暗示江晨后续将获得更大荣誉或任务",
+      "payload": {
+        "urgency": 0.0,
+        "planted_chapter": 9,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 9,
+      "evidence": [
+        "memory_facts:open_loop:9"
+      ],
+      "updated_at": "2026-06-22T16:49:32"
+    },
+    {
+      "id": "mem-open_loop-d4b8d9c78c8f00d5",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "任务目标100万粉丝距离当前小几万差距悬殊，《军报》文章刊发将是下一波流量爆发点",
+      "field": "status",
+      "value": "任务目标100万粉丝距离当前小几万差距悬殊，《军报》文章刊发将是下一波流量爆发点",
+      "payload": {
+        "urgency": 0.0,
+        "planted_chapter": 10,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 10,
+      "evidence": [
+        "memory_facts:open_loop:10"
+      ],
+      "updated_at": "2026-06-22T16:49:32"
+    },
+    {
+      "id": "mem-open_loop-8e0e08485406f6a4",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "专业团队拍的版本'缺灵魂'，暗示江晨的创作天赋不可复制，后续可能有更多场合验证这一点",
+      "field": "status",
+      "value": "专业团队拍的版本'缺灵魂'，暗示江晨的创作天赋不可复制，后续可能有更多场合验证这一点",
+      "payload": {
+        "urgency": 0.0,
+        "planted_chapter": 10,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 10,
+      "evidence": [
+        "memory_facts:open_loop:10"
+      ],
+      "updated_at": "2026-06-22T16:49:32"
+    },
+    {
+      "id": "mem-open_loop-da125f1a4b4bc36b",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "钟嘉嘉说'你猜对了一半'，暗示军方培养江晨背后还有未透露的原因或计划",
+      "field": "status",
+      "value": "钟嘉嘉说'你猜对了一半'，暗示军方培养江晨背后还有未透露的原因或计划",
+      "payload": {
+        "urgency": 0.0,
+        "planted_chapter": 10,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 10,
+      "evidence": [
+        "memory_facts:open_loop:10"
+      ],
+      "updated_at": "2026-06-22T16:49:32"
+    },
+    {
+      "id": "mem-open_loop-d56fb26d69803fdb",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "系统奖励《如愿》伴奏，江晨已预判将其用于老兵主题视频，为下一章内容制作铺垫",
+      "field": "status",
+      "value": "系统奖励《如愿》伴奏，江晨已预判将其用于老兵主题视频，为下一章内容制作铺垫",
+      "payload": {
+        "urgency": 0.0,
+        "planted_chapter": 11,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 11,
+      "evidence": [
+        "memory_facts:open_loop:11"
+      ],
+      "updated_at": "2026-06-22T16:49:33"
+    },
+    {
+      "id": "mem-open_loop-c7f066e221e0bb4b",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "新任务要求话题热度300万+，奖励视最终热度而定，悬念结算留给后续章节",
+      "field": "status",
+      "value": "新任务要求话题热度300万+，奖励视最终热度而定，悬念结算留给后续章节",
+      "payload": {
+        "urgency": 0.0,
+        "planted_chapter": 11,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 11,
+      "evidence": [
+        "memory_facts:open_loop:11"
+      ],
+      "updated_at": "2026-06-22T16:49:33"
+    },
+    {
+      "id": "mem-open_loop-2fe422aadd5128f2",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "钟嘉嘉提及老兵们生活艰难、故事鲜为人知，暗示后续将有具体老兵人物登场",
+      "field": "status",
+      "value": "钟嘉嘉提及老兵们生活艰难、故事鲜为人知，暗示后续将有具体老兵人物登场",
+      "payload": {
+        "urgency": 0.0,
+        "planted_chapter": 11,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 11,
+      "evidence": [
+        "memory_facts:open_loop:11"
+      ],
+      "updated_at": "2026-06-22T16:49:33"
+    },
+    {
+      "id": "mem-open_loop-39a1ccea350bbec1",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "系统奖励的《如愿》伴奏与老兵主题契合，预示后续将产出一首高传播度的致敬歌曲",
+      "field": "status",
+      "value": "系统奖励的《如愿》伴奏与老兵主题契合，预示后续将产出一首高传播度的致敬歌曲",
+      "payload": {
+        "urgency": 0.0,
+        "planted_chapter": 12,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 12,
+      "evidence": [
+        "memory_facts:open_loop:12"
+      ],
+      "updated_at": "2026-06-22T16:49:33"
+    },
+    {
+      "id": "mem-open_loop-60e4f9999bda9d0d",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "江晨在抖手发布预告，暗示后续视频/MV上线后的流量爆发",
+      "field": "status",
+      "value": "江晨在抖手发布预告，暗示后续视频/MV上线后的流量爆发",
+      "payload": {
+        "urgency": 0.0,
+        "planted_chapter": 12,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 12,
+      "evidence": [
+        "memory_facts:open_loop:12"
+      ],
+      "updated_at": "2026-06-22T16:49:33"
+    },
+    {
+      "id": "mem-open_loop-7a1b8246ca9c5baf",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "钟嘉嘉心跳加快、脚步不自觉加快去见江晨，江晨直呼「嘉嘉」，两人情感线持续升温",
+      "field": "status",
+      "value": "钟嘉嘉心跳加快、脚步不自觉加快去见江晨，江晨直呼「嘉嘉」，两人情感线持续升温",
+      "payload": {
+        "urgency": 0.0,
+        "planted_chapter": 12,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 12,
+      "evidence": [
+        "memory_facts:open_loop:12"
+      ],
+      "updated_at": "2026-06-22T16:49:33"
+    },
+    {
+      "id": "mem-open_loop-0782a39d525b01c0",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "周薄森担忧江晨未经报备擅自宣布计划，暗示后续可能有上级介入或组织层面的压力",
+      "field": "status",
+      "value": "周薄森担忧江晨未经报备擅自宣布计划，暗示后续可能有上级介入或组织层面的压力",
+      "payload": {
+        "urgency": 0.0,
+        "planted_chapter": 13,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 13,
+      "evidence": [
+        "memory_facts:open_loop:13"
+      ],
+      "updated_at": "2026-06-22T16:49:34"
+    },
+    {
+      "id": "mem-open_loop-af20e3df054be07b",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "吴伟@大V并选流量高峰期发布，预示舆论风波将在下一章大规模扩散",
+      "field": "status",
+      "value": "吴伟@大V并选流量高峰期发布，预示舆论风波将在下一章大规模扩散",
+      "payload": {
+        "urgency": 0.0,
+        "planted_chapter": 13,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 13,
+      "evidence": [
+        "memory_facts:open_loop:13"
+      ],
+      "updated_at": "2026-06-22T16:49:34"
+    },
+    {
+      "id": "mem-open_loop-3ca318a54a10e214",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "吴伟提到江晨背后站着火箭军形象，与周薄森的顾虑一致，暗示此事可能上升为军队公关危机",
+      "field": "status",
+      "value": "吴伟提到江晨背后站着火箭军形象，与周薄森的顾虑一致，暗示此事可能上升为军队公关危机",
+      "payload": {
+        "urgency": 0.0,
+        "planted_chapter": 13,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 13,
+      "evidence": [
+        "memory_facts:open_loop:13"
+      ],
+      "updated_at": "2026-06-22T16:49:34"
+    },
+    {
+      "id": "mem-open_loop-e00ed2be0fd80f71",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "江晨对网络风波毫不知情，仍在专注制作新歌，后续必将面对一个已经全面恶化的舆论局面",
+      "field": "status",
+      "value": "江晨对网络风波毫不知情，仍在专注制作新歌，后续必将面对一个已经全面恶化的舆论局面",
+      "payload": {
+        "urgency": 0.0,
+        "planted_chapter": 14,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 14,
+      "evidence": [
+        "memory_facts:open_loop:14"
+      ],
+      "updated_at": "2026-06-22T16:49:34"
+    },
+    {
+      "id": "mem-open_loop-7ef5a80b1ee56df9",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "吴伟已接广告商，利益驱动下将继续炒作，攻势不会停止",
+      "field": "status",
+      "value": "吴伟已接广告商，利益驱动下将继续炒作，攻势不会停止",
+      "payload": {
+        "urgency": 0.0,
+        "planted_chapter": 14,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 14,
+      "evidence": [
+        "memory_facts:open_loop:14"
+      ],
+      "updated_at": "2026-06-22T16:49:34"
+    },
+    {
+      "id": "mem-open_loop-5a1cad0db21df4ab",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "粉丝群体出现动摇和混乱，江晨的基本盘开始松动",
+      "field": "status",
+      "value": "粉丝群体出现动摇和混乱，江晨的基本盘开始松动",
+      "payload": {
+        "urgency": 0.0,
+        "planted_chapter": 14,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 14,
+      "evidence": [
+        "memory_facts:open_loop:14"
+      ],
+      "updated_at": "2026-06-22T16:49:34"
+    },
+    {
+      "id": "mem-open_loop-a8acf24fdf0e59f1",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "齐首长暗示此次舆论危机是「让更多人关注退伍老兵的契机」，暗示《如愿》发布后可能引发更大反响",
+      "field": "status",
+      "value": "齐首长暗示此次舆论危机是「让更多人关注退伍老兵的契机」，暗示《如愿》发布后可能引发更大反响",
+      "payload": {
+        "urgency": 0.0,
+        "planted_chapter": 15,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 15,
+      "evidence": [
+        "memory_facts:open_loop:15"
+      ],
+      "updated_at": "2026-06-22T16:49:35"
+    },
+    {
+      "id": "mem-open_loop-d78f7984ef74b5de",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "钟嘉嘉凌晨紧张守候视频上线，章末视频刚刚发出，舆论走向悬而未决",
+      "field": "status",
+      "value": "钟嘉嘉凌晨紧张守候视频上线，章末视频刚刚发出，舆论走向悬而未决",
+      "payload": {
+        "urgency": 0.0,
+        "planted_chapter": 15,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 15,
+      "evidence": [
+        "memory_facts:open_loop:15"
+      ],
+      "updated_at": "2026-06-22T16:49:35"
+    },
+    {
+      "id": "mem-open_loop-9bcdf98c4c581a3e",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "钟嘉嘉以MV女主角身份首次登场，后续可能成为与江晨有交集的新角色",
+      "field": "status",
+      "value": "钟嘉嘉以MV女主角身份首次登场，后续可能成为与江晨有交集的新角色",
+      "payload": {
+        "urgency": 0.0,
+        "planted_chapter": 16,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 16,
+      "evidence": [
+        "memory_facts:open_loop:16"
+      ],
+      "updated_at": "2026-06-22T16:49:35"
+    },
+    {
+      "id": "mem-open_loop-58d4cefc7979b493",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "官方媒体介入背书，暗示江晨后续可能获得更高层的认可或资源",
+      "field": "status",
+      "value": "官方媒体介入背书，暗示江晨后续可能获得更高层的认可或资源",
+      "payload": {
+        "urgency": 0.0,
+        "planted_chapter": 17,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 17,
+      "evidence": [
+        "memory_facts:open_loop:17"
+      ],
+      "updated_at": "2026-06-22T16:49:36"
+    },
+    {
+      "id": "mem-open_loop-87dfc222921c0507",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "吴伟被提起寻衅滋事公诉，后续法律程序结果未交代，留有后续展开空间",
+      "field": "status",
+      "value": "吴伟被提起寻衅滋事公诉，后续法律程序结果未交代，留有后续展开空间",
+      "payload": {
+        "urgency": 0.0,
+        "planted_chapter": 18,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 18,
+      "evidence": [
+        "memory_facts:open_loop:18"
+      ],
+      "updated_at": "2026-06-22T16:49:36"
+    },
+    {
+      "id": "mem-open_loop-b42a065d49d570e1",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "退伍老兵全民热议和网友自发探访行动，为后续社会反响或主角更大影响力铺垫",
+      "field": "status",
+      "value": "退伍老兵全民热议和网友自发探访行动，为后续社会反响或主角更大影响力铺垫",
+      "payload": {
+        "urgency": 0.0,
+        "planted_chapter": 18,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 18,
+      "evidence": [
+        "memory_facts:open_loop:18"
+      ],
+      "updated_at": "2026-06-22T16:49:36"
+    },
+    {
+      "id": "mem-open_loop-a428941232e0a297",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "老刘'永不倒翁'的说法暗示视频将成为牺牲者精神延续的象征，为后续视频更大范围传播做铺垫",
+      "field": "status",
+      "value": "老刘'永不倒翁'的说法暗示视频将成为牺牲者精神延续的象征，为后续视频更大范围传播做铺垫",
+      "payload": {
+        "urgency": 0.0,
+        "planted_chapter": 19,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 19,
+      "evidence": [
+        "memory_facts:open_loop:19"
+      ],
+      "updated_at": "2026-06-22T16:49:36"
+    },
+    {
+      "id": "mem-open_loop-2f79f09b68af9bd8",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "老李孙子说'您可火了'，视频传播规模仍未交代上限，留悬念",
+      "field": "status",
+      "value": "老李孙子说'您可火了'，视频传播规模仍未交代上限，留悬念",
+      "payload": {
+        "urgency": 0.0,
+        "planted_chapter": 19,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 19,
+      "evidence": [
+        "memory_facts:open_loop:19"
+      ],
+      "updated_at": "2026-06-22T16:49:37"
+    },
+    {
+      "id": "mem-open_loop-7ab76a4a39bc8194",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "一位老兵私信江晨，邀请他'改天来我家坐坐，跟你讲讲当年的故事'——暗示后续可能有拜访老兵、获取创作素材的情节",
+      "field": "status",
+      "value": "一位老兵私信江晨，邀请他'改天来我家坐坐，跟你讲讲当年的故事'——暗示后续可能有拜访老兵、获取创作素材的情节",
+      "payload": {
+        "urgency": 0.0,
+        "planted_chapter": 20,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 20,
+      "evidence": [
+        "memory_facts:open_loop:20"
+      ],
+      "updated_at": "2026-06-22T16:49:37"
+    },
+    {
+      "id": "mem-open_loop-c096fb483646168e",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "系统奖励中出现《离别开出花》伴奏——新歌伴奏到手，预示下一首歌曲创作任务即将开启",
+      "field": "status",
+      "value": "系统奖励中出现《离别开出花》伴奏——新歌伴奏到手，预示下一首歌曲创作任务即将开启",
+      "payload": {
+        "urgency": 0.0,
+        "planted_chapter": 20,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 20,
+      "evidence": [
+        "memory_facts:open_loop:20"
+      ],
+      "updated_at": "2026-06-22T16:49:37"
+    },
+    {
+      "id": "mem-open_loop-d1fda1030462433d",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "系统奖励中出现专业级钢琴演奏技能——新技能落地，后续可能有钢琴相关表演或创作情节",
+      "field": "status",
+      "value": "系统奖励中出现专业级钢琴演奏技能——新技能落地，后续可能有钢琴相关表演或创作情节",
+      "payload": {
+        "urgency": 0.0,
+        "planted_chapter": 20,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 20,
+      "evidence": [
+        "memory_facts:open_loop:20"
+      ],
+      "updated_at": "2026-06-22T16:49:37"
+    },
+    {
+      "id": "mem-open_loop-458b7a04004d53b0",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "7日内全平台播放量500万，火箭军账号涨粉50万",
+      "field": "status",
+      "value": "7日内全平台播放量500万，火箭军账号涨粉50万",
+      "payload": {
+        "urgency": 0.0,
+        "planted_chapter": 21,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 21,
+      "evidence": [
+        "memory_facts:open_loop:21"
+      ],
+      "updated_at": "2026-06-22T17:41:23"
+    }
+  ],
+  "reader_promises": [],
+  "relationships": [],
+  "meta": {
+    "version": 1,
+    "last_updated": "2026-06-22T17:41:23",
+    "total_items": 67
+  }
+}

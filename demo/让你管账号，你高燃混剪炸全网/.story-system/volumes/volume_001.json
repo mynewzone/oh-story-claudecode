@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "schema_version": "story-system/v1",
+    "contract_type": "VOLUME_BRIEF",
+    "generator_version": "phase2",
+    "source_trace": []
+  },
+  "volume_goal": {
+    "summary": "第1卷延续 都市 的主冲突"
+  },
+  "selected_tropes": [
+    "都市"
+  ],
+  "selected_pacing": {
+    "wave": "oh_long_form_default"
+  },
+  "selected_scenes": [],
+  "anti_patterns": [
+    "设定即物理：未达等级不得使用高阶能力",
+    "追踪/ 为人类读投影；accepted commit 为机器真源"
+  ],
+  "system_constraints": [
+    "前世 MCN 老板穿越成火箭军文艺兵，用地球神作整顿平行世界军宣，每首歌/每条 MV 都是围观者从嘲讽到泪目的反转炸弹，同时推升华国国运值"
+  ],
+  "overrides": {
+    "locked": {},
+    "append_only": {},
+    "override_allowed": {}
+  }
+}

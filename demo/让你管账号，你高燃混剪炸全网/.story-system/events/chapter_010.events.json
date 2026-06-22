@@ -1,0 +1,79 @@
+[
+  {
+    "event_id": "bootstrap-ch010-loop-F023",
+    "chapter": 10,
+    "event_type": "open_loop_created",
+    "subject": "任务目标100万粉丝距离当前小几万差距悬殊，《军报》文章刊发将是下一波流量爆发点",
+    "payload": {
+      "content": "任务目标100万粉丝距离当前小几万差距悬殊，《军报》文章刊发将是下一波流量爆发点"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch010-loop-F024",
+    "chapter": 10,
+    "event_type": "open_loop_created",
+    "subject": "专业团队拍的版本'缺灵魂'，暗示江晨的创作天赋不可复制，后续可能有更多场合验证这",
+    "payload": {
+      "content": "专业团队拍的版本'缺灵魂'，暗示江晨的创作天赋不可复制，后续可能有更多场合验证这一点"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch010-loop-F025",
+    "chapter": 10,
+    "event_type": "open_loop_created",
+    "subject": "钟嘉嘉说'你猜对了一半'，暗示军方培养江晨背后还有未透露的原因或计划",
+    "payload": {
+      "content": "钟嘉嘉说'你猜对了一半'，暗示军方培养江晨背后还有未透露的原因或计划"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch010-time-d63d",
+    "chapter": 10,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "两天后：专业团队成片在高层会议上播放",
+      "timeline": "两天后：专业团队成片在高层会议上播放"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch010-time-d1f9",
+    "chapter": 10,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "剧情摘要",
+      "timeline": "剧情摘要"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch010-time-c699",
+    "chapter": 10,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "同一时间段：火箭军文工团召开紧急会议",
+      "timeline": "同一时间段：火箭军文工团召开紧急会议"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch010-time-1815",
+    "chapter": 10,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "太阳未升、天色微蒙：江晨受邀观看实弹训练",
+      "timeline": "太阳未升、天色微蒙：江晨受邀观看实弹训练"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch010-time-33f5",
+    "chapter": 10,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "实弹训练现场：江晨发布《剑客》诗，数分钟内转发破十万、多个话题登热搜",
+      "timeline": "实弹训练现场：江晨发布《剑客》诗，数分钟内转发破十万、多个话题登热搜"
+    }
+  }
+]

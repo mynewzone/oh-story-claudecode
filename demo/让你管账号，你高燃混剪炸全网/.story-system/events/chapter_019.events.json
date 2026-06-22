@@ -1,0 +1,50 @@
+[
+  {
+    "event_id": "bootstrap-ch019-loop-F044",
+    "chapter": 19,
+    "event_type": "open_loop_created",
+    "subject": "老刘'永不倒翁'的说法暗示视频将成为牺牲者精神延续的象征，为后续视频更大范围传播",
+    "payload": {
+      "content": "老刘'永不倒翁'的说法暗示视频将成为牺牲者精神延续的象征，为后续视频更大范围传播做铺垫"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch019-loop-F045",
+    "chapter": 19,
+    "event_type": "open_loop_created",
+    "subject": "老李孙子说'您可火了'，视频传播规模仍未交代上限，留悬念",
+    "payload": {
+      "content": "老李孙子说'您可火了'，视频传播规模仍未交代上限，留悬念"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch019-time-d1f9",
+    "chapter": 19,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "剧情摘要",
+      "timeline": "剧情摘要"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch019-time-1f16",
+    "chapter": 19,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "本章：视频在军营、校园、老小区同时/相继引发反响（单一时间段内的平行叙事）",
+      "timeline": "本章：视频在军营、校园、老小区同时/相继引发反响（单一时间段内的平行叙事）"
+    }
+  },
+  {
+    "event_id": "bootstrap-ch019-time-71d0",
+    "chapter": 19,
+    "event_type": "world_rule_revealed",
+    "subject": "timeline",
+    "payload": {
+      "time_anchor": "视频制作完成并上传网络（时间未明确，发生在本章之前）",
+      "timeline": "视频制作完成并上传网络（时间未明确，发生在本章之前）"
+    }
+  }
+]

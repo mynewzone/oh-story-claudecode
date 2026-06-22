@@ -1,0 +1,204 @@
+{
+  "meta": {
+    "schema_version": "story-system/v1",
+    "chapter": 15,
+    "status": "accepted",
+    "bootstrap": true,
+    "bootstrap_source": "import_bootstrap.py",
+    "bootstrap_schema": "oh-import-bootstrap/v1"
+  },
+  "contract_refs": {
+    "master": "MASTER_SETTING.json",
+    "volume": "volume_001.json",
+    "chapter": "chapter_015.json",
+    "review": "chapter_015.review.json"
+  },
+  "provenance": {
+    "write_fact_role": "bootstrap_import",
+    "projection_role": "derived_read_models",
+    "legacy_state_role": "oh_tracking_seed"
+  },
+  "outline_snapshot": {
+    "planned_nodes": [
+      "网络舆论从抖手蔓延至火箭军官方账号，数万条负面评论涌入，网友要求军方给出交代",
+      "周薄森接到张耀祖电话，两人决定直接向上级领导汇报为江晨争取时间",
+      "周薄森与张耀祖赶赴齐军长办公室，为江晨进行辩护并请求支持",
+      "齐首长判断此事系有人借机抹黑军队，决定给予江晨支持，认为此事是唤起社会关注退伍老兵的契机",
+      "录音室内江晨录制歌曲《如愿》，文工团成员与钟嘉嘉旁听后深受感动",
+      "周薄森返回录音室告知领导信任江晨的消息，众人松气，钟嘉嘉眉头舒展",
+      "午夜江晨完成《如愿》录制，将成品交周薄森审核，获「天才」评价",
+      "凌晨江晨在抖手发布视频《这盛世，如您所愿！》，钟嘉嘉紧张等待舆论反应",
+      "章首钩子：网络舆论铺天盖地涌向火箭军官方账号，数万条负面评论让文工团陷入危机——江晨还在录音室浑然不知。",
+      "爽点：周薄森戴上耳机听完《如愿》成品后瞪大双眼：\"这江晨，简直就是个天才啊！\"",
+      "章尾钩子：凌晨视频《这盛世，如您所愿！》正式上线，钟嘉嘉紧盯手机屏幕——舆论将如何逆转？",
+      "出场角色：江晨、周薄森、张耀祖、齐首长、钟嘉嘉",
+      "字数目标：约 1982 字（原文实际）"
+    ],
+    "covered_nodes": [
+      "网络舆论从抖手蔓延至火箭军官方账号，数万条负面评论涌入，网友要求军方给出交代",
+      "周薄森接到张耀祖电话，两人决定直接向上级领导汇报为江晨争取时间",
+      "周薄森与张耀祖赶赴齐军长办公室，为江晨进行辩护并请求支持",
+      "齐首长判断此事系有人借机抹黑军队，决定给予江晨支持，认为此事是唤起社会关注退伍老兵的契机",
+      "录音室内江晨录制歌曲《如愿》，文工团成员与钟嘉嘉旁听后深受感动",
+      "周薄森返回录音室告知领导信任江晨的消息，众人松气，钟嘉嘉眉头舒展",
+      "午夜江晨完成《如愿》录制，将成品交周薄森审核，获「天才」评价",
+      "凌晨江晨在抖手发布视频《这盛世，如您所愿！》，钟嘉嘉紧张等待舆论反应",
+      "章首钩子：网络舆论铺天盖地涌向火箭军官方账号，数万条负面评论让文工团陷入危机——江晨还在录音室浑然不知。",
+      "爽点：周薄森戴上耳机听完《如愿》成品后瞪大双眼：\"这江晨，简直就是个天才啊！\"",
+      "章尾钩子：凌晨视频《这盛世，如您所愿！》正式上线，钟嘉嘉紧盯手机屏幕——舆论将如何逆转？",
+      "出场角色：江晨、周薄森、张耀祖、齐首长、钟嘉嘉",
+      "字数目标：约 1982 字（原文实际）"
+    ],
+    "missed_nodes": [],
+    "extra_nodes": []
+  },
+  "review_result": {
+    "blocking_count": 0
+  },
+  "fulfillment_result": {
+    "planned_nodes": [
+      "网络舆论从抖手蔓延至火箭军官方账号，数万条负面评论涌入，网友要求军方给出交代",
+      "周薄森接到张耀祖电话，两人决定直接向上级领导汇报为江晨争取时间",
+      "周薄森与张耀祖赶赴齐军长办公室，为江晨进行辩护并请求支持",
+      "齐首长判断此事系有人借机抹黑军队，决定给予江晨支持，认为此事是唤起社会关注退伍老兵的契机",
+      "录音室内江晨录制歌曲《如愿》，文工团成员与钟嘉嘉旁听后深受感动",
+      "周薄森返回录音室告知领导信任江晨的消息，众人松气，钟嘉嘉眉头舒展",
+      "午夜江晨完成《如愿》录制，将成品交周薄森审核，获「天才」评价",
+      "凌晨江晨在抖手发布视频《这盛世，如您所愿！》，钟嘉嘉紧张等待舆论反应",
+      "章首钩子：网络舆论铺天盖地涌向火箭军官方账号，数万条负面评论让文工团陷入危机——江晨还在录音室浑然不知。",
+      "爽点：周薄森戴上耳机听完《如愿》成品后瞪大双眼：\"这江晨，简直就是个天才啊！\"",
+      "章尾钩子：凌晨视频《这盛世，如您所愿！》正式上线，钟嘉嘉紧盯手机屏幕——舆论将如何逆转？",
+      "出场角色：江晨、周薄森、张耀祖、齐首长、钟嘉嘉",
+      "字数目标：约 1982 字（原文实际）"
+    ],
+    "covered_nodes": [
+      "网络舆论从抖手蔓延至火箭军官方账号，数万条负面评论涌入，网友要求军方给出交代",
+      "周薄森接到张耀祖电话，两人决定直接向上级领导汇报为江晨争取时间",
+      "周薄森与张耀祖赶赴齐军长办公室，为江晨进行辩护并请求支持",
+      "齐首长判断此事系有人借机抹黑军队，决定给予江晨支持，认为此事是唤起社会关注退伍老兵的契机",
+      "录音室内江晨录制歌曲《如愿》，文工团成员与钟嘉嘉旁听后深受感动",
+      "周薄森返回录音室告知领导信任江晨的消息，众人松气，钟嘉嘉眉头舒展",
+      "午夜江晨完成《如愿》录制，将成品交周薄森审核，获「天才」评价",
+      "凌晨江晨在抖手发布视频《这盛世，如您所愿！》，钟嘉嘉紧张等待舆论反应",
+      "章首钩子：网络舆论铺天盖地涌向火箭军官方账号，数万条负面评论让文工团陷入危机——江晨还在录音室浑然不知。",
+      "爽点：周薄森戴上耳机听完《如愿》成品后瞪大双眼：\"这江晨，简直就是个天才啊！\"",
+      "章尾钩子：凌晨视频《这盛世，如您所愿！》正式上线，钟嘉嘉紧盯手机屏幕——舆论将如何逆转？",
+      "出场角色：江晨、周薄森、张耀祖、齐首长、钟嘉嘉",
+      "字数目标：约 1982 字（原文实际）"
+    ],
+    "missed_nodes": [],
+    "extra_nodes": []
+  },
+  "disambiguation_result": {
+    "pending": []
+  },
+  "extraction_result": {
+    "accepted_events": [
+      {
+        "event_id": "bootstrap-ch015-loop-F038",
+        "chapter": 15,
+        "event_type": "open_loop_created",
+        "subject": "齐首长暗示此次舆论危机是「让更多人关注退伍老兵的契机」，暗示《如愿》发布后可能引",
+        "payload": {
+          "content": "齐首长暗示此次舆论危机是「让更多人关注退伍老兵的契机」，暗示《如愿》发布后可能引发更大反响"
+        }
+      },
+      {
+        "event_id": "bootstrap-ch015-loop-F039",
+        "chapter": 15,
+        "event_type": "open_loop_created",
+        "subject": "钟嘉嘉凌晨紧张守候视频上线，章末视频刚刚发出，舆论走向悬而未决",
+        "payload": {
+          "content": "钟嘉嘉凌晨紧张守候视频上线，章末视频刚刚发出，舆论走向悬而未决"
+        }
+      },
+      {
+        "event_id": "bootstrap-ch015-time-51ef",
+        "chapter": 15,
+        "event_type": "world_rule_revealed",
+        "subject": "timeline",
+        "payload": {
+          "time_anchor": "凌晨江晨在抖手发布视频《这盛世，如您所愿！》，钟嘉嘉紧张等待舆论反应",
+          "timeline": "凌晨江晨在抖手发布视频《这盛世，如您所愿！》，钟嘉嘉紧张等待舆论反应"
+        }
+      },
+      {
+        "event_id": "bootstrap-ch015-time-3dd4",
+        "chapter": 15,
+        "event_type": "world_rule_revealed",
+        "subject": "timeline",
+        "payload": {
+          "time_anchor": "凌晨：江晨在抖手发布《这盛世，如您所愿！》",
+          "timeline": "凌晨：江晨在抖手发布《这盛世，如您所愿！》"
+        }
+      },
+      {
+        "event_id": "bootstrap-ch015-time-d1f9",
+        "chapter": 15,
+        "event_type": "world_rule_revealed",
+        "subject": "timeline",
+        "payload": {
+          "time_anchor": "剧情摘要",
+          "timeline": "剧情摘要"
+        }
+      },
+      {
+        "event_id": "bootstrap-ch015-time-20f4",
+        "chapter": 15,
+        "event_type": "world_rule_revealed",
+        "subject": "timeline",
+        "payload": {
+          "time_anchor": "午夜：江晨完成《如愿》录制，交周薄森审核",
+          "timeline": "午夜：江晨完成《如愿》录制，交周薄森审核"
+        }
+      },
+      {
+        "event_id": "bootstrap-ch015-time-15f0",
+        "chapter": 15,
+        "event_type": "world_rule_revealed",
+        "subject": "timeline",
+        "payload": {
+          "time_anchor": "同日白天：预告视频引发舆论，官方账号被数万条差评淹没",
+          "timeline": "同日白天：预告视频引发舆论，官方账号被数万条差评淹没"
+        }
+      },
+      {
+        "event_id": "bootstrap-ch015-time-3ce0",
+        "chapter": 15,
+        "event_type": "world_rule_revealed",
+        "subject": "timeline",
+        "payload": {
+          "time_anchor": "同日：周薄森接张耀祖电话，两人赶赴齐军长办公室汇报",
+          "timeline": "同日：周薄森接张耀祖电话，两人赶赴齐军长办公室汇报"
+        }
+      },
+      {
+        "event_id": "bootstrap-ch015-time-ba0f",
+        "chapter": 15,
+        "event_type": "world_rule_revealed",
+        "subject": "timeline",
+        "payload": {
+          "time_anchor": "同日：录音室录制《如愿》进行中，周薄森返回传达好消息",
+          "timeline": "同日：录音室录制《如愿》进行中，周薄森返回传达好消息"
+        }
+      }
+    ],
+    "state_deltas": [],
+    "entity_deltas": [],
+    "entities_appeared": [],
+    "scenes": [],
+    "chapter_meta": {
+      "title": "这盛世_如您所愿",
+      "word_count": 2345
+    },
+    "dominant_strand": "quest",
+    "summary_text": "## 剧情摘要\n网络上，舆论的风波从抖手平台一直蔓延出去，甚至影响到了火箭军和文工团。\n"
+  },
+  "projection_status": {
+    "state": "done",
+    "index": "done",
+    "summary": "done",
+    "memory": "done",
+    "vector": "skipped"
+  }
+}
