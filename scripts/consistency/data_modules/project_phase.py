@@ -296,11 +296,34 @@ def missing_commit_artifacts(project_root: Path) -> tuple[str, ...]:
     return tuple(missing)
 
 
+def _is_oh_book_layout(project_root: Path) -> bool:
+    state, _ = _read_json_object(project_root / ".webnovel" / "state.json")
+    project_info = state.get("project_info") if isinstance(state, dict) else {}
+    if isinstance(project_info, dict) and project_info.get("oh_layout"):
+        return True
+    return (project_root / "追踪").is_dir() and (project_root / "设定").is_dir()
+
+
 def missing_init_dirs(project_root: Path) -> tuple[str, ...]:
+    if _is_oh_book_layout(project_root):
+        optional = {"设定集", "审查报告"}
+        return tuple(
+            rel
+            for rel in INIT_REQUIRED_DIRS
+            if rel not in optional and not (project_root / rel).is_dir()
+        )
     return tuple(rel for rel in INIT_REQUIRED_DIRS if not (project_root / rel).is_dir())
 
 
 def missing_init_files(project_root: Path) -> tuple[str, ...]:
+    if _is_oh_book_layout(project_root):
+        missing: list[str] = []
+        for rel in INIT_REQUIRED_FILES:
+            if rel.startswith("设定集/") or rel in {".env.example", "大纲/总纲.md"}:
+                continue
+            if not (project_root / rel).is_file():
+                missing.append(rel)
+        return tuple(missing)
     return tuple(rel for rel in INIT_REQUIRED_FILES if not (project_root / rel).is_file())
 
 

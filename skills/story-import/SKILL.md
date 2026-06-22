@@ -509,6 +509,29 @@ name: {角色名}
 - 拆文库没有文风文件（analyze 未跑 Stage 6）→ 导入报告提示用户重跑 `/story-long-analyze` 后再同步；日更前文风缺失会被 fail-fast 拦截
 - 项目对标已有旧文风文件 → 覆盖（最新拆文产物优先），在导入报告告知
 
+#### 3.11 Story System bootstrap（consistency_mode=on 长篇）
+
+当项目根 `.story-deployed` 中 `consistency_mode: on`，且 Phase 3-L 已生成 `追踪/` + `正文/` 后，在 Phase 4 激活前运行 bootstrap，将已有章节接入 CHAPTER_COMMIT 链：
+
+```bash
+python -X utf8 scripts/consistency/bridge/init_consistency_layout.py \
+  --project-root "{书名目录}"
+
+python -X utf8 scripts/consistency/bridge/import_bootstrap.py \
+  --project-root "{书名目录}"
+```
+
+**行为**：
+
+- 读取 `正文/` 章节 + `追踪/*.md`（角色/伏笔/时间线/上下文），批量生成 accepted historical commits
+- 自动补齐缺失的 `chapter_NNN.json` 合同（有细纲时调用 `blueprint_to_contract.py`）
+- 投影到 `.webnovel/state.json` / `index.db` / `summaries/`，并运行 `sync_tracking.py` 刷新 `追踪/`
+- ≤200 章：`full` 模式每章一 commit；>200 章：`incremental` 模式（早期快照 + 最近 50 章全量）
+
+**验收**：`webnovel.py preflight` 返回 `mainline_ready: true` 且 `latest_commit_status: accepted`，可接 `/story-long-write` 写下一章。
+
+**大型作品（>200 章）**：默认 `incremental`；可用 `--recent-window N` 调整最近全量窗口。早期章节以快照 commit 入账，不阻塞续写。
+
 ---
 
 ## Phase 3-S：短篇结构迁移
@@ -625,6 +648,7 @@ name: {角色名}
 
 - 设置 `.active-book` 指向导入的书名/标题目录
 - 确认项目可以被对应写作 skill 识别（长篇 → story-long-write，短篇 → story-short-write）
+- **consistency_mode=on 长篇**：运行 `import_bootstrap.py`（见 Phase 3.11），确认 `preflight` 与 `latest_accepted_chapter` 与正文末章一致
 - 可选验证：如果项目已部署 story-explorer agent（检查 `.claude/agents/story-explorer.md` 是否存在），可 spawn `Agent(subagent_type: "story-explorer", prompt: "项目目录：{dir}\n查询类型：progress\n查询参数：导入验证")` 交叉验证迁移数据完整性
 
 > setup 环境检测已在 Phase 1「环境检测前置」完成，此处不再重复检测。
