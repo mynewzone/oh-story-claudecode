@@ -10,6 +10,7 @@
 set -euo pipefail
 
 source "$(dirname "$0")/lib/common.sh"
+source "$(dirname "$0")/lib/sentinel.sh"
 
 # 全程走字节稳定区域：本 hook 在中文路径上做 bash 通配（中间目录是中文书名时
 # 细纲_第*章*.md 在 GBK 区域会 NOMATCH）、sed 提章号、case 匹配，还内嵌 python 抽取
@@ -128,6 +129,15 @@ case "$BASE" in
       printf '%s\n' "   按 story-long-write 单章流程先补建细纲，再写正文（不允许跳过细纲直接写作）。" >&2
       printf '%s\n' "   如确需先起草，请先补建对应细纲文件。" >&2
       exit 2
+    fi
+    CONSISTENCY_MODE=$(read_sentinel_field consistency_mode "$ROOT/.story-deployed")
+    if [ "$CONSISTENCY_MODE" = "on" ]; then
+      CHAPTER_CONTRACT="$BOOK_DIR/.story-system/chapters/chapter_$(printf '%03d' "$NUM").json"
+      if [ ! -f "$CHAPTER_CONTRACT" ]; then
+        printf '%s\n' "⛔ 写正文被拦截：consistency_mode=on 时第 ${NUM} 章缺少 Story System 合同（${CHAPTER_CONTRACT#$ROOT/}）。" >&2
+        printf '%s\n' "   先运行 blueprint_to_contract.py --project-root \"${BOOK_DIR#$ROOT/}\" --chapter ${NUM}，或按 story-long-write Phase 3 细纲落盘后自动桥接。" >&2
+        exit 2
+      fi
     fi
     ;;
 esac

@@ -231,6 +231,18 @@ story-architect 属于高层级结构设计 agent。轻量题材定位优先由�
 
 已存在的设定文件按细纲新信息**增量补充、不覆盖**，同一角色不重复登记 `追踪/角色状态.md`。一次性路人、后文无戏份的配角不建档。建档只填细纲已确定的信息，未定字段留占位符，不提前杜撰。
 
+**consistency_mode=on 时细纲→合同桥接（Phase 2）**：每章 `大纲/细纲_第XXX章.md` 落盘后，对对应章节运行：
+
+```bash
+python -X utf8 "{CONSISTENCY_SCRIPTS}/bridge/blueprint_to_contract.py" \
+  --project-root "{书名目录}" --chapter N
+```
+
+- 产出 `.story-system/chapters/chapter_NNN.json` + `reviews/chapter_NNN.review.json`
+- 批量建纲时：每写完一批细纲，对本批各章依次执行（或 `--force` 重生成）
+- 缺 `.story-system/` → 先 `/story-setup` 或 `init_consistency_layout.py`
+- `consistency_mode=off` 时跳过本节
+
 大纲完成后，创建以下 artifact（加载 [references/artifact-protocols.md](references/artifact-protocols.md) 中对应模板）：
 - **大纲/大纲.md**：全书卷级鸟瞰（卷名+字数+章数+核心事件+状态变化，一段式汇总）
 - **大纲/卷纲_第X卷.md**：每卷的爽点节奏+情绪弧线+人物弧线+伏笔+反转（参考 outline-methods.md「大纲三层结构法」 + emotional-arc-design.md「六种弧线速查」 + reversal-toolkit.md「反转类型」）

@@ -6,7 +6,8 @@
 |------|-------|------|
 | `init_consistency_layout.py` | 1 | 初始化 `.story-system/` + `.webnovel/state.json` 双轨骨架 |
 | `init_from_oh_settings.py` | 1 | `设定/` → `MASTER_SETTING.json` |
-| `blueprint_to_contract.py` | 2 | 细纲 Markdown → chapter contract JSON |
+| `oh_blueprint_parser.py` | 2 | oh 细纲 Markdown 解析（内部模块） |
+| `blueprint_to_contract.py` | 2 | `大纲/细纲_第N章.md` → chapter/review contract JSON |
 | `sync_tracking.py` | 4 | CHAPTER_COMMIT → `追踪/*.md` 投影 |
 | `import_bootstrap.py` | 5 | story-import 后初始化 commits |
 | `doctor_merge.py` | 6 | oh gaps + webnovel doctor 合并 |
@@ -17,5 +18,6 @@
 python -X utf8 scripts/consistency/bridge/init_consistency_layout.py \
   --project-root "demo/书名"
 
-python -X utf8 scripts/consistency/webnovel.py --project-root "demo/书名" preflight
+python -X utf8 scripts/consistency/bridge/blueprint_to_contract.py \
+  --project-root "demo/书名" --chapter 21
 ```

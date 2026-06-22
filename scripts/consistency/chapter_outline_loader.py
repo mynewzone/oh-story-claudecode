@@ -75,6 +75,9 @@ def volume_num_for_chapter_from_state(project_root: Path, chapter_num: int) -> i
 
 def _find_split_outline_file(outline_dir: Path, chapter_num: int) -> Path | None:
     patterns = [
+        f"细纲_第{chapter_num}章.md",
+        f"细纲_第{chapter_num:03d}章.md",
+        f"细纲_第{chapter_num:02d}章.md",
         f"第{chapter_num}章*.md",
         f"第{chapter_num:02d}章*.md",
         f"第{chapter_num:03d}章*.md",
