@@ -2,6 +2,29 @@
 
 All notable changes to this project will be documented in this file.
 
+## zjh 分支：webnovel Story System 融合（Phase 0–7）
+
+> 长篇 `consistency_mode=on` 可选启用；默认 `off` 与 main 行为一致。详见 `docs/FUSION-WEBNOVEL-PLAN.md`。
+
+### 新增
+
+- **Story System 双轨目录**：`.story-system/` + `.webnovel/state.json`，由 `/story-setup` 问卷或 `init_consistency_layout.py` 初始化。
+- **日更闸门链**（`workflow-consistency.md`）：prewrite → 写作 → reviewer → chapter-commit → `sync_tracking` 投影 `追踪/`。
+- **细纲桥接**：`blueprint_to_contract.py` 将 oh 章节蓝图转为 chapter/review contract JSON。
+- **导入 bootstrap**：`import_bootstrap.py` 将已有正文/追踪接入 accepted commit 链。
+- **审查融合**：`review_report_merge.py` + `workflow-consistency-review.md`；`/story-review` 追加 webnovel `blocking_count` 块。
+- **工程诊断**：`/story-doctor` + `doctor_merge.py`（oh gaps + webnovel doctor + tracking_drift）。
+
+### 测试与 CI
+
+- `scripts/run-consistency-tests.sh`：bridge 单测 + vendored 核心 schema/oh_layout 测试 + E2E 冒烟。
+- `cross-platform.yml` 增加 consistency pytest 步骤。
+
+### 升级指引
+
+- 见 `skills/story-setup/UPGRADING.md` v15 / v15.1 / v15.2。
+- Python 依赖：`pip install -r scripts/consistency/requirements.txt`。
+
 ## v0.6.17
 
 > 用户反馈专项：长篇细纲升级为章节蓝图（#162）· 语气标点谱系（#161）· story-setup v13 部署刷新 · 汇入 v0.6.16 之后的深度限知、正文元信息、拆文模块链、review 一致性、段落/主语节奏等修复

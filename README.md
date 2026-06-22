@@ -108,6 +108,7 @@ npx skills add worldwonderer/oh-story-claudecode -y -g
 ```bash
 python -m pip install -r scripts/consistency/requirements.txt
 python -X utf8 scripts/consistency/webnovel.py preflight
+bash scripts/run-consistency-tests.sh   # bridge + 核心 pytest（Phase 7）
 ```
 
 > `scripts/consistency/` 内 vendored 代码遵循 GPL-3.0，见该目录 `NOTICE.md`。
@@ -127,6 +128,7 @@ python -X utf8 scripts/consistency/webnovel.py preflight
 | `story-deslop` | `/story-deslop` `/去AI味` | 去AI味 · 检测并清除 AI 写作痕迹 |
 | `story-import` | `/story-import` `/导入小说` | 逆向导入 · 将已有小说反向解析为标准项目结构 |
 | `story-review` | `/story-review` `/审查` | 多视角审查 · 4 Agent 多视角审稿 + 番茄/起点/知乎评分标准 |
+| `story-doctor` | `/story-doctor` `/诊断` | Story System 健康诊断 · oh gaps + webnovel doctor + 追踪漂移 |
 | `story-cover` | `/story-cover` `/封面` | 封面生成 · 书名题材分析 + GPT-Image-2 出图 |
 | `browser-cdp` | `/browser-cdp` | 浏览器操控 · CDP 协议复用登录态抓取数据 |
 

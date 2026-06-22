@@ -22,6 +22,9 @@ python -X utf8 scripts/consistency/webnovel.py preflight
 
 # 指定 oh demo 书目录（预期：引擎 OK，Story System 未就绪提示）
 python -X utf8 scripts/consistency/webnovel.py --project-root "demo/让你管账号，你高燃混剪炸全网" preflight
+
+# Phase 7：bridge + 核心 pytest
+bash scripts/run-consistency-tests.sh
 ```
 
 ## 命令入口

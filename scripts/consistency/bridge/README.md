@@ -63,3 +63,11 @@ python -X utf8 scripts/consistency/bridge/review_report_merge.py \
 python -X utf8 scripts/consistency/bridge/doctor_merge.py \
   --project-root "demo/书名" --chapter 20 --format text
 ```
+
+## Phase 7 测试
+
+```bash
+bash scripts/run-consistency-tests.sh
+```
+
+含 bridge 单测、vendored schema/oh_layout 测试、`test_e2e_consistency_chain.py` 端到端冒烟。

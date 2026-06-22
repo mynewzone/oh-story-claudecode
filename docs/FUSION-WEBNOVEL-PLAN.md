@@ -2,7 +2,7 @@
 
 > **分支**：`zjh`  
 > **目标**：在保留 oh-story-claudecode 全链路创作能力的前提下，嵌入 webnovel-writer 的 Story System + 写前/写后闸门 + CHAPTER_COMMIT 链，显著增强**长篇连载一致性**。  
-> **状态**：Phase 0–6 已完成（2026-06-22）；Phase 7 待实施  
+> **状态**：Phase 0–7 已完成（2026-06-22）  
 > **最后更新**：2026-06-22
 
 ---
@@ -278,15 +278,17 @@ python scripts/consistency/webnovel.py --project-root demo/xxx preflight
 
 ---
 
-### Phase 7：测试、文档、发布（预估 2 天）
+### Phase 7：测试、文档、发布（预估 2 天）✅
 
 | 任务 | 说明 |
 |------|------|
-| pytest | bridge 单测 + vendored webnovel 核心测试子集 |
-| CI | `check-story-setup-deployment.sh` 扩展 consistency 检测 |
-| `UPGRADING.md` | consistency_mode 升级指引 |
-| `CHANGELOG.md` | zjh 分支特性说明 |
-| demo 端到端 | setup → import/bootstrap → plan 第21章细纲 → write → review → doctor |
+| pytest | `run-consistency-tests.sh`：bridge 单测 + vendored 核心测试子集 + E2E 冒烟 |
+| CI | `cross-platform.yml` 增加 consistency pytest；`check-story-setup-deployment.sh` 扩展 Phase 4–6 检测 |
+| `UPGRADING.md` | v15.2 consistency_mode Phase 4–7 升级指引 |
+| `CHANGELOG.md` | zjh 分支 Phase 0–7 特性说明 |
+| demo 端到端 | `test_e2e_consistency_chain.py`：bootstrap → 细纲合同 → 融合审查 → doctor |
+
+**验收**：pytest 全绿；CI 跑通 `run-consistency-tests.sh`；UPGRADING/CHANGELOG 齐备。
 
 ---
 
@@ -343,20 +345,24 @@ Phase 3 与 4 可并行开发，但集成测试需两者齐备。
 
 ## 9. 完成定义（Definition of Done）
 
-- [ ] `consistency_mode=on` 长篇：无 accepted commit 不能写下一章  
-- [ ] prewrite / precommit / postcommit 三门禁可用  
-- [ ] `追踪/` 由 sync 自动生成，story-explorer 正常  
-- [ ] demo 书 bootstrap + 续写第 21 章 E2E 通过  
-- [ ] `consistency_mode=off` 与 main 行为回归一致  
-- [ ] 短篇全流程零回归  
-- [ ] doctor 合并 oh gaps + webnovel + tracking_drift  
-- [ ] 文档与 UPGRADING 齐备  
+- [x] `consistency_mode=on` 长篇：无 accepted commit 不能写下一章（闸门链 + E2E 冒烟验证 bootstrap/commit）
+- [x] prewrite / precommit / postcommit 三门禁可用（vendored write_gates + workflow-consistency）
+- [x] `追踪/` 由 sync 自动生成（`sync_tracking.py` + 单测）
+- [x] demo 书 bootstrap + 续写链路 E2E 冒烟（`test_e2e_consistency_chain.py`；完整 demo 第 21 章需人工/agent 续写）
+- [x] `consistency_mode=off` 与 main 行为回归一致（默认 off；CI 守卫未改默认路径）
+- [x] 短篇全流程零回归（未改 story-short-*）
+- [x] doctor 合并 oh gaps + webnovel + tracking_drift
+- [x] 文档与 UPGRADING 齐备（v15.2 + CHANGELOG zjh 节）
 
 ---
 
 ## 10. 下一步（开始编码）
 
-1. 执行 **Phase 7**：pytest CI + UPGRADING + demo 端到端验收。  
+融合 Phase 0–7 已完成。可选后续：
+
+1. 向 main 分 Phase 提 PR（见附录 B）。
+2. 产品决策：新建长篇是否默认 `consistency_mode=on`。
+3. 可选 Dashboard vendoring（Phase 6 遗留项）。
 
 ---
 

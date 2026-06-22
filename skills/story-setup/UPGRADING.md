@@ -157,6 +157,14 @@
 - **Phase 3**：`workflow-consistency.md` 嵌入 prewrite/commit 链；可选部署 `reviewer`、`data-agent` agent 模板；`story-long-write` Phase 4/5 增加 consistency 分流说明。
 - `consistency_mode=on` 时：无 accepted commit 不得写下一章；rejected 时禁止手改 `追踪/` 冒充完成。
 
+### v15.2（zjh / Phase 4–7，无 agents_version 变更）
+
+- **Phase 4**：`sync_tracking.py` 将 accepted commit + `state.json` 投影到 `追踪/*.md`；`doctor_merge.py` 合并 webnovel doctor + oh gaps + `tracking_drift`。
+- **Phase 5**：`import_bootstrap.py` 将已有 `正文/` + `追踪/` 接入 historical accepted commits；oh 布局不再误报缺 `设定集/`。
+- **Phase 6**：`review_report_merge.py` 融合 oh 审查与 webnovel `blocking_count`；新增 `/story-doctor` skill 与 `workflow-consistency-review.md`。
+- **Phase 7**：`scripts/run-consistency-tests.sh` + CI pytest；`test_e2e_consistency_chain.py` 端到端冒烟（bootstrap → 细纲合同 → 融合审查 → doctor）。
+- 已有长篇启用一致性模式：先 `/story-setup`（`consistency_mode=on`）→ `import_bootstrap.py` → 日更走 `workflow-consistency.md`。
+
 ### v14
 
 - `setup_skill_version` 升级到 `1.2.3`，`.story-deployed` 的 `agents_version` 升级到 `14`。
