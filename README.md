@@ -93,6 +93,25 @@ npx skills add worldwonderer/oh-story-claudecode -y -g
 
 > **多 agent 协作要先部署再新开会话**：7 个专业 agent（story-architect、narrative-writer、consistency-checker 等）由 `/story-setup` 写入项目 `.claude/agents/`。Claude Code 只在**会话启动时**注册 custom agent，所以 **`/story-setup` 跑完必须新开一个 Claude Code 会话**，story-review 的多视角对抗审查、写作流程里的 agent 协作才会生效；否则 skill 会拿到「subagent_type 不可用」并降级 solo（单视角）。判断是否生效：新会话里跑 `/story-review`，报告头是 `Effective Mode: full/lean` 即注册成功，是 `Fallback: ... -> solo` 说明还在旧会话。
 
+## 长篇一致性模式（zjh 分支）
+
+`zjh` 分支正在融合 [webnovel-writer](https://github.com/lingfengQAQ/webnovel-writer) 的 Story System，增强长篇连载一致性。默认 **`consistency_mode=off`**，与 `main` 行为一致；Phase 1 起可在 `/story-setup` 启用 `consistency_mode=on`。
+
+| 文档 | 说明 |
+|------|------|
+| [docs/FUSION-WEBNOVEL-PLAN.md](docs/FUSION-WEBNOVEL-PLAN.md) | 融合总体规划（Phase 0–7） |
+| [docs/CONSISTENCY-SENTINEL-SCHEMA.md](docs/CONSISTENCY-SENTINEL-SCHEMA.md) | `.story-deployed` 扩展字段 |
+| [scripts/consistency/README.md](scripts/consistency/README.md) | Python 引擎安装与 CLI |
+
+**依赖（启用 consistency 前安装）：**
+
+```bash
+python -m pip install -r scripts/consistency/requirements.txt
+python -X utf8 scripts/consistency/webnovel.py preflight
+```
+
+> `scripts/consistency/` 内 vendored 代码遵循 GPL-3.0，见该目录 `NOTICE.md`。
+
 ## Skills
 
 | Skill | 触发 | 说明 |

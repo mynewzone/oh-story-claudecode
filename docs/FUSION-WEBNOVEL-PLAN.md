@@ -2,7 +2,7 @@
 
 > **分支**：`zjh`  
 > **目标**：在保留 oh-story-claudecode 全链路创作能力的前提下，嵌入 webnovel-writer 的 Story System + 写前/写后闸门 + CHAPTER_COMMIT 链，显著增强**长篇连载一致性**。  
-> **状态**：规划文档（实施前）  
+> **状态**：Phase 0 已完成（2026-06-22）；Phase 1 待实施  
 > **最后更新**：2026-06-22
 
 ---
