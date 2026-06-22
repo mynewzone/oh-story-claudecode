@@ -151,6 +151,12 @@
 - 默认仍为 `consistency_mode=off`，短篇与关闭模式行为与 main 一致。
 - 已部署项目请重新运行 `/story-setup` 刷新 hooks；若启用一致性模式，部署后会对长篇书目执行双轨初始化。
 
+### v15.1（zjh / Phase 2–3，无 agents_version 变更）
+
+- **Phase 2**：`blueprint_to_contract.py` 细纲 → chapter/review contract；`guard-outline-before-prose` 在 `consistency_mode=on` 时检查 `chapter_NNN.json`。
+- **Phase 3**：`workflow-consistency.md` 嵌入 prewrite/commit 链；可选部署 `reviewer`、`data-agent` agent 模板；`story-long-write` Phase 4/5 增加 consistency 分流说明。
+- `consistency_mode=on` 时：无 accepted commit 不得写下一章；rejected 时禁止手改 `追踪/` 冒充完成。
+
 ### v14
 
 - `setup_skill_version` 升级到 `1.2.3`，`.story-deployed` 的 `agents_version` 升级到 `14`。

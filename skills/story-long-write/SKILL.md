@@ -258,6 +258,17 @@ python -X utf8 "{CONSISTENCY_SCRIPTS}/bridge/blueprint_to_contract.py" \
 
 ### Phase 4：正文写作辅助
 
+#### consistency_mode 分流
+
+| 模式 | 单章/日更路径 |
+|------|----------------|
+| `off`（默认） | 下方「单章写作流程」+ `workflow-daily.md` |
+| `on` | [references/workflow-consistency.md](references/workflow-consistency.md) 步骤 0–14；日更时由 `workflow-daily.md` Step 2 引用 |
+
+`on` 时额外 agent（随 `/story-setup` 部署到 `.claude/agents/`）：`reviewer`、`data-agent`。与既有 `consistency-checker` 分工：checker=推理 S1–S4，reviewer=事实 blocking，data-agent=commit 三 artifact。
+
+**真源**：accepted `CHAPTER_COMMIT`（`.story-system/commits/`）为机器真源；`追踪/*.md` 在 Phase 3 仍允许手更，但须在 accepted commit 之后；Phase 4 起改 `sync_tracking.py` 投影。
+
 #### 项目文件结构
 
 长篇写作必须用文件系统管理，不要把内容堆在对话里。在用户指定的工作目录下创建：
@@ -441,6 +452,12 @@ python -X utf8 "{CONSISTENCY_SCRIPTS}/bridge/blueprint_to_contract.py" \
 ---
 
 ### Phase 5：质量检查
+
+**consistency_mode=on**：批量日更时 Step 3 在**整批 commit accepted 后**执行；单章模式在 Step 11 accepted 后执行。须额外确认：
+
+1. `write-gate postcommit` 已通过（或已按提示补投影）
+2. `.story-system/commits/chapter_NNN.commit.json` 的 `meta.status` 为 `accepted`
+3. `review-pipeline` 的 `blocking_count` 为 0（或用户已裁决遗留项）
 
 检查两个维度：(1) **情绪交付**——每章是否交付了细纲中规划的目标情绪？(2) **技术质量**——一致性、格式、禁用词。参考 [references/quality-checklist.md](references/quality-checklist.md) 中的通用检查和长篇专项清单。
 

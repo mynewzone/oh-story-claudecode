@@ -2,7 +2,7 @@
 
 > **分支**：`zjh`  
 > **目标**：在保留 oh-story-claudecode 全链路创作能力的前提下，嵌入 webnovel-writer 的 Story System + 写前/写后闸门 + CHAPTER_COMMIT 链，显著增强**长篇连载一致性**。  
-> **状态**：Phase 0–1 已完成（2026-06-22）；Phase 2 已完成（2026-06-22）；Phase 3 待实施  
+> **状态**：Phase 0–2 已完成（2026-06-22）；Phase 3 已完成（2026-06-22）；Phase 4 待实施  
 > **最后更新**：2026-06-22
 
 ---
@@ -356,9 +356,9 @@ Phase 3 与 4 可并行开发，但集成测试需两者齐备。
 
 ## 10. 下一步（开始编码）
 
-1. 执行 **Phase 3**：`workflow-daily.md` 嵌入 gate + commit 链。  
-2. 更新 `story-long-write` Phase 4/5 引用 consistency 子流程。  
-3. demo 书第 21 章：细纲 → blueprint_to_contract → prewrite smoke test。  
+1. 执行 **Phase 4**：`sync_tracking.py` 投影 `追踪/*.md`。  
+2. **Phase 5**：demo 书 import/bootstrap + 续写第 21 章 E2E。  
+3. **Phase 6**：story-review / story-doctor 审查合并。  
 
 ---
 
