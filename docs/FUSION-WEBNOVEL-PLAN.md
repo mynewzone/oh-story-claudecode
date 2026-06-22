@@ -2,7 +2,7 @@
 
 > **分支**：`zjh`  
 > **目标**：在保留 oh-story-claudecode 全链路创作能力的前提下，嵌入 webnovel-writer 的 Story System + 写前/写后闸门 + CHAPTER_COMMIT 链，显著增强**长篇连载一致性**。  
-> **状态**：Phase 0–5 已完成（2026-06-22）；Phase 6 待实施  
+> **状态**：Phase 0–6 已完成（2026-06-22）；Phase 7 待实施  
 > **最后更新**：2026-06-22
 
 ---
@@ -356,8 +356,7 @@ Phase 3 与 4 可并行开发，但集成测试需两者齐备。
 
 ## 10. 下一步（开始编码）
 
-1. 执行 **Phase 6**：story-review / story-doctor 审查合并。  
-2. **Phase 7**：pytest CI + UPGRADING + demo 端到端验收。  
+1. 执行 **Phase 7**：pytest CI + UPGRADING + demo 端到端验收。  
 
 ---
 

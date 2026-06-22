@@ -10,7 +10,8 @@
 | `blueprint_to_contract.py` | 2 | `大纲/细纲_第N章.md` → chapter/review contract JSON |
 | `workflow-consistency.md` | 3 | consistency_mode=on 日更闸门链（步骤 0–14） |
 | `sync_tracking.py` | 4 | CHAPTER_COMMIT → `追踪/*.md` 投影 |
-| `doctor_merge.py` | 4 | oh gaps + webnovel doctor + `tracking_drift` |
+| `doctor_merge.py` | 4/6 | oh gaps + webnovel doctor + `tracking_drift` |
+| `review_report_merge.py` | 6 | oh 审查 + reviewer blocking_count 融合块 |
 | `import_bootstrap.py` | 5 | story-import 后初始化 historical commits |
 | `oh_tracking_parser.py` | 5 | 追踪/*.md 解析（bootstrap 内部） |
 
@@ -49,4 +50,16 @@ python -X utf8 scripts/consistency/bridge/import_bootstrap.py \
 # >200 章默认 incremental；可指定最近全量窗口
 python -X utf8 scripts/consistency/bridge/import_bootstrap.py \
   --project-root "demo/书名" --mode incremental --recent-window 50
+```
+
+## Phase 6 用法（审查合并 / doctor）
+
+```bash
+# 融合审查块（story-review consistency_mode=on）
+python -X utf8 scripts/consistency/bridge/review_report_merge.py \
+  --project-root "demo/书名" --chapter 20 --format markdown
+
+# 工程诊断（story-doctor）
+python -X utf8 scripts/consistency/bridge/doctor_merge.py \
+  --project-root "demo/书名" --chapter 20 --format text
 ```

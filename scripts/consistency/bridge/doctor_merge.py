@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""oh gaps + webnovel doctor + tracking_drift 合并诊断（Phase 4）。"""
+"""oh gaps + webnovel doctor + tracking_drift 合并诊断（Phase 4/6）。"""
 
 from __future__ import annotations
 

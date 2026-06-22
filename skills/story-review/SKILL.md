@@ -41,6 +41,17 @@ metadata:
 6. **确定实际模式**：报告中必须同时列出 `Requested Mode` 与 `Effective Mode`。
 7. **禁止把 `.active-book` 当作平台来源**：`.active-book` 只表示当前书名/目录名，不代表目标平台。
 
+### Phase 0.5：consistency_mode 融合审查（长篇）
+
+当书目录 `consistency_mode=on` 且存在 `.story-system/` 时，**读完** `story-review/references/workflow-consistency-review.md`，在 Phase 3 综合裁决后追加 webnovel 事实 blocking 块：
+
+1. 若审查范围对应单章 `{N}`，spawn 或手写 `reviewer` → `.webnovel/tmp/review_results.json`（schema 同 `workflow-consistency.md` Step 8）。
+2. 运行 `review-pipeline`，落盘 `审查报告/第{N}章_webnovel_review.md`。
+3. 运行 `review_report_merge.py --chapter N`，将输出的「融合审查」节追加到最终报告末尾。
+4. 最终报告**必须**包含 `webnovel blocking_count` 字段（融合节内）。
+
+`consistency_mode=off` 或短篇：跳过本节，不运行 review-pipeline。
+
 ---
 
 ## 审查基准与参考资料规则（必须遵守）
@@ -358,7 +369,12 @@ APPROVE(通过) / CONCERNS(有问题) / REJECT(需重写)
 
 ## 修改建议
 {按 S1→S4 优先级排列}
+
+## 融合审查（consistency_mode=on 时必填）
+{按 workflow-consistency-review.md 三段式输出；必须含 webnovel blocking_count}
 ```
+
+> `consistency_mode=on` 长篇：Phase 3 完成后必须追加「融合审查」节，详见 `references/workflow-consistency-review.md`。
 
 ---
 
@@ -415,7 +431,12 @@ Rubric Source: file | embedded fallback
 
 ### 修改建议
 {按优先级排列}
+
+### 融合审查（consistency_mode=on 时必填）
+{webnovel blocking_count + 事实 blocking 列表；见 workflow-consistency-review.md}
 ```
+
+> `consistency_mode=on` 长篇：solo 模式亦须在文末追加融合节（若已运行 review-pipeline）。
 
 ---
 
@@ -428,6 +449,7 @@ Rubric Source: file | embedded fallback
 |---|---|---|
 | 要修改查出的问题 | story-long-write / story-short-write | 返回对应写作 skill 修改 |
 | 发现 AI 味需清理 | story-deslop | `/story-deslop` |
+| 工程/Story System 健康检查 | story-doctor | `/story-doctor` |
 | 需要重新拆解对标书 | story-long-analyze / story-short-analyze | `/story-long-analyze` 或 `/story-short-analyze` |
 
 ---
