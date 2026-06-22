@@ -67,7 +67,7 @@
 
 > ⚠️ **本节仅适用于长篇写作。** 短篇通常不需要独立的角色状态追踪文件。
 
-`追踪/角色状态.md` 用于追踪主要角色的状态变化。Phase 3 大纲完成后创建初始状态，Phase 4 每章写完后更新。
+`追踪/角色状态.md` 用于追踪主要角色的状态变化。Phase 3 大纲完成后创建初始状态；**consistency_mode=on 时 Phase 4 起由 `sync_tracking.py` 从 CHAPTER_COMMIT + state.json 自动投影**，手改仅作临时备注，doctor 会报 drift。
 
 ### 格式
 
@@ -90,6 +90,14 @@
 ```
 
 ### 更新规则
+
+**consistency_mode=on（长篇）**：
+
+1. 每章 accepted commit 后运行 `sync_tracking.py --chapter N`，由 data-agent 提取的 `state_deltas` / `accepted_events` 驱动投影
+2. 禁止在 rejected commit 后手改本文件冒充完成
+3. 手改与 commit 不一致 → `doctor_merge.py` 报 `tracking_drift`，以 commit 为准重跑 sync 或走 retcon
+
+**consistency_mode=off（oh 原逻辑）**：
 
 1. 每章写完后，检查本章是否引起了任何角色的状态变化（身份、能力、关系、公众形象）
 2. 如果有变化：更新对应角色的字段，并在"状态变更记录"中追加一行

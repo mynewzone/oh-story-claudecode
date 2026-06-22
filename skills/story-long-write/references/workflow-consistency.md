@@ -40,7 +40,7 @@ Windows 上统一用 `python -X utf8`；探测解释器顺序 `python3 → pytho
 | 10 | agent | `data-agent` 三 artifact | schema 失败 → 重跑 10 |
 | 11 | CLI | `write-gate precommit` + `chapter-commit` | rejected → **不更新追踪、不写下一章** |
 | 12 | CLI | `write-gate postcommit` | 投影失败 → 只补投影，不手动改 state |
-| 13 | oh | 更新 `追踪/`（Phase 4 起改 `sync_tracking.py`） | — |
+| 13 | bridge | `sync_tracking.py --chapter N` 投影 `追踪/` 四文件 | 失败 → 重跑投影，禁止手改冒充 |
 | 14 | CLI | `backup --chapter N`（可选） | 警告不阻断 |
 
 ### Step 0：preflight
@@ -152,11 +152,23 @@ python -X utf8 "$CONSISTENCY_SCRIPTS/webnovel.py" --project-root "$PROJECT_ROOT"
 
 投影失败 → 按 gate 提示补跑 projection；**不要**手改 `.webnovel/state.json` 为主真源。
 
-### Step 13：追踪更新
+### Step 13：追踪投影（sync_tracking）
 
-**Phase 3（当前）**：accepted commit 后，仍按 oh 规则手动更新 `追踪/` 四文件（与 workflow-daily 相同），但须在 Step 11 accepted 之后执行。
+accepted commit + postcommit 投影完成后，由 bridge 将机器真源渲染到 oh 人类视图：
 
-**Phase 4 起**：改为 `sync_tracking.py --chapter N`，`追踪/` 仅为投影视图。
+```bash
+python -X utf8 "$CONSISTENCY_SCRIPTS/bridge/sync_tracking.py" \
+  --project-root "$PROJECT_ROOT" --chapter N
+```
+
+- `追踪/` 四文件（`上下文.md`、`角色状态.md`、`伏笔.md`、`时间线.md`）**仅为投影视图**，真源为 `.story-system/commits/` + `.webnovel/state.json`
+- 手改 `追踪/` 允许，但 `doctor_merge.py` 会报 `tracking_drift`；修复方式：重跑 sync 或发起 retcon
+- 漂移检查：`sync_tracking.py --check-drift --project-root "$PROJECT_ROOT"`
+
+```bash
+python -X utf8 "$CONSISTENCY_SCRIPTS/bridge/doctor_merge.py" \
+  --project-root "$PROJECT_ROOT" --chapter N
+```
 
 ### Step 14：backup（可选）
 

@@ -10,8 +10,8 @@
 | `blueprint_to_contract.py` | 2 | `大纲/细纲_第N章.md` → chapter/review contract JSON |
 | `workflow-consistency.md` | 3 | consistency_mode=on 日更闸门链（步骤 0–14） |
 | `sync_tracking.py` | 4 | CHAPTER_COMMIT → `追踪/*.md` 投影 |
+| `doctor_merge.py` | 4 | oh gaps + webnovel doctor + `tracking_drift` |
 | `import_bootstrap.py` | 5 | story-import 后初始化 commits |
-| `doctor_merge.py` | 6 | oh gaps + webnovel doctor 合并 |
 
 ## Phase 1 用法（story-setup 调用）
 
@@ -20,5 +20,18 @@ python -X utf8 scripts/consistency/bridge/init_consistency_layout.py \
   --project-root "demo/书名"
 
 python -X utf8 scripts/consistency/bridge/blueprint_to_contract.py \
+  --project-root "demo/书名" --chapter 21
+```
+
+## Phase 4 用法（日更 Step 13）
+
+```bash
+python -X utf8 scripts/consistency/bridge/sync_tracking.py \
+  --project-root "demo/书名" --chapter 21
+
+python -X utf8 scripts/consistency/bridge/sync_tracking.py \
+  --project-root "demo/书名" --check-drift
+
+python -X utf8 scripts/consistency/bridge/doctor_merge.py \
   --project-root "demo/书名" --chapter 21
 ```

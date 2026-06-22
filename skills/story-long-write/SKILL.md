@@ -267,7 +267,7 @@ python -X utf8 "{CONSISTENCY_SCRIPTS}/bridge/blueprint_to_contract.py" \
 
 `on` 时额外 agent（随 `/story-setup` 部署到 `.claude/agents/`）：`reviewer`、`data-agent`。与既有 `consistency-checker` 分工：checker=推理 S1–S4，reviewer=事实 blocking，data-agent=commit 三 artifact。
 
-**真源**：accepted `CHAPTER_COMMIT`（`.story-system/commits/`）为机器真源；`追踪/*.md` 在 Phase 3 仍允许手更，但须在 accepted commit 之后；Phase 4 起改 `sync_tracking.py` 投影。
+**真源**：accepted `CHAPTER_COMMIT`（`.story-system/commits/`）为机器真源；`追踪/*.md` 由 `sync_tracking.py` 投影（Step 13），手改会触发 `tracking_drift`。
 
 #### 项目文件结构
 
