@@ -1,9 +1,9 @@
 ---
 name: story-setup
-version: 1.2.4
+version: 1.2.5
 description: |
   网文写作工具集基础设施部署。将 hooks/rules/agents/CLAUDE.md 等基础设施部署到用户项目目录。
-  长篇可选启用 consistency_mode=on，初始化 .story-system/ + .webnovel/state.json。
+  长篇可选启用 consistency_mode=on，自动 vendoring scripts/consistency/ 并初始化 .story-system/ + .webnovel/state.json。
   触发方式：/story-setup、「准备写书」「帮我搭一下环境」「配置写作项目」
 metadata:
   openclaw:
@@ -52,7 +52,8 @@ metadata:
 | `skills/story-setup/references/templates/settings-hooks.json` | `.claude/settings.local.json` | user+managed | merge by hook command | hook JSON valid and registered commands deduped |
 | `skills/story-setup/references/templates/上下文.md.tmpl` | `{书名}/追踪/上下文.md` | user state | create only if absent | never overwrite existing writing context |
 | `skills/story-setup/references/templates/consistency/` | `{书名}/.story-system/` 骨架（via bridge 脚本） | story-setup managed | create only if absent | consistency_mode=on 时存在 MASTER_SETTING + commits 等子目录 |
-| generated sentinel | `.story-deployed` | story-setup managed | replace | contains `agents_version`, `setup_skill_version`, `consistency_mode`, `consistency_engine_version` |
+| `{oh-repo}/scripts/consistency/`（via `scripts/deploy-consistency-engine.sh`） | `scripts/consistency/` | story-setup managed | replace on `--force` when engine version stale | `webnovel.py`、`bridge/`、`requirements.txt`、`NOTICE.md` 存在 |
+| generated sentinel | `.story-deployed` | story-setup managed | replace | contains `agents_version`, `setup_skill_version`, `consistency_mode`, `consistency_engine_version`, `consistency_scripts_dir`, `oh_repo_root` |
 
 ### 2.1 部署 CLAUDE.md
 
@@ -113,28 +114,65 @@ metadata:
   ```
   deployed_at: <date -u +"%Y-%m-%dT%H:%M:%SZ">
   agents_version: 15
-  setup_skill_version: 1.2.4
+  setup_skill_version: 1.2.5
   target_cli: claude-code
   resolver_strategy: project-local-skill-reference
   references_dir: .claude/skills/story-setup/references/agent-references
   consistency_mode: off
   consistency_engine_version: 0.1.0-phase1
+  consistency_scripts_dir: scripts/consistency
+  oh_repo_root:
   ```
 - `consistency_mode`：Phase 1 问卷结果，`off`（默认）或 `on`
 - `consistency_engine_version`：固定写入 `0.1.0-phase1`（与 `scripts/consistency/oh_compat.py` 一致）
+- `consistency_scripts_dir`：`consistency_mode=on` 时写入 `scripts/consistency`（项目内 vendoring 相对路径）；`off` 时可省略或留空
+- `oh_repo_root`：`consistency_mode=on` 时写入 vendoring 源 oh 仓库**绝对路径**（供升级/fallback）；`off` 时可省略
 - 此文件供 session-start.sh 和写作 skill 检测部署状态，避免重复提示
 - 同时创建一次性标记文件 `.claude/.agents-pending-restart`（空文件即可）。session-start.sh 在下一个会话启动时据此确认 agents 已随新会话注册，并自动删除该标记——用来向用户确认「重启已生效」。
 - 如果 `.story-deployed` 已存在但无 `agents_version` 或版本 < 15，提示用户重新运行 story-setup 以更新 hooks/agents/rules/reference bundle（具体变更见 `UPGRADING.md`）
 
-### 2.8 初始化长篇一致性双轨目录（consistency_mode=on 时）
+### 2.8 部署 consistency 引擎（consistency_mode=on 时）
 
-**前置**：Python 3.10+ 且已安装 `pip install -r scripts/consistency/requirements.txt`（oh 仓库内路径；若用户项目是独立 git 仓库，需指向 oh-story-claudecode 克隆路径）。
+**目标**：将 oh 仓库 `scripts/consistency/` vendoring 到用户项目 `{项目根}/scripts/consistency/`，避免开书/日更时「引擎脚本缺失」。
+
+1. **定位 oh 源仓库** `{oh-repo}`（按优先级）：
+   - Glob 工作区内 `**/scripts/consistency/webnovel.py`，取含 `skills/story-setup` 同级或上级的仓库根
+   - 用户显式提供的路径
+   - 从全局 skill 安装路径向上探测（不可靠时 AskUserQuestion 让用户确认 oh 仓库路径）
+2. **运行部署脚本**（机械复制，排除 `__pycache__`）：
+   ```bash
+   bash "{oh-repo}/scripts/deploy-consistency-engine.sh" \
+     --project-root "{项目根绝对路径}" \
+     --oh-repo "{oh-repo}" \
+     [--force]
+   ```
+   - 首次部署：不加 `--force`
+   - 重新部署且 `.story-deployed` 中 `consistency_engine_version` **低于** 当前 `0.1.0-phase1`：加 `--force` 覆盖引擎
+   - 已存在且版本一致：脚本输出 `SKIP` 即可
+3. **写入 sentinel**（Phase 2.7 一并写入或更新）：
+   - `consistency_scripts_dir: scripts/consistency`
+   - `oh_repo_root: {oh-repo 绝对路径}`
+4. **Python 依赖**（不阻断 hooks 部署，但必须提示用户）：
+   ```bash
+   python -m pip install -r scripts/consistency/requirements.txt
+   ```
+   尝试 `python -X utf8 -c "import sqlite3; import yaml"` 探测；失败则在安装报告中标 `[ACTION] pip install ...`
+5. **验收**：
+   - `[ -f scripts/consistency/webnovel.py ]`
+   - `[ -f scripts/consistency/bridge/init_consistency_layout.py ]`
+   - `[ -f scripts/consistency/NOTICE.md ]`
+
+**短篇 / consistency_mode=off**：跳过本节，不创建 `scripts/consistency/`。
+
+### 2.9 初始化长篇一致性双轨目录（consistency_mode=on 时）
+
+**前置**：Phase 2.8 已完成（或项目内已有 `scripts/consistency/webnovel.py`）；Python 3.10+。
 
 对每个长篇书目（含 `追踪/` 的目录）执行：
 
-1. 定位 oh 仓库中的 consistency 脚本目录：
-   - 优先：用户项目内 `scripts/consistency/`（若已 vendoring）
-   - 其次：全局 skill 源仓库 `{oh-repo}/scripts/consistency/`
+1. 定位 consistency 脚本目录 `{CONSISTENCY_SCRIPTS}`：
+   - **优先**：`{项目根}/scripts/consistency/`（Phase 2.8 vendoring）
+   - 其次：sentinel `oh_repo_root` + `/scripts/consistency/`
 2. 运行初始化（**不覆盖已有 MASTER_SETTING.json**，除非用户明确要求 `--force-master`）：
    ```bash
    python -X utf8 "{CONSISTENCY_SCRIPTS}/bridge/init_consistency_layout.py" \
@@ -172,12 +210,16 @@ metadata:
    - 检查 `.claude/skills/story-setup/references/agent-references/` 下 reference 文件完整
    - 检查所有 `story-setup/references/agent-references/<file>.md` 都能解析到 deployed bundle
 5. 验证部署标记：
-   - 检查 `.story-deployed` 是否存在且包含时间戳、`agents_version: 15`、`setup_skill_version: 1.2.4`、`consistency_mode`、`consistency_engine_version`
-6. 验证 consistency 双轨（仅 `consistency_mode=on` 的长篇）：
+   - 检查 `.story-deployed` 是否存在且包含时间戳、`agents_version: 15`、`setup_skill_version: 1.2.5`、`consistency_mode`、`consistency_engine_version`
+   - `consistency_mode=on` 时还应含 `consistency_scripts_dir`、`oh_repo_root`
+6. 验证 consistency 引擎（仅 `consistency_mode=on`）：
+   - `{项目根}/scripts/consistency/webnovel.py` 存在
+   - 可选：`python -X utf8 scripts/consistency/webnovel.py preflight`
+7. 验证 consistency 双轨（仅 `consistency_mode=on` 的长篇）：
    - 每个长篇书目同时存在 `追踪/` 与 `.story-system/MASTER_SETTING.json`、`.webnovel/state.json`
-   - 可选跑 `webnovel.py preflight` 确认引擎就绪
-7. 输出安装报告：
-   - **consistency_mode=on 时**：列出已初始化的 `.story-system/` 书目；说明日更须走 `story-long-write/references/workflow-consistency.md`
+   - 可选跑 `webnovel.py --project-root "{书名}" preflight` 确认引擎就绪
+8. 输出安装报告：
+   - **consistency_mode=on 时**：列出 vendoring 路径 `scripts/consistency/`、`oh_repo_root`；若 pip 未就绪给出 `[ACTION]`；列出已初始化的 `.story-system/` 书目；说明日更须走 `story-long-write/references/workflow-consistency.md`
    - 列出所有已部署的文件
    - 列出需要注意的事项（如已有配置已合并）
    - **⚠️ 重启提示（必须醒目输出）**：本次部署写入了 `.claude/agents/`，但这些 custom agent 只在「会话启动」时才会被 Claude Code 注册成 `subagent_type`。**请新开一个 Claude Code 会话再开始写作**，否则当前会话里 story-review / story-long-write 等想 spawn `story-architect`、`narrative-writer` 等时会拿到「subagent_type 不可用」并降级 solo（单视角，失去多 agent 协作）。判断是否生效：新会话里跑 `/story-review`，报告头若是 `Effective Mode: full/lean` 即注册成功；若是 `Fallback: ... -> solo` 说明还在旧会话或未注册。
@@ -222,7 +264,7 @@ hooks 注册合并按 command 字段去重：
 - `.story-deployed` 不存在 → 全新安装，Phase 2 全部执行
 - `.story-deployed` 存在且 `agents_version: 15` → 提示已部署，AskUserQuestion 确认是否重新部署
 - `.story-deployed` 存在但 `agents_version` < 15 → 提示需要更新，重新执行 Phase 2 覆盖 agents/hooks/rules/reference bundle，CLAUDE.md 和 settings.local.json 走合并策略
-- 从 `consistency_mode=off` 升级到 `on`：重新运行 story-setup，问卷选「是」，Phase 2.8 为已有长篇补初始化双轨目录
+- 从 `consistency_mode=off` 升级到 `on`：重新运行 story-setup，问卷选「是」，Phase 2.8 部署引擎 + Phase 2.9 为已有长篇补初始化双轨目录
 
 ---
 
@@ -238,7 +280,8 @@ hooks 注册合并按 command 字段去重：
 | references/templates/settings-hooks.json | hooks 注册 JSON 片段 |
 | references/templates/上下文.md.tmpl | 写作上下文模板 |
 | references/templates/consistency/ | Story System 占位模板（MASTER_SETTING.placeholder.json） |
-| `scripts/consistency/bridge/init_consistency_layout.py` | consistency_mode=on 时初始化双轨目录（oh 仓库内，非部署副本） |
+| `scripts/deploy-consistency-engine.sh` | consistency_mode=on 时将引擎 vendoring 到项目 `scripts/consistency/` |
+| `scripts/consistency/bridge/init_consistency_layout.py` | consistency_mode=on 时初始化双轨目录（部署后位于项目内 `scripts/consistency/bridge/`） |
 | `scripts/consistency/bridge/init_from_oh_settings.py` | 设定/ → MASTER_SETTING.json |
 
 ---

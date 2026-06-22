@@ -15,7 +15,7 @@
 ## 环境变量
 
 ```bash
-export CONSISTENCY_SCRIPTS="{repo}/scripts/consistency"
+export CONSISTENCY_SCRIPTS="{项目根}/scripts/consistency"
 export PROJECT_ROOT="{书名目录}"
 ```
 

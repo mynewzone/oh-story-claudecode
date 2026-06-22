@@ -7,11 +7,17 @@
 ## 环境变量
 
 ```bash
-# CONSISTENCY_SCRIPTS：oh 仓库内 scripts/consistency 绝对路径
+# CONSISTENCY_SCRIPTS：优先 {项目根}/scripts/consistency（/story-setup vendoring）
 # PROJECT_ROOT：长篇书目录（含 追踪/、正文/、.story-system/）
-export CONSISTENCY_SCRIPTS="{repo}/scripts/consistency"
+export CONSISTENCY_SCRIPTS="{项目根}/scripts/consistency"
 export PROJECT_ROOT="{书名目录}"
 ```
+
+解析顺序（与 `oh_compat.resolve_consistency_scripts_dir` 一致）：
+
+1. `.story-deployed` 的 `consistency_scripts_dir`（相对项目根）
+2. 项目内 `scripts/consistency/`（默认 vendoring 路径）
+3. sentinel `oh_repo_root` + `/scripts/consistency/`（fallback）
 
 Windows 上统一用 `python -X utf8`；探测解释器顺序 `python3 → python → py`（勿直接用可能触发 Store 占位的 `python3`）。
 

@@ -143,6 +143,15 @@
 - `story-architect` 会产出新版章节蓝图；`consistency-checker` 会消费细纲里的逻辑线、人物关系变化、出场顺序和代价/收益兑现；`narrative-writer` 会按语气标点谱系执行正文标点节奏。
 - 已部署项目请重新运行 `/story-setup` 刷新 hooks/agents/references；**部署后新开会话**，否则旧会话仍使用 v12 agent 定义。
 
+### v15.3（zjh / setup 1.2.5，无 agents_version 变更）
+
+- `setup_skill_version` 升级到 `1.2.5`。
+- **`/story-setup` 自动 vendoring 引擎**：`consistency_mode=on` 时通过 `scripts/deploy-consistency-engine.sh` 将 `scripts/consistency/` 复制到写书项目根，解决独立项目「consistency 引擎脚本缺失」。
+- `.story-deployed` 新增 `consistency_scripts_dir`（默认 `scripts/consistency`）、`oh_repo_root`（vendoring 源仓库 fallback）。
+- `session-start.sh` / `detect-story-gaps.sh` 在 `consistency_mode=on` 时检测 `scripts/consistency/webnovel.py`。
+- **仍须手动**：`python -m pip install -r scripts/consistency/requirements.txt`（setup 报告会提示）。
+- 引擎版本落后时重跑 `/story-setup` 并 `--force` 覆盖引擎；已启用一致性模式的项目建议重跑 setup 以 vendoring 引擎。
+
 ### v15 (当前)
 
 - `setup_skill_version` 升级到 `1.2.4`，`.story-deployed` 的 `agents_version` 升级到 `15`。

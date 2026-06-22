@@ -29,6 +29,19 @@ if [ "${#BOOK_DIRS[@]}" -eq 0 ]; then
   exit 0
 fi
 
+CONSISTENCY_MODE=$(read_sentinel_field consistency_mode "$ROOT/.story-deployed")
+if [ "$CONSISTENCY_MODE" = "on" ]; then
+  CONSISTENCY_SCRIPTS_REL=$(read_sentinel_field consistency_scripts_dir "$ROOT/.story-deployed")
+  if [ -z "$CONSISTENCY_SCRIPTS_REL" ]; then
+    CONSISTENCY_SCRIPTS_REL="scripts/consistency"
+  fi
+  CONSISTENCY_SCRIPTS_PATH=$(resolve_project_path "$CONSISTENCY_SCRIPTS_REL")
+  if [ ! -f "$CONSISTENCY_SCRIPTS_PATH/webnovel.py" ]; then
+    OUTPUT+="[WARN] consistency_mode=on 但缺少一致性引擎：${CONSISTENCY_SCRIPTS_REL}/webnovel.py。重新运行 /story-setup 部署引擎。\n"
+    HAS_WARNINGS=true
+  fi
+fi
+
 for BOOK_DIR in "${BOOK_DIRS[@]}"; do
   BOOK_NAME=$(basename "$BOOK_DIR")
   BOOK_OUTPUT=""
@@ -69,7 +82,6 @@ for BOOK_DIR in "${BOOK_DIRS[@]}"; do
   fi
 
   # 5. consistency_mode=on 但 Story System 未就绪
-  CONSISTENCY_MODE=$(read_sentinel_field consistency_mode "$ROOT/.story-deployed")
   if [ "$CONSISTENCY_MODE" = "on" ] && [ -d "$BOOK_DIR/追踪" ]; then
     CONSISTENCY_GAP=""
     if [ ! -d "$BOOK_DIR/.story-system" ]; then

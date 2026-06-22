@@ -6,6 +6,16 @@
 
 `scripts/consistency/` 下源自 webnovel-writer 的代码遵循 **GPL-3.0**，见同目录 `LICENSE-GPL-3.0` 与 `NOTICE.md`。oh-story-claudecode 其余部分仍为 MIT。
 
+## 写书项目内 vendoring
+
+`/story-setup` 在 `consistency_mode=on` 时会将本目录复制到 `{写书项目根}/scripts/consistency/`（见仓库根 `scripts/deploy-consistency-engine.sh`）。独立写书仓库无需再手动指向 oh 源仓库。
+
+手动部署：
+
+```bash
+bash scripts/deploy-consistency-engine.sh --project-root /path/to/writing-project --oh-repo /path/to/oh-story-claudecode
+```
+
 ## 依赖
 
 ```bash

@@ -34,7 +34,7 @@ metadata:
 ## Phase 1：执行诊断
 
 ```bash
-export CONSISTENCY_SCRIPTS="{repo}/scripts/consistency"
+export CONSISTENCY_SCRIPTS="{项目根}/scripts/consistency"
 export PROJECT_ROOT="{书名目录}"
 
 python -X utf8 "$CONSISTENCY_SCRIPTS/bridge/doctor_merge.py" \

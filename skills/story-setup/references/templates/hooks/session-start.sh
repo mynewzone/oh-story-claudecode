@@ -69,6 +69,19 @@ if sentinel_exists "$ROOT/.story-deployed"; then
     fi
   done
 
+  CONSISTENCY_MODE=$(read_sentinel_field consistency_mode "$ROOT/.story-deployed")
+  if [ "$CONSISTENCY_MODE" = "on" ]; then
+    CONSISTENCY_SCRIPTS_REL=$(read_sentinel_field consistency_scripts_dir "$ROOT/.story-deployed")
+    if [ -z "$CONSISTENCY_SCRIPTS_REL" ]; then
+      CONSISTENCY_SCRIPTS_REL="scripts/consistency"
+    fi
+    CONSISTENCY_SCRIPTS_PATH=$(resolve_project_path "$CONSISTENCY_SCRIPTS_REL")
+    if [ ! -f "$CONSISTENCY_SCRIPTS_PATH/webnovel.py" ]; then
+      OUTPUT+="[WARN] consistency_mode=on 但缺少一致性引擎：${CONSISTENCY_SCRIPTS_REL}/webnovel.py。重新运行 /story-setup 部署引擎。\n\n"
+      HAS_CONTENT=true
+    fi
+  fi
+
   REFERENCES_DIR=$(read_sentinel_field references_dir "$ROOT/.story-deployed")
   if [ -n "$REFERENCES_DIR" ]; then
     REFERENCES_PATH=$(resolve_project_path "$REFERENCES_DIR")

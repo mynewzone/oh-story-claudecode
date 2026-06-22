@@ -10,6 +10,7 @@ from typing import Any, Optional
 
 CONSISTENCY_ENGINE_VERSION = "0.1.0-phase1"
 DEFAULT_CONSISTENCY_MODE = "off"
+DEFAULT_CONSISTENCY_SCRIPTS_REL = "scripts/consistency"
 
 
 def consistency_scripts_dir() -> Path:
@@ -49,6 +50,42 @@ def read_story_deployed(project_root: Path) -> dict[str, str]:
             data[key.strip()] = value.strip().strip('"').strip("'")
         return data
     return {}
+
+
+def resolve_workspace_root(book_or_project_root: Path) -> Path:
+    """书目录或项目根 → 写书工作区根（含 .story-deployed 的目录）。"""
+    root = book_or_project_root.resolve()
+    if (root / ".story-deployed").is_file():
+        return root
+    parent = root.parent
+    if (parent / ".story-deployed").is_file():
+        return parent
+    return root
+
+
+def resolve_consistency_scripts_dir(book_or_project_root: Optional[Path] = None) -> Path:
+    """解析 consistency 引擎目录：项目 vendoring → sentinel oh_repo_root → 当前模块位置。"""
+    if book_or_project_root is not None:
+        workspace = resolve_workspace_root(book_or_project_root)
+        deployed = read_story_deployed(workspace)
+
+        rel = (deployed.get("consistency_scripts_dir") or DEFAULT_CONSISTENCY_SCRIPTS_REL).strip()
+        if rel:
+            candidate = (workspace / rel).resolve()
+            if (candidate / "webnovel.py").is_file():
+                return candidate
+
+        oh_root_str = (deployed.get("oh_repo_root") or "").strip()
+        if oh_root_str:
+            fallback = Path(oh_root_str).resolve() / "scripts" / "consistency"
+            if (fallback / "webnovel.py").is_file():
+                return fallback
+
+        local = (workspace / DEFAULT_CONSISTENCY_SCRIPTS_REL).resolve()
+        if (local / "webnovel.py").is_file():
+            return local
+
+    return consistency_scripts_dir()
 
 
 def resolve_consistency_mode(project_root: Optional[Path]) -> str:
@@ -104,5 +141,13 @@ def read_sentinel_schema_doc() -> dict[str, Any]:
         "consistency_engine_version": {
             "default": CONSISTENCY_ENGINE_VERSION,
             "description": "scripts/consistency  vendored 引擎版本",
+        },
+        "consistency_scripts_dir": {
+            "default": DEFAULT_CONSISTENCY_SCRIPTS_REL,
+            "description": "相对项目根的 consistency 引擎路径（/story-setup vendoring 写入）",
+        },
+        "oh_repo_root": {
+            "default": "",
+            "description": "oh-story-claudecode 源仓库绝对路径（vendoring 时的 fallback）",
         },
     }

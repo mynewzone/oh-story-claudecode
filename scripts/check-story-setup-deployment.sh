@@ -62,12 +62,14 @@ write_sentinel() {
   cat > "$root/.story-deployed" <<'SENTINEL'
 deployed_at: 2026-05-24T00:00:00Z
 agents_version: 15
-setup_skill_version: 1.2.4
+setup_skill_version: 1.2.5
 target_cli: claude-code
 resolver_strategy: project-local-skill-reference
 references_dir: .claude/skills/story-setup/references/agent-references
 consistency_mode: off
 consistency_engine_version: 0.1.0-phase1
+consistency_scripts_dir: scripts/consistency
+oh_repo_root:
 SENTINEL
 }
 
@@ -353,7 +355,12 @@ echo "  OK TS9 settings JSON"
 assert_grep 'agents_version: 13|`agents_version: 13`|agents_version`.*13' "$UPGRADING_FILE" "UPGRADING.md must retain agents_version 13 history"
 assert_grep 'agents_version: 14|`agents_version: 14`|agents_version`.*14' "$UPGRADING_FILE" "UPGRADING.md must document agents_version 14"
 assert_grep 'agents_version: 15|`agents_version: 15`|agents_version`.*15' "$UPGRADING_FILE" "UPGRADING.md must document agents_version 15"
-assert_grep 'setup_skill_version.*1\.2\.4' "$UPGRADING_FILE" "UPGRADING.md must document setup_skill_version 1.2.4"
+assert_grep 'setup_skill_version.*1\.2\.5' "$UPGRADING_FILE" "UPGRADING.md must document setup_skill_version 1.2.5"
+assert_grep 'deploy-consistency-engine' "$SKILL_DIR/SKILL.md" "story-setup must document consistency engine vendoring"
+assert_grep 'consistency_scripts_dir' "$SKILL_DIR/SKILL.md" "story-setup must document consistency_scripts_dir sentinel"
+assert_file "$REPO_ROOT/scripts/deploy-consistency-engine.sh"
+assert_grep 'consistency_scripts_dir' "$HOOKS_DIR/session-start.sh" "session-start must check vendored consistency engine when mode=on"
+assert_grep 'scripts/consistency/webnovel.py' "$HOOKS_DIR/detect-story-gaps.sh" "detect-story-gaps must check vendored consistency engine when mode=on"
 assert_grep 'AGENTS_VERSION.*-lt 15|AGENTS_VERSION" -lt 15' "$HOOKS_DIR/session-start.sh" "session-start must warn for agents_version 14 under v15 deployment"
 assert_grep 'agents_version.*< 15|版本 < 15' "$SKILL_DIR/SKILL.md" "story-setup redeploy branch must treat agents_version 14 as stale"
 assert_grep 'consistency_mode' "$SKILL_DIR/SKILL.md" "story-setup must document consistency_mode sentinel field"
@@ -469,6 +476,32 @@ restart_out="$(run_from_nested "$restart_root" session-start.sh || true)"
 echo "$restart_out" | grep -q '现已注册可用' || fail "session-start did not confirm agents registered after restart flag"
 [ ! -f "$restart_root/.claude/.agents-pending-restart" ] || fail "session-start did not clear the one-shot .agents-pending-restart flag"
 echo "  OK TS12 restart-flag confirmation"
+
+# TS13 — deploy-consistency-engine vendoring
+engine_root="$TMP_DIR/consistency-engine"
+mkdir -p "$engine_root"
+setup_git_repo "$engine_root"
+bash "$REPO_ROOT/scripts/deploy-consistency-engine.sh" \
+  --project-root "$engine_root" \
+  --oh-repo "$REPO_ROOT" \
+  || fail "deploy-consistency-engine.sh failed"
+assert_file "$engine_root/scripts/consistency/webnovel.py"
+assert_file "$engine_root/scripts/consistency/bridge/init_consistency_layout.py"
+assert_file "$engine_root/scripts/consistency/NOTICE.md"
+engine_skip_out="$(bash "$REPO_ROOT/scripts/deploy-consistency-engine.sh" \
+  --project-root "$engine_root" \
+  --oh-repo "$REPO_ROOT" 2>&1 || true)"
+echo "$engine_skip_out" | grep -q 'SKIP' || fail "deploy-consistency-engine should skip when already deployed"
+copy_hooks "$engine_root"
+printf 'consistency_mode: on\nconsistency_scripts_dir: scripts/consistency\n' >> "$engine_root/.story-deployed"
+engine_gap_out="$(run_from_nested "$engine_root" detect-story-gaps.sh || true)"
+engine_gap_out="$(printf '%s' "$engine_gap_out" | tr -d '\r')"
+echo "$engine_gap_out" | grep -q '缺少一致性引擎' && fail "detect-story-gaps should not warn when engine is vendored"
+rm -f "$engine_root/scripts/consistency/webnovel.py"
+engine_missing_out="$(run_from_nested "$engine_root" detect-story-gaps.sh || true)"
+engine_missing_out="$(printf '%s' "$engine_missing_out" | tr -d '\r')"
+echo "$engine_missing_out" | grep -q '缺少一致性引擎' || fail "detect-story-gaps must warn when consistency engine missing"
+echo "  OK TS13 deploy-consistency-engine"
 
 echo ""
 echo "OK: story-setup deployment checks passed"
