@@ -91,7 +91,7 @@ npx skills add worldwonderer/oh-story-claudecode -y -g
 
 > 升级后如果项目里已经跑过 `/story-setup`，建议在项目根重跑一次 `/story-setup`，同步 hooks / agents / references。每版变更见 [CHANGELOG.md](CHANGELOG.md) 与 [Releases](https://github.com/worldwonderer/oh-story-claudecode/releases)。
 
-> **多 agent 协作要先部署再新开会话**：7 个专业 agent（story-architect、narrative-writer、consistency-checker 等）由 `/story-setup` 写入项目 `.claude/agents/`。Claude Code 只在**会话启动时**注册 custom agent，所以 **`/story-setup` 跑完必须新开一个 Claude Code 会话**，story-review 的多视角对抗审查、写作流程里的 agent 协作才会生效；否则 skill 会拿到「subagent_type 不可用」并降级 solo（单视角）。判断是否生效：新会话里跑 `/story-review`，报告头是 `Effective Mode: full/lean` 即注册成功，是 `Fallback: ... -> solo` 说明还在旧会话。
+> **多 agent 协作要先部署再新开会话**：8 个专业 agent（story-architect、narrative-writer、consistency-checker、chapter-archiver 等）由 `/story-setup` 写入项目 `.claude/agents/`。Claude Code 只在**会话启动时**注册 custom agent，所以 **`/story-setup` 跑完必须新开一个 Claude Code 会话**，story-review 的多视角对抗审查、写作流程里的 agent 协作才会生效；否则 skill 会拿到「subagent_type 不可用」并降级 solo（单视角）。判断是否生效：新会话里跑 `/story-review`，报告头是 `Effective Mode: full/lean` 即注册成功，是 `Fallback: ... -> solo` 说明还在旧会话。
 
 ## Skills
 
@@ -108,6 +108,7 @@ npx skills add worldwonderer/oh-story-claudecode -y -g
 | `story-deslop` | `/story-deslop` `/去AI味` | 去AI味 · 检测并清除 AI 写作痕迹 |
 | `story-import` | `/story-import` `/导入小说` | 逆向导入 · 将已有小说反向解析为标准项目结构 |
 | `story-review` | `/story-review` `/审查` | 多视角审查 · 4 Agent 多视角审稿 + 番茄/起点/知乎评分标准 |
+| `story-doctor` | `/story-doctor` `/诊断` | 长篇体检 · 章节归档/追踪滞后/部署版本（只读） |
 | `story-cover` | `/story-cover` `/封面` | 封面生成 · 书名题材分析 + GPT-Image-2 出图 |
 | `browser-cdp` | `/browser-cdp` | 浏览器操控 · CDP 协议复用登录态抓取数据 |
 
@@ -201,7 +202,7 @@ demo/让你管账号，你高燃混剪炸全网/
 
 ## Agent 体系
 
-写作 skill 内部通过 7 个专业 Agent 协作，各司其职：
+写作 skill 内部通过 8 个专业 Agent 协作，各司其职：
 
 | Agent | 模型 | 职责 |
 |:------|:-----|:-----|
@@ -212,12 +213,17 @@ demo/让你管账号，你高燃混剪炸全网/
 | **story-researcher** | Sonnet | 资料研究 · CDP 搜索+正文提取、多源交叉验证、结构化参考文件输出 |
 | **story-explorer** | Haiku | 故事查询 · 角色/伏笔/设定/进度只读查询，日更上下文快速加载 |
 | **chapter-extractor** | Haiku | 章节提取 · 摘要+情节点+角色提及，并行拆文核心单元 |
+| **chapter-archiver** | Haiku | 章节归档 · 写后细纲兑现+事实提取（长篇 `追踪/chapters/`） |
 
 Agent 按需加载 `references/` 中的写作理论（角色设计、对话技法、反转工具箱等 100+ 份方法论文件），不预占上下文。
 
+### 长篇章节归档
+
+写后每章产出 `追踪/chapters/chapter_NNN.archive.json`（细纲兑现 + 事实 + review 摘要），由 `validate-chapter-archive.js --accept` 判定 **accepted** 后才可开写下一章（`guard-chapter-sequence` hook）。人类仍读 `追踪/*.md`；JSON 供门控与 `/story-doctor` 体检。详见 `skills/story-long-write/references/chapter-archive-contract.md`。
+
 ## 自动化 Hooks
 
-`/story-setup` 部署后自动生效的 7 个 hook：
+`/story-setup` 部署后自动生效的 8 个 hook：
 
 | Hook | 触发时机 | 功能 |
 |:-----|:---------|:-----|
@@ -228,6 +234,7 @@ Agent 按需加载 `references/` 中的写作理论（角色设计、对话技�
 | post-compact.sh | 上下文压缩后 | 提示读取进度快照恢复上下文 |
 | validate-story-commit.sh | git commit 时 | 检查硬编码属性、设定必填字段（仅警告，不阻断） |
 | guard-outline-before-prose.sh | 写正文前（Write/Edit） | 缺对应细纲/小节大纲时阻止首次创建正文（阻断），强制先搭大纲 |
+| guard-chapter-sequence.sh | 写正文前（Write/Edit） | 首建第 N 章（N>1）前要求第 N-1 章 accepted 章节归档（阻断） |
 
 ## 项目文件结构
 
@@ -265,7 +272,11 @@ Agent 按需加载 `references/` 中的写作理论（角色设计、对话技�
 │   ├── 上下文.md        # 写作上下文（compact 恢复用）
 │   ├── 伏笔.md          # 伏笔埋设/回收状态表（跨卷级）
 │   ├── 时间线.md        # 故事内时间线（全书级）
-│   └── 角色状态.md      # 角色当前状态快照（章节级）
+│   ├── 角色状态.md      # 角色当前状态快照（章节级）
+│   ├── 设定变更.md      # 设定版本化变更日志（可选）
+│   └── chapters/        # 写后章节归档 JSON（机器真源）
+│       ├── chapter_001.archive.json
+│       └── tmp/         # 临时 artifact
 ├── 参考资料/            # story-researcher 输出的研究资料
 │   └── {topic}.md       # 按研究主题拆分
 ```

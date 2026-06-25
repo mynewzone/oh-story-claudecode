@@ -1,6 +1,8 @@
 # 状态追踪协议
 
 > 本文件定义"本节速记"的提取逻辑和"角色状态快照"的格式。写作 skill 在写前准备的状态筛选步骤中加载此文件。
+>
+> **写后真源**：长篇每章 accepted 归档见 [chapter-archive-contract.md](chapter-archive-contract.md)；`追踪/*.md` 为投影。设定变更见 [setting-change-log.md](setting-change-log.md)。
 
 ---
 

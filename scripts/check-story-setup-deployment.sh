@@ -61,8 +61,8 @@ write_sentinel() {
   local root="$1"
   cat > "$root/.story-deployed" <<'SENTINEL'
 deployed_at: 2026-05-24T00:00:00Z
-agents_version: 14
-setup_skill_version: 1.2.3
+agents_version: 15
+setup_skill_version: 1.2.4
 target_cli: claude-code
 resolver_strategy: project-local-skill-reference
 references_dir: .claude/skills/story-setup/references/agent-references
@@ -235,8 +235,8 @@ setup_git_repo "$bad_sentinel_root"
 copy_hooks "$bad_sentinel_root"
 cat > "$bad_sentinel_root/.story-deployed" <<'SENTINEL'
 deployed_at: 2026-05-24T00:00:00Z
-agents_version: 14
-setup_skill_version: 1.2.3
+agents_version: 15
+setup_skill_version: 1.2.4
 resolver_strategy: project-local-skill-reference
 references_dir: .claude/skills/story-setup/references/agent-references
 SENTINEL
@@ -257,7 +257,7 @@ resolver_strategy: project-local-skill-reference
 references_dir: .claude/skills/story-setup/references/agent-references
 SENTINEL
 stale_v13_out="$(run_from_nested "$stale_v13_root" session-start.sh 2>&1 || true)"
-echo "$stale_v13_out" | grep -q '低于 v14' || fail "session-start did not warn for agents_version 13 stale v14 deployment"
+echo "$stale_v13_out" | grep -q '低于 v15' || fail "session-start did not warn for agents_version 13 stale v15 deployment"
 echo "  OK TS5 sentinel diagnostics"
 
 # TS6 — Short project non-mutation
@@ -347,11 +347,15 @@ echo "  OK TS9 settings JSON"
 
 # TS10 — Upgrade notes completeness
 assert_grep 'agents_version: 13|`agents_version: 13`|agents_version`.*13' "$UPGRADING_FILE" "UPGRADING.md must retain agents_version 13 history"
-assert_grep 'agents_version: 14|`agents_version: 14`|agents_version`.*14' "$UPGRADING_FILE" "UPGRADING.md must document agents_version 14"
-assert_grep 'setup_skill_version.*1\.2\.3' "$UPGRADING_FILE" "UPGRADING.md must document setup_skill_version 1.2.3"
-assert_grep 'AGENTS_VERSION.*-lt 14|AGENTS_VERSION" -lt 14' "$HOOKS_DIR/session-start.sh" "session-start must warn for agents_version 13 under v14 deployment"
-assert_grep 'agents_version.*< 14|版本 < 14' "$SKILL_DIR/SKILL.md" "story-setup redeploy branch must treat agents_version 13 as stale"
-assert_grep 'agents_version.*小于 `14`|小于 .14' "$REPO_ROOT/skills/story-review/SKILL.md" "story-review must treat agents_version 13 as stale"
+assert_grep 'agents_version: 14|`agents_version: 14`|agents_version`.*14' "$UPGRADING_FILE" "UPGRADING.md must retain agents_version 14 history"
+assert_grep 'agents_version: 15|`agents_version: 15`|agents_version`.*15|chapter-archiver|章节归档' "$UPGRADING_FILE" "UPGRADING.md must document agents_version 15 chapter archive"
+assert_grep 'setup_skill_version.*1\.2\.4' "$UPGRADING_FILE" "UPGRADING.md must document setup_skill_version 1.2.4"
+assert_grep 'AGENTS_VERSION.*-lt 15|AGENTS_VERSION" -lt 15' "$HOOKS_DIR/session-start.sh" "session-start must warn for agents_version under v15 deployment"
+assert_grep 'agents_version.*< 15|版本 < 15' "$SKILL_DIR/SKILL.md" "story-setup redeploy branch must treat agents_version 14 as stale"
+assert_grep 'agents_version.*小于 `15`|小于 .15' "$REPO_ROOT/skills/story-review/SKILL.md" "story-review must treat agents_version 14 as stale"
+assert_file "$SKILL_DIR/references/templates/agents/chapter-archiver.md"
+assert_grep 'guard-chapter-sequence' "$SETTINGS_FILE" "settings-hooks must register guard-chapter-sequence"
+assert_grep 'MACHINE_JSON' "$SKILL_DIR/references/templates/agents/consistency-checker.md" "consistency-checker must emit MACHINE_JSON"
 assert_grep '/story-setup' "$UPGRADING_FILE" "UPGRADING.md must tell users to rerun /story-setup"
 assert_grep 'hook.*lib|lib/common\.sh|lib/sentinel\.sh' "$UPGRADING_FILE" "UPGRADING.md must document hook lib repair"
 assert_grep 'reference bundle|Agent Reference|agent-references' "$UPGRADING_FILE" "UPGRADING.md must document reference bundle repair"
@@ -426,6 +430,33 @@ run_guard() {
 : > "$guard_root/impshort/设定.md"
 [ "$(run_guard 'impshort/正文.md')" = "0" ] || fail "guard wrongly blocked story-import SHORT prose migration (拆文库 source present)"
 echo "  OK TS11 outline-before-prose guard"
+
+# TS13 — Chapter-sequence guard (requires accepted archive for N>1)
+seq_root="$TMP_DIR/chapter-sequence"
+mkdir -p "$seq_root/book/正文" "$seq_root/book/大纲" "$seq_root/book/追踪/chapters"
+setup_git_repo "$seq_root"
+copy_hooks "$seq_root"
+assert_file "$seq_root/.claude/hooks/guard-chapter-sequence.sh"
+
+run_seq_guard() {
+  local fp="$1" ec=0
+  printf '{"tool_name":"Write","tool_input":{"file_path":"%s","content":"x"}}' "$fp" \
+    | CLAUDE_PROJECT_DIR="$seq_root" bash "$seq_root/.claude/hooks/guard-chapter-sequence.sh" >/dev/null 2>&1 || ec=$?
+  printf '%s' "$ec"
+}
+
+[ "$(run_seq_guard 'book/正文/第1章_a.md')" = "0" ] || fail "sequence guard wrongly blocked chapter 1"
+: > "$seq_root/book/大纲/细纲_第2章.md"
+[ "$(run_seq_guard 'book/正文/第2章_a.md')" = "2" ] || fail "sequence guard did not BLOCK ch2 without ch1 accepted archive"
+mkdir -p "$seq_root/book/追踪/chapters"
+cat > "$seq_root/book/追踪/chapters/chapter_001.archive.json" <<'JSON'
+{"meta":{"chapter":1,"title":"a","status":"accepted","archived_at":"2026-01-01T00:00:00Z"},"sources":{"outline":"大纲/细纲_第1章.md","prose":"正文/第1章_a.md"},"fulfillment":{"planned_nodes":[],"covered_nodes":[],"missed_nodes":[],"extra_nodes":[]},"facts":{"summary":"x"},"review":{"verdict":"APPROVE","blocking_count":0,"s1_count":0,"issues_summary":[]}}
+JSON
+: > "$seq_root/book/大纲/细纲_第1章.md"
+[ "$(run_seq_guard 'book/正文/第2章_a.md')" = "0" ] || fail "sequence guard wrongly blocked ch2 when ch1 archive accepted"
+: > "$seq_root/book/正文/第2章_a.md"
+[ "$(run_seq_guard 'book/正文/第2章_a.md')" = "0" ] || fail "sequence guard wrongly blocked existing ch2 prose"
+echo "  OK TS13 chapter-sequence guard"
 
 # TS12 — Agents-pending-restart one-shot confirmation
 restart_root="$TMP_DIR/restart-flag"

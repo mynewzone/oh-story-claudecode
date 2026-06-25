@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "chapter": 2,
+    "title": "未兑现",
+    "status": "rejected",
+    "archived_at": ""
+  },
+  "sources": {
+    "outline": "大纲/细纲_第002章.md",
+    "prose": "正文/第002章_测试.md"
+  },
+  "fulfillment": {
+    "planned_nodes": ["高潮:必须出现的对峙"],
+    "covered_nodes": [],
+    "missed_nodes": ["高潮:必须出现的对峙"],
+    "extra_nodes": []
+  },
+  "facts": {
+    "summary": "本章缺少细纲要求的高潮对峙。",
+    "state_deltas": [],
+    "foreshadow_events": [],
+    "timeline_mark": "第2天"
+  },
+  "review": {
+    "verdict": "CONCERNS",
+    "blocking_count": 0,
+    "s1_count": 0,
+    "issues_summary": []
+  }
+}

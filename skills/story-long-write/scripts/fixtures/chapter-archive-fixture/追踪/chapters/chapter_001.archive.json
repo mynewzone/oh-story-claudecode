@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "chapter": 1,
+    "title": "测试章",
+    "status": "rejected",
+    "archived_at": ""
+  },
+  "sources": {
+    "outline": "大纲/细纲_第001章.md",
+    "prose": "正文/第001章_测试.md"
+  },
+  "fulfillment": {
+    "planned_nodes": ["起因:测试起因", "逻辑线:发现→行动→结果"],
+    "covered_nodes": ["起因:测试起因", "逻辑线:发现→行动→结果"],
+    "missed_nodes": [],
+    "extra_nodes": []
+  },
+  "facts": {
+    "summary": "主角发现账单异常，决定追查转账来源，并在同事面前保持冷静。",
+    "state_deltas": [],
+    "foreshadow_events": [],
+    "timeline_mark": "第1天上午"
+  },
+  "review": {
+    "verdict": "APPROVE",
+    "blocking_count": 0,
+    "s1_count": 0,
+    "issues_summary": []
+  }
+}

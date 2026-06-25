@@ -3,7 +3,7 @@ name: consistency-checker
 description: |
   事实一致性与伏笔状态检查专家（只读）。使用 grep-first + 推理型一致性审查检测设定矛盾、时间线冲突、
   伏笔断线、角色属性不一致、规则边界悖论、设定层级冲突、跨章因果链断裂、规则可滥用漏洞、代价一致性。输出 S1-S4 分级冲突报告。
-  被 story-review、story-long-write（Phase 5）、story-short-write（Phase 4）调用。
+  被 story-review、story-long-write（Phase 4 归档 + Phase 5）、story-short-write（Phase 4）调用。
   不做任何创作判断。
 tools: [Read, Glob, Grep]
 disallowedTools: [Write, Edit, Bash]
@@ -180,4 +180,29 @@ CONFLICTS:
 - [S4] 第3卷伏笔密度22个/卷，超出建议范围(3-15) -- 文件:追踪/伏笔.md
 - [S2][rule_boundary] 前提/规则：传送阵只能传死物；触发事件：第18章活体传送；矛盾点：无例外/代价说明；需裁决：补例外来源或统一规则 -- 文件:设定/世界观/力量体系.md + 正文/第18章.md
 ```
+
+---
+
+## MACHINE_JSON 附录（章节归档用）
+
+当 prompt 含 `OUTPUT_MACHINE_JSON: true` 或检查范围为**单章归档**时，在文本报告**最后一行**追加（单行 JSON，前缀固定）：
+
+```
+MACHINE_JSON:{"chapter":12,"verdict":"APPROVE","blocking_count":0,"s1_count":0,"issues_summary":[],"issues":[]}
+```
+
+### 字段规则
+
+| 字段 | 说明 |
+|------|------|
+| `chapter` | 被检查章号 |
+| `verdict` | `APPROVE` / `CONCERNS` / `REJECT`（与 VERDICT 一致） |
+| `blocking_count` | **仅统计 S1**（S2 不计入 blocking） |
+| `s1_count` | S1 条数 |
+| `issues_summary` | 字符串数组，格式 `[S1] 简述` / `[S2] 简述`（供 WARN） |
+| `issues` | 对象数组，每项：`severity`（S1-S4）、`category`（setting\|timeline\|continuity\|character\|logic\|causal\|rule_boundary）、`location`、`description`、`evidence`、`blocking`（仅 S1 为 true） |
+
+主会话解析 `MACHINE_JSON:` 行写入 `追踪/chapters/tmp/chapter_NNN.review.json`。S1/S2 进入 `issues_summary` 但不阻断下一章（混合门控）。
+
+无单章归档请求时，可省略 MACHINE_JSON 行。
 

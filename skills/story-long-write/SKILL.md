@@ -293,11 +293,13 @@ story-architect 属于高层级结构设计 agent。轻量题材定位优先由�
 │       │   └── 势力/
 │       │       └── {势力名}.md
 │       └── 拆文报告.md
-├── 追踪/                          ← 角色状态、伏笔、时间线
+├── 追踪/                          ← 角色状态、伏笔、时间线、章节归档
 │   ├── 伏笔.md                    ← 跨卷追踪
 │   ├── 时间线.md                  ← 全书时间线
 │   ├── 角色状态.md                ← 角色当前状态快照
-│   └── 上下文.md                  ← 正文级（日更进度摘要）
+│   ├── 上下文.md                  ← 正文级（日更进度摘要）
+│   ├── 设定变更.md                ← 可选，见 setting-change-log.md
+│   └── chapters/                  ← chapter_NNN.archive.json + tmp/
 ├── 参考资料/
 │   └── {topic}.md             # story-researcher 输出的研究资料
 ```
@@ -317,6 +319,7 @@ story-architect 属于高层级结构设计 agent。轻量题材定位优先由�
 | 追踪/上下文.md | 全书 | Phase 4 首次日更（workflow-daily 自动创建） | 每次日更开始时 |
 | 参考资料/{topic}.md | 按需 | Phase 4（story-researcher 输出） | Phase 4 后续章节写作时复用 |
 | 追踪/角色状态.md | 全书 | Phase 3 | Phase 4 每章写作前（状态筛选步骤） |
+| 追踪/chapters/chapter_NNN.archive.json | 章 | Phase 4 每章写后 | 门控下一章、/story-doctor |
 | 对标/{书名}/角色/{角色名}.md | 对标书 | analyze 输出 | Phase 4 模块召回（角色参考） |
 | 对标/{书名}/剧情/{剧情线名}.md | 对标书 | analyze 输出 | Phase 4 模块召回（剧情模块参考） |
 | 对标/{书名}/剧情/情绪模块.md | 对标书 | analyze Stage 3 输出 → story-import 同步 | Phase 2 核心设定、Phase 3 大纲、Phase 4 每章写作前（读者需求 / 情绪引擎、可复现模块选择） |
@@ -387,8 +390,9 @@ story-architect 属于高层级结构设计 agent。轻量题材定位优先由�
 9. **检查**：章尾是否有钩子、爽点是否到位。两条可证伪核对（不达标→修复）：① 爽点出手前是否有可指认的危机/期待段落（指到具体情节点）？指不出=空洞 → 回步骤 8 补铺垫情节点（plot-emotion-system 倒推法）；② 装逼/打脸/揭露章，在场配角是否写出差异化反应（集体震惊/各异），还是只写主角动作？没有 → 补在场配角反应（plot-core-methods）
 10. **元信息扫描**：检查标题行以外的正文，命中 `第[一二三四五六七八九十百千万两0-9]+章|上一章|上章|前一章|本章|这一章|前文|后文|伏笔|细纲|读者` 时必须改写为场景内表达；只有角色在故事世界内真实阅读/讨论“第X章”文本，或真实身为作者/读者并谈论读者身份时例外。
 11. **禁用词扫描**：对照 `references/banned-words.md` 检查本章，一级词（高频AI腔）命中即替换；二级词（低频/语境相关）高频出现时替换，偶发可参考 `references/anti-ai-writing.md` 定性裁定
-12. **更新追踪**：写完后即时更新 `追踪/伏笔.md`（新增/回收伏笔）、`追踪/时间线.md`（记录事件时序）和 `追踪/角色状态.md`（如本章引起角色状态变化——身份、能力、关系、公众形象——则更新对应角色条目并追加变更记录）。本章若首次引入会复用的具名角色/势力，按 Phase 3「细纲后设定补全」规则补建对应 `设定/` 档案。角色状态更新规则详见 state-tracking.md。
-13. **中途快照**（长篇写作安全网）：每连续写完 3 章，在继续前执行以下快照操作：
+12. **章节归档（写后必做）**：见 [references/chapter-archive-contract.md](references/chapter-archive-contract.md)。spawn `chapter-archiver` + `consistency-checker`（`OUTPUT_MACHINE_JSON: true`）→ 合并 `追踪/chapters/chapter_NNN.archive.json` → `node skills/story-long-write/scripts/validate-chapter-archive.js --accept {书目根} {N}`。**rejected 不得续写下一章**；accepted 后投影 `追踪/*.md`（含 S1/S2 WARN 至上下文「待处理一致性问题」）。agent 不可用：手填 artifact + `Fallback: chapter-archiver unavailable`
+13. **更新追踪**：步骤 12 已投影则只补遗漏；否则按 state-tracking.md 更新 `追踪/伏笔.md`、`追踪/时间线.md`、`追踪/角色状态.md`
+14. **中途快照**（长篇写作安全网）：每连续写完 3 章，在继续前执行以下快照操作：
    - 将当前进度写入 `追踪/上下文.md`（只更新进度元信息——当前位置、最近决策、待处理线索——不重复角色状态/伏笔的具体内容）
    - 用 `ls -la 正文/` 确认最近 3 个章节文件已成功写入磁盘且大小正常（>100 bytes）
    - 如果发现文件缺失或大小异常，立即重新写入
@@ -430,7 +434,7 @@ story-architect 属于高层级结构设计 agent。轻量题材定位优先由�
 
 ### Phase 5：质量检查
 
-检查两个维度：(1) **情绪交付**——每章是否交付了细纲中规划的目标情绪？(2) **技术质量**——一致性、格式、禁用词。参考 [references/quality-checklist.md](references/quality-checklist.md) 中的通用检查和长篇专项清单。
+检查两个维度：(1) **情绪交付**——每章是否交付了细纲中规划的目标情绪？(2) **技术质量**——一致性、格式、禁用词、**章节归档 accepted**。参考 [references/quality-checklist.md](references/quality-checklist.md) 与 [references/chapter-archive-contract.md](references/chapter-archive-contract.md)。
 
 **正文元信息扫描**：质量检查必须覆盖标题行以外的正文，发现 `第[一二三四五六七八九十百千万两0-9]+章|上一章|上章|前一章|本章|这一章|前文|后文|伏笔|细纲|读者` 这类写作工程词时，先改成角色当下可感知的事件、物件、动作或相对时间，再进入其他检查；故事内真实阅读/讨论“第X章”或真实读者身份语境除外。
 
@@ -438,7 +442,9 @@ story-architect 属于高层级结构设计 agent。轻量题材定位优先由�
 
 #### Agent 调用：consistency-checker
 
-质量检查阶段，如果项目已部署 consistency-checker agent（检查 `.claude/agents/consistency-checker.md` 是否存在），spawn `Agent(subagent_type: "consistency-checker", prompt: "项目目录：{dir}\n检查范围：{本次写作的章节}\n检查类型：事实冲突+伏笔断线+角色属性不一致")` 执行一致性检查，获取 S1-S4 分级报告。如 agent 不可用，由主线程参照 quality-checklist.md 直接检查。
+质量检查阶段，如果项目已部署 consistency-checker agent（检查 `.claude/agents/consistency-checker.md` 是否存在），spawn 时追加 `OUTPUT_MACHINE_JSON: true`（单章归档已在 Phase 4 步骤 12 执行；Phase 5 做全批复查）。如 agent 不可用，由主线程参照 quality-checklist.md 直接检查。
+
+**日更模式**：workflow-daily Step 3 末尾 **必跑** `/story-review lean`。
 
 #### Agent 调用：narrative-writer（去AI味审查）
 
@@ -526,6 +532,7 @@ story-architect 属于高层级结构设计 agent。轻量题材定位优先由�
 | 质量检查 | `references/quality-checklist.md` |
 | 禁用词扫描 | `references/banned-words.md` |
 | AI句式脚本复扫 | `scripts/check-ai-patterns.js` |
+| 章节归档校验 | `scripts/validate-chapter-archive.js` |
 | 去AI味 | `references/anti-ai-writing.md` |
 
 ### 按主题快速定位（横切主题）
@@ -544,6 +551,7 @@ story-architect 属于高层级结构设计 agent。轻量题材定位优先由�
 | 人物 | **`references/character-basics.md`**（主角/配角/反派/动机模板速填） | `references/character-design-methods.md`（三层标签反差/九维深化）· `references/character-relations.md`（关系类型/感情线） |
 | 女频写作 | **`references/female-audience-writing.md`**（女频长篇：核心原则/文案/题材/感情线长线/平台） | `references/genre-readers.md`（读者心理/平台差异）· `references/character-relations.md`（感情线总框架） |
 | 去AI味 | **`references/anti-ai-writing.md`**（AI指纹/核心规则/Show Don't Tell） | `references/banned-words.md`（禁用词扫描）· `references/quality-checklist.md`（成稿检查） |
+| 一致性/归档 | **`references/chapter-archive-contract.md`**（写后归档 schema/投影/门控） | `references/state-tracking.md` · `references/setting-change-log.md` · `scripts/validate-chapter-archive.js` |
 
 ---
 

@@ -78,6 +78,75 @@ for BOOK_DIR in "${BOOK_DIRS[@]}"; do
     fi
   fi
 
+  # 6. 章节归档缺口（长篇：有 追踪/ + 正文/）
+  if [ -d "$BOOK_DIR/追踪" ] && [ -d "$BOOK_DIR/正文" ]; then
+    ARCHIVE_GAP=""
+    PYBIN=""
+    for c in python3 python py; do
+      if "$c" -c "" >/dev/null 2>&1; then PYBIN="$c"; break; fi
+    done
+    if [ -n "$PYBIN" ]; then
+      ARCHIVE_GAP=$(BOOK_DIR="$BOOK_DIR" "$PYBIN" - <<'PY' 2>/dev/null || true
+import json, os, re
+from pathlib import Path
+
+book = Path(os.environ["BOOK_DIR"])
+prose_dir = book / "正文"
+arch_dir = book / "追踪" / "chapters"
+nums = []
+for p in prose_dir.glob("第*章*.md"):
+    m = re.match(r"第0*(\d+)章", p.name)
+    if m:
+        nums.append(int(m.group(1)))
+if not nums:
+    raise SystemExit(0)
+max_ch = max(nums)
+missing = []
+not_accepted = []
+for n in range(1, max_ch + 1):
+    ap = arch_dir / f"chapter_{n:03d}.archive.json"
+    if not ap.exists():
+        missing.append(n)
+        continue
+    try:
+        data = json.loads(ap.read_text(encoding="utf-8"))
+    except Exception:
+        not_accepted.append(n)
+        continue
+    if (data.get("meta") or {}).get("status") != "accepted":
+        not_accepted.append(n)
+lines = []
+if missing:
+    tail = "..." if len(missing) > 5 else ""
+    lines.append("missing:" + ",".join(str(x) for x in missing[:5]) + tail)
+if not_accepted:
+    tail = "..." if len(not_accepted) > 5 else ""
+    lines.append("not_accepted:" + ",".join(str(x) for x in not_accepted[:5]) + tail)
+print("\n".join(lines))
+PY
+)
+    fi
+    if [ -n "$ARCHIVE_GAP" ]; then
+      if printf '%s' "$ARCHIVE_GAP" | grep -q '^missing:'; then
+        BOOK_OUTPUT+="[WARN] ${BOOK_NAME}：正文已有第 $(find "$BOOK_DIR/正文" -name '第*章*.md' 2>/dev/null | wc -l | tr -d ' ') 章，但章节归档缺失（$(printf '%s' "$ARCHIVE_GAP" | tr '\n' ' ')）。运行写后步骤 6.5 或 /story-doctor。\n"
+      fi
+      if printf '%s' "$ARCHIVE_GAP" | grep -q '^not_accepted:'; then
+        BOOK_OUTPUT+="[WARN] ${BOOK_NAME}：存在未 accepted 的章节归档（$(printf '%s' "$ARCHIVE_GAP" | tr '\n' ' ')）。需 validate-chapter-archive.js --accept 或回修。\n"
+      fi
+    fi
+
+    # 角色状态滞后（最后变更章号落后正文 ≥3 章）
+    if [ -f "$BOOK_DIR/追踪/角色状态.md" ]; then
+      LAST_STATE_CH=$(grep -oE '第[0-9]+章' "$BOOK_DIR/追踪/角色状态.md" 2>/dev/null | sed 's/第//;s/章//' | sort -n | tail -1 || true)
+      MAX_PROSE_CH=$(find "$BOOK_DIR/正文" -name '第*章*.md' 2>/dev/null | sed -n 's/.*第0*\([0-9][0-9]*\)章.*/\1/p' | sort -n | tail -1 || true)
+      if [ -n "$LAST_STATE_CH" ] && [ -n "$MAX_PROSE_CH" ]; then
+        if [ "$((MAX_PROSE_CH - LAST_STATE_CH))" -ge 3 ]; then
+          BOOK_OUTPUT+="[WARN] ${BOOK_NAME}：角色状态最后更新约第 ${LAST_STATE_CH} 章，正文已到第 ${MAX_PROSE_CH} 章，追踪可能滞后。\n"
+        fi
+      fi
+    fi
+  fi
+
   # 仅在有问题时输出该书目的信息
   if [ -n "$BOOK_OUTPUT" ]; then
     OUTPUT+="检查：$BOOK_NAME\n$BOOK_OUTPUT"

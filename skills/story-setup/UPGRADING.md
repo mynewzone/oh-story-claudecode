@@ -50,8 +50,8 @@
 - `agents_version: 10` → 旧版，需重新部署以获取写正文前细纲守卫 hook、长短交错/疏密写作规则与部署后重启提示
 - `agents_version: 11` → 旧版，需重新部署以获取拆文「关键信息与扩写技法」「情绪模块/节奏」产物及日更消费链 + 推理型一致性检查 + 自然分段与主语节奏规则
 - `agents_version: 12` → 旧版，需重新部署以获取章节蓝图细纲与语气标点谱系
-- `agents_version: 13` → 旧版，需重新部署以获取 AI 句式硬门槛、narrative-writer 交付复扫和 issue #166 修复
-- `agents_version: 14` → 当前版本
+- `agents_version: 14` → 旧版，需重新部署以获取 AI 句式硬门槛、narrative-writer 交付复扫和 issue #166 修复
+- `agents_version: 15` → 当前版本（章节归档、chapter-archiver、guard-chapter-sequence、story-doctor）
 
 ## 版本变更
 
@@ -143,10 +143,21 @@
 - `story-architect` 会产出新版章节蓝图；`consistency-checker` 会消费细纲里的逻辑线、人物关系变化、出场顺序和代价/收益兑现；`narrative-writer` 会按语气标点谱系执行正文标点节奏。
 - 已部署项目请重新运行 `/story-setup` 刷新 hooks/agents/references；**部署后新开会话**，否则旧会话仍使用 v12 agent 定义。
 
-### v14 (当前)
+### v14
 
 - `setup_skill_version` 升级到 `1.2.3`，`.story-deployed` 的 `agents_version` 升级到 `14`。
 - **AI 句式硬门槛（issue #166）**：`narrative-writer`、写作 skill、review/deslop 流程都把“先否定再肯定”的翻转句式列为硬禁令；文风召回、对标模仿和 Gate B 软规则都不能覆盖这条禁令。
 - **detector 复扫链路**：`story-deslop`、`story-long-write`、`story-short-write`、`story-review` 都携带本地 `check-ai-patterns.js`，文件模式在预检或交付前对正文执行 `node scripts/check-ai-patterns.js --check <正文文件...>`；命中时回到正文改写，直到复扫到 0。
 - **narrative-writer 交付边界**：agent 本身没有 Bash/Node 工具时，只能报告已按规则自检，不能声称已运行脚本；主会话或调用方具备执行能力时，必须对实际落盘文件复扫。
-- 已部署项目请重新运行 `/story-setup` 刷新 hooks/agents/references；**部署后新开会话**，否则旧会话仍使用 v13 agent 定义，无法获得 issue #166 的硬门槛和脚本复扫要求。
+- 已部署项目请重新运行 `/story-setup` 刷新 hooks/agents/rules/reference bundle；**部署后新开会话**。
+
+### v15 (当前)
+
+- `setup_skill_version` 升级到 `1.2.4`，`.story-deployed` 的 `agents_version` 升级到 `15`。
+- **章节归档（长篇一致性）**：写后产出 `追踪/chapters/chapter_NNN.archive.json`（细纲兑现 + 事实提取 + review 摘要）；`validate-chapter-archive.js --accept` 判定 accepted；投影更新 `追踪/*.md`。
+- **新 agent `chapter-archiver`**：只读提取 fulfillment/facts；**consistency-checker** 追加 `MACHINE_JSON` 供主会话解析。
+- **新 hook `guard-chapter-sequence.sh`**：首建第 N 章（N>1）前要求第 N-1 章 accepted 归档（与 `guard-outline-before-prose` 互补）。
+- **新 skill `story-doctor`**：长篇只读体检（归档缺口、追踪滞后、部署版本）。
+- **日更 workflow**：每章写后必归档；每批结束 **必跑** `/story-review lean`；S1/S2 仅 WARN 不阻断下一章（混合门控）。
+- 契约文档：`story-long-write/references/chapter-archive-contract.md`、`setting-change-log.md`。
+- 已部署项目请重新运行 `/story-setup` 刷新 hooks/agents；**部署后新开会话**。旧项目无归档时可批量补档或从下一章起启用。
